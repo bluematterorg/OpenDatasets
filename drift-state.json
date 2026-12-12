@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_run_at": "2026-12-11T21:14:53Z",
-  "cursor_index": 16,
+  "last_run_at": "2026-12-12T19:57:57Z",
+  "cursor_index": 31,
   "total_targets": 74,
   "records": {
     "3d-adam::huggingface::pmchard/3D-ADAM": {
@@ -281,9 +281,9 @@
       "dataset_id": "cnn-dailymail",
       "provider": "huggingface",
       "provider_id": "abisee/cnn_dailymail",
-      "last_checked_at": "2026-12-07T15:58:39Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:57:57Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "96df5e686bee6baa90b8bee7c28b81fa3fa6223d",
@@ -299,49 +299,88 @@
       "dataset_id": "cofly-weeddb",
       "provider": "zenodo",
       "provider_id": "6697343",
-      "last_checked_at": "2026-12-07T15:58:39Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
+      "last_checked_at": "2026-12-12T19:57:57Z",
+      "last_probe_outcome": "initial_observation",
+      "last_outcome": "initial_observation",
       "changes": [],
-      "snapshot": null
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2022-06-23T13:51:55.208002+00:00",
+        "title": "CoFly-WeedDB: A UAV image dataset for weed detection and species identification",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.6697343",
+        "disabled": false,
+        "private": false
+      }
     },
     "cvefixes::zenodo::4476564": {
       "dataset_id": "cvefixes",
       "provider": "zenodo",
       "provider_id": "4476564",
-      "last_checked_at": "2026-12-07T15:58:39Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-12T19:57:57Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "DOI differs: local='10.1145/3475960.3475985', remote='10.5281/zenodo.4476564'"
+      ],
+      "snapshot": {
+        "revision": "v1.0.0",
+        "last_modified": "2022-09-10T11:20:07.186554+00:00",
+        "title": "CVEfixes Dataset: Automatically Collected Vulnerabilities and Their Fixes from Open-Source Software",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.4476564",
+        "disabled": false,
+        "private": false
+      }
     },
     "daps::zenodo::4660670": {
       "dataset_id": "daps",
       "provider": "zenodo",
       "provider_id": "4660670",
-      "last_checked_at": "2026-12-07T15:58:47Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-12T19:57:57Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-4.0', remote='cc-by-nc-4.0'",
+        "DOI differs: local='10.1109/lsp.2014.2379648', remote='10.5281/zenodo.4660670'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2021-04-09T00:27:24.838652+00:00",
+        "title": "DAPS (Device and Produced Speech) Dataset",
+        "license": "cc-by-nc-4.0",
+        "doi": "10.5281/zenodo.4660670",
+        "disabled": false,
+        "private": false
+      }
     },
     "demand-noise::zenodo::1227121": {
       "dataset_id": "demand-noise",
       "provider": "zenodo",
       "provider_id": "1227121",
-      "last_checked_at": "2026-12-07T15:58:48Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-12T19:57:58Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-3.0', remote='cc-by-4.0'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2024-08-02T17:16:41.704421+00:00",
+        "title": "DEMAND: a collection of multi-channel recordings of acoustic noise in diverse environments",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.1227121",
+        "disabled": false,
+        "private": false
+      }
     },
     "docbank::huggingface::liminghao1630/DocBank": {
       "dataset_id": "docbank",
       "provider": "huggingface",
       "provider_id": "liminghao1630/DocBank",
-      "last_checked_at": "2026-12-07T15:58:48Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:57:58Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "783cc7351436c27c64e4f2910c667d50d8e53070",
@@ -357,7 +396,7 @@
       "dataset_id": "dolma",
       "provider": "huggingface",
       "provider_id": "allenai/dolma",
-      "last_checked_at": "2026-12-07T15:58:48Z",
+      "last_checked_at": "2026-12-12T19:57:58Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -377,9 +416,9 @@
       "dataset_id": "esc-50",
       "provider": "huggingface",
       "provider_id": "ashraq/esc50",
-      "last_checked_at": "2026-12-07T15:58:48Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:57:58Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
@@ -395,7 +434,7 @@
       "dataset_id": "fineweb",
       "provider": "huggingface",
       "provider_id": "HuggingFaceFW/fineweb",
-      "last_checked_at": "2026-12-07T15:58:49Z",
+      "last_checked_at": "2026-12-12T19:57:58Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
@@ -405,7 +444,7 @@
       "dataset_id": "fineweb-2",
       "provider": "huggingface",
       "provider_id": "HuggingFaceFW/fineweb-2",
-      "last_checked_at": "2026-12-07T15:58:49Z",
+      "last_checked_at": "2026-12-12T19:57:59Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
@@ -415,9 +454,9 @@
       "dataset_id": "fleurs",
       "provider": "huggingface",
       "provider_id": "google/fleurs",
-      "last_checked_at": "2026-12-07T15:58:49Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:57:59Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
@@ -433,17 +472,27 @@
       "dataset_id": "fsdd",
       "provider": "zenodo",
       "provider_id": "1342401",
-      "last_checked_at": "2026-12-07T15:58:50Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-12T19:57:59Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-4.0', remote='other-open'"
+      ],
+      "snapshot": {
+        "revision": "v1.0.8",
+        "last_modified": "2020-01-25T19:22:50.450622+00:00",
+        "title": "Jakobovski/free-spoken-digit-dataset: v1.0.8",
+        "license": "other-open",
+        "doi": "10.5281/zenodo.1342401",
+        "disabled": false,
+        "private": false
+      }
     },
     "fuss::zenodo::3710392": {
       "dataset_id": "fuss",
       "provider": "zenodo",
       "provider_id": "3710392",
-      "last_checked_at": "2026-12-07T15:58:56Z",
+      "last_checked_at": "2026-12-12T19:57:59Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -463,9 +512,9 @@
       "dataset_id": "gsm8k",
       "provider": "huggingface",
       "provider_id": "openai/gsm8k",
-      "last_checked_at": "2026-12-07T15:58:56Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:58:00Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "740312add88f781978c0658806c59bc2815b9866",
@@ -481,9 +530,9 @@
       "dataset_id": "humanitys-last-exam",
       "provider": "huggingface",
       "provider_id": "cais/hle",
-      "last_checked_at": "2026-12-08T15:48:00Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-12T19:58:00Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "5a81a4c7271a2a2a312b9a690f0c2fde837e4c29",
