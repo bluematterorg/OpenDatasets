@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T11:10:53Z",
+  "updated_at": "2026-12-13T16:51:42Z",
   "current_cycle": 1,
   "total_catalog_urls": 2976,
   "batch_size_last_run": 50,
@@ -144,6 +144,26 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://aclanthology.org/2020.nlpcovid19-acl.1/": {
+      "url": "https://aclanthology.org/2020.nlpcovid19-acl.1/",
+      "fingerprint": "1181d5742faf9eff",
+      "dataset_ids": [
+        "cord-19-covid-research"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[2].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -426,6 +446,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://arxiv.org/abs/1612.06890": {
+      "url": "https://arxiv.org/abs/1612.06890",
+      "fingerprint": "1203f46d85b956a9",
+      "dataset_ids": [
+        "clevr"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://arxiv.org/abs/1712.06957": {
       "url": "https://arxiv.org/abs/1712.06957",
       "fingerprint": "0eac7dc9f3b24be0",
@@ -486,6 +526,46 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://arxiv.org/abs/1905.00537": {
+      "url": "https://arxiv.org/abs/1905.00537",
+      "fingerprint": "13eb86567fdb14d7",
+      "dataset_ids": [
+        "superglue"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://arxiv.org/abs/1905.07830": {
+      "url": "https://arxiv.org/abs/1905.07830",
+      "fingerprint": "0fec84ab999555f1",
+      "dataset_ids": [
+        "hellaswag"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://arxiv.org/abs/1909.03496": {
       "url": "https://arxiv.org/abs/1909.03496",
       "fingerprint": "080f7f20397b3dec",
@@ -542,6 +622,56 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://arxiv.org/abs/2004.10706": {
+      "url": "https://arxiv.org/abs/2004.10706",
+      "fingerprint": "11c5dd4ca067b470",
+      "dataset_ids": [
+        "cord-19-covid-research"
+      ],
+      "field_paths": [
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://arxiv.org/abs/2005.00687": {
+      "url": "https://arxiv.org/abs/2005.00687",
+      "fingerprint": "12235e2de1ea0a6c",
+      "dataset_ids": [
+        "ogbg-code2",
+        "ogbg-molpcba",
+        "ogbg-moltox21",
+        "ogbg-ppa",
+        "ogbl-citation2",
+        "ogbl-collab",
+        "ogbl-ppa",
+        "ogbl-wikikg2",
+        "ogbn-mag",
+        "ogbn-papers100m",
+        "ogbn-products",
+        "ogbn-proteins"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -643,6 +773,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://arxiv.org/abs/2206.04615": {
+      "url": "https://arxiv.org/abs/2206.04615",
+      "fingerprint": "11125731fea628f3",
+      "dataset_ids": [
+        "big-bench"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://arxiv.org/abs/2208.08434": {
       "url": "https://arxiv.org/abs/2208.08434",
       "fingerprint": "0066cf741fe6e919",
@@ -700,6 +850,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://arxiv.org/abs/2407.03960": {
+      "url": "https://arxiv.org/abs/2407.03960",
+      "fingerprint": "11cea07262cb66a5",
+      "dataset_ids": [
+        "isic-2024-slice-3d"
+      ],
+      "field_paths": [
+        "citation.paper_url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -831,6 +1000,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://challenge.isic-archive.com/landing/2020/": {
+      "url": "https://challenge.isic-archive.com/landing/2020/",
+      "fingerprint": "13ad5cd2bae086d7",
+      "dataset_ids": [
+        "isic-2020"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
+      "cycle_last_checked": 1
+    },
     "https://climate.weather.gc.ca/historical_data/search_historic_data_e.html": {
       "url": "https://climate.weather.gc.ca/historical_data/search_historic_data_e.html",
       "fingerprint": "08fb76d2978f991a",
@@ -848,6 +1037,44 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://clvrai.github.io/furniture-bench/docs/tutorials/dataset.html": {
+      "url": "https://clvrai.github.io/furniture-bench/docs/tutorials/dataset.html",
+      "fingerprint": "11266cf524c70b4e",
+      "dataset_ids": [
+        "furniture-bench"
+      ],
+      "field_paths": [
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://colinraffel.com": {
+      "url": "https://colinraffel.com",
+      "fingerprint": "108c7e0172cf8a43",
+      "dataset_ids": [
+        "lakh-midi"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -949,6 +1176,25 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986": {
+      "url": "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "fingerprint": "11cd8cd8242264d6",
+      "dataset_ids": [
+        "pdebench"
+      ],
+      "field_paths": [
+        "license.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://data.mendeley.com/datasets/3cv2sypkkh/1": {
       "url": "https://data.mendeley.com/datasets/3cv2sypkkh/1",
       "fingerprint": "000d6e8d9c701ec1",
@@ -966,6 +1212,26 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-15T15:52:05Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://data.mendeley.com/datasets/4mkryg8db3/1": {
+      "url": "https://data.mendeley.com/datasets/4mkryg8db3/1",
+      "fingerprint": "14159b2c72bccd74",
+      "dataset_ids": [
+        "small-fast-falling-object-lidar-rgb"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1026,6 +1292,26 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-15T15:56:14Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://data.mendeley.com/datasets/c5yvn32dzg/2": {
+      "url": "https://data.mendeley.com/datasets/c5yvn32dzg/2",
+      "fingerprint": "10537dd33d80471c",
+      "dataset_ids": [
+        "rocole-robusta-coffee"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1108,6 +1394,27 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://data.vision.ee.ethz.ch/cvl/DIV2K/": {
+      "url": "https://data.vision.ee.ethz.ch/cvl/DIV2K/",
+      "fingerprint": "106e599263a6a15f",
+      "dataset_ids": [
+        "div2k"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "license.url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://datasets.simula.no": {
       "url": "https://datasets.simula.no",
       "fingerprint": "0527347e79dae9f8",
@@ -1164,6 +1471,27 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://dell-research-harvard.github.io/HJDataset/": {
+      "url": "https://dell-research-harvard.github.io/HJDataset/",
+      "fingerprint": "12616a49b6b6a1d3",
+      "dataset_ids": [
+        "hjdataset"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "license.url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1241,6 +1569,26 @@
       "final_redirect_target": "https://link.springer.com/10.1007/978-3-030-01228-1_36",
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.1007/978-3-030-58558-7_30": {
+      "url": "https://doi.org/10.1007/978-3-030-58558-7_30",
+      "fingerprint": "139dc4b2d32842ba",
+      "dataset_ids": [
+        "visualcomet"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://link.springer.com/10.1007/978-3-030-58558-7_30",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1323,6 +1671,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://doi.org/10.1016/j.rse.2018.08.005": {
+      "url": "https://doi.org/10.1016/j.rse.2018.08.005",
+      "fingerprint": "100bfdc39f41d261",
+      "dataset_ids": [
+        "modis-mcd64a1-burned-area"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[2].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://linkinghub.elsevier.com/retrieve/pii/S0034425718303705",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://doi.org/10.1021/acscentsci.7b00572": {
       "url": "https://doi.org/10.1021/acscentsci.7b00572",
       "fingerprint": "09c17086e1ceae80",
@@ -1339,6 +1707,26 @@
       "final_redirect_target": "https://pubs.acs.org/doi/10.1021/acscentsci.7b00572",
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.1038/s41586-020-2145-8": {
+      "url": "https://doi.org/10.1038/s41586-020-2145-8",
+      "fingerprint": "12b48ef648cf6261",
+      "dataset_ids": [
+        "echonet-dynamic"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://www.nature.com/articles/s41586-020-2145-8",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1359,6 +1747,26 @@
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
       "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.1038/s41597-020-00717-0": {
+      "url": "https://doi.org/10.1038/s41597-020-00717-0",
+      "fingerprint": "1269904e1fdf1fa3",
+      "dataset_ids": [
+        "but-ecg-quality-database"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
       "cycle_last_checked": 1
     },
     "https://doi.org/10.1038/s41597-022-01411-5": {
@@ -1500,6 +1908,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://doi.org/10.1109/CVPR52733.2024.01607": {
+      "url": "https://doi.org/10.1109/CVPR52733.2024.01607",
+      "fingerprint": "114ebee14323238a",
+      "dataset_ids": [
+        "real-iad"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[2].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://ieeexplore.ieee.org/document/10656642/",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://doi.org/10.1109/CVPR52733.2024.01990": {
       "url": "https://doi.org/10.1109/CVPR52733.2024.01990",
       "fingerprint": "0072d72993ca14d4",
@@ -1517,6 +1945,26 @@
       "final_redirect_target": "https://ieeexplore.ieee.org/document/10655149/",
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-15T15:56:14Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.1109/ICASSP.2018.8461410": {
+      "url": "https://doi.org/10.1109/ICASSP.2018.8461410",
+      "fingerprint": "104ff6ad83ed247c",
+      "dataset_ids": [
+        "birdvox-full-night"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[2].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://ieeexplore.ieee.org/document/8461410/",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1655,6 +2103,26 @@
       "final_redirect_target": "https://dl.acm.org/doi/10.1145/3451964.3451965",
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.1145/3477495.3531753": {
+      "url": "https://doi.org/10.1145/3477495.3531753",
+      "fingerprint": "13345c6af9c4a1ce",
+      "dataset_ids": [
+        "viquae"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://dl.acm.org/doi/10.1145/3477495.3531753",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1816,6 +2284,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://doi.org/10.17632/ncg7kk3gwx.1": {
+      "url": "https://doi.org/10.17632/ncg7kk3gwx.1",
+      "fingerprint": "12e7f1731d35bcce",
+      "dataset_ids": [
+        "medicinal-plant-leaf-disease"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://data.mendeley.com/datasets/ncg7kk3gwx/1",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://doi.org/10.18653/v1/D19-1243": {
       "url": "https://doi.org/10.18653/v1/D19-1243",
       "fingerprint": "0680ec828b89a961",
@@ -1872,6 +2360,26 @@
       "final_redirect_target": "https://aclanthology.org/P19-1050",
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-29T11:15:06Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.21437/Interspeech.2021-2027": {
+      "url": "https://doi.org/10.21437/Interspeech.2021-2027",
+      "fingerprint": "138c00d33cd3c437",
+      "dataset_ids": [
+        "covost-2"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://www.isca-archive.org/interspeech_2021/wang21s_interspeech.html",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -1934,6 +2442,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://doi.org/10.48550/arXiv.1807.01232": {
+      "url": "https://doi.org/10.48550/arXiv.1807.01232",
+      "fingerprint": "13fcba752794e647",
+      "dataset_ids": [
+        "spacenet-2"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[3].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "https://arxiv.org/abs/1807.01232",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://doi.org/10.48550/arXiv.2004.06320": {
       "url": "https://doi.org/10.48550/arXiv.2004.06320",
       "fingerprint": "07ffb313232f46e1",
@@ -1951,6 +2479,25 @@
       "final_redirect_target": "https://arxiv.org/abs/2004.06320",
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://doi.org/10.5244/C.24.12": {
+      "url": "https://doi.org/10.5244/C.24.12",
+      "fingerprint": "12f653fdf314be94",
+      "dataset_ids": [
+        "lsp-pose"
+      ],
+      "field_paths": [
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 302,
+      "last_classification": "redirected",
+      "final_redirect_target": "http://www.bmva.org/bmvc/2010/conference/paper12/index.html",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2051,6 +2598,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://github.com/AI4Bharat/IndicTrans2": {
+      "url": "https://github.com/AI4Bharat/IndicTrans2",
+      "fingerprint": "10950e65d3b5eab7",
+      "dataset_ids": [
+        "bpcc"
+      ],
+      "field_paths": [
+        "source_references[3].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2391,6 +2957,25 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://github.com/google-research/google-research/blob/master/LICENSE": {
+      "url": "https://github.com/google-research/google-research/blob/master/LICENSE",
+      "fingerprint": "1254e86d047807c0",
+      "dataset_ids": [
+        "goemotions"
+      ],
+      "field_paths": [
+        "license.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://github.com/google-research/url-nlp/tree/main/mgsm": {
       "url": "https://github.com/google-research/url-nlp/tree/main/mgsm",
       "fingerprint": "0b3e9fbefe674c38",
@@ -2408,6 +2993,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://github.com/hendrycks/test/blob/master/LICENSE": {
+      "url": "https://github.com/hendrycks/test/blob/master/LICENSE",
+      "fingerprint": "13949ce5decaf58e",
+      "dataset_ids": [
+        "mmlu"
+      ],
+      "field_paths": [
+        "license.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2429,6 +3033,26 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://github.com/jind11/MedQA": {
+      "url": "https://github.com/jind11/MedQA",
+      "fingerprint": "1343fa6ef2868f45",
+      "dataset_ids": [
+        "medqa-medical-exam-qa"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2529,6 +3153,27 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://github.com/pedropro/TACO": {
+      "url": "https://github.com/pedropro/TACO",
+      "fingerprint": "11dcc24fbac232f1",
+      "dataset_ids": [
+        "taco-trash"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "publisher.url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://github.com/princeton-computational-imaging/SeeingThroughFog": {
       "url": "https://github.com/princeton-computational-imaging/SeeingThroughFog",
       "fingerprint": "090000d39b83e463",
@@ -2603,6 +3248,27 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-29T11:15:06Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://github.com/songlab-cal/tape": {
+      "url": "https://github.com/songlab-cal/tape",
+      "fingerprint": "104c07badc7a3e03",
+      "dataset_ids": [
+        "tape-protein"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "publisher.url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2797,6 +3463,27 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-15T15:56:14Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://huggingface.co/datasets/HanzheL/open-industry": {
+      "url": "https://huggingface.co/datasets/HanzheL/open-industry",
+      "fingerprint": "12e21e0d9e118b5c",
+      "dataset_ids": [
+        "open-industry"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "license.url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -2995,6 +3682,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://ltl.fitz.cam.ac.uk/": {
+      "url": "https://ltl.fitz.cam.ac.uk/",
+      "fingerprint": "124346dbf68e8e77",
+      "dataset_ids": [
+        "multi3woz",
+        "xcopa"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": null,
+      "last_classification": "forbidden",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": null,
+      "alert_status": "restricted",
+      "cycle_last_checked": 1
+    },
     "https://maniskill2.github.io/": {
       "url": "https://maniskill2.github.io/",
       "fingerprint": "07b6e9c31a7af3ab",
@@ -3033,6 +3740,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-22T15:07:18Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://modelnet.cs.princeton.edu": {
+      "url": "https://modelnet.cs.princeton.edu",
+      "fingerprint": "13f7b24daac0aad9",
+      "dataset_ids": [
+        "modelnet40"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -3076,6 +3802,46 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://ogb.stanford.edu/docs/graphprop/#ogbg-molpcba": {
+      "url": "https://ogb.stanford.edu/docs/graphprop/#ogbg-molpcba",
+      "fingerprint": "130d24105020130d",
+      "dataset_ids": [
+        "ogbg-molpcba"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://openaccess.thecvf.com/content/CVPR2023/html/Yu_V2X-Seq_A_Large-Scale_Sequential_Dataset_for_Vehicle-Infrastructure_Cooperative_Perception_and_Forecasting_CVPR_2023_paper.html": {
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Yu_V2X-Seq_A_Large-Scale_Sequential_Dataset_for_Vehicle-Infrastructure_Cooperative_Perception_and_Forecasting_CVPR_2023_paper.html",
+      "fingerprint": "10c4b4e56587b709",
+      "dataset_ids": [
+        "v2x-seq"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
+      "cycle_last_checked": 1
+    },
     "https://openai.com/": {
       "url": "https://openai.com/",
       "fingerprint": "04d39e8bd5d50dd5",
@@ -3093,6 +3859,26 @@
       "consecutive_failures": 0,
       "last_successful_check": null,
       "alert_status": "restricted",
+      "cycle_last_checked": 1
+    },
+    "https://openreview.net/forum?id=wCu6T5FlyW5": {
+      "url": "https://openreview.net/forum?id=wCu6T5FlyW5",
+      "fingerprint": "12da2c005b6d0aff",
+      "dataset_ids": [
+        "beir"
+      ],
+      "field_paths": [
+        "citation.paper_url",
+        "source_references[1].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 307,
+      "last_classification": "redirected",
+      "final_redirect_target": "/challenge?redirect=%2Fforum%3Fid%3DwCu6T5FlyW5",
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
       "cycle_last_checked": 1
     },
     "https://physionet.org/content/apnea-ecg/1.0.0/": {
@@ -3132,6 +3918,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-12-06T11:10:17Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://physionet.org/content/eicu-crd/view-dua/2.0/": {
+      "url": "https://physionet.org/content/eicu-crd/view-dua/2.0/",
+      "fingerprint": "10d7e366e91a7ce8",
+      "dataset_ids": [
+        "eicu-collaborative-research-database"
+      ],
+      "field_paths": [
+        "source_references[2].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -3252,6 +4057,26 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://research.google.com/audioset/dataset/index.html": {
+      "url": "https://research.google.com/audioset/dataset/index.html",
+      "fingerprint": "137d89ed425fdf4e",
+      "dataset_ids": [
+        "audioset"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://research.tuni.fi/arg/": {
       "url": "https://research.tuni.fi/arg/",
       "fingerprint": "0b16e928fb282c4f",
@@ -3268,6 +4093,25 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-29T11:15:06Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://rh20t.github.io/#License": {
+      "url": "https://rh20t.github.io/#License",
+      "fingerprint": "128027a0bf915e85",
+      "dataset_ids": [
+        "rh20t"
+      ],
+      "field_paths": [
+        "license.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -3356,6 +4200,25 @@
       "alert_status": "transient_failure",
       "cycle_last_checked": 1
     },
+    "https://site.docvqa.org/": {
+      "url": "https://site.docvqa.org/",
+      "fingerprint": "121563a3561def54",
+      "dataset_ids": [
+        "infographicvqa"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://sites.google.com/view/devign": {
       "url": "https://sites.google.com/view/devign",
       "fingerprint": "02e1456545c8be71",
@@ -3433,6 +4296,26 @@
       "final_redirect_target": "https://www.stanford.edu/",
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-15T15:52:05Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://storage.googleapis.com/openimages/web/index.html": {
+      "url": "https://storage.googleapis.com/openimages/web/index.html",
+      "fingerprint": "116839760148502e",
+      "dataset_ids": [
+        "open-images-v7"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
@@ -3832,6 +4715,44 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://www.irit.fr": {
+      "url": "https://www.irit.fr",
+      "fingerprint": "0ff8aaccda53191d",
+      "dataset_ids": [
+        "viquae"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://www.kaggle.com/c/birdclef-2021/rules": {
+      "url": "https://www.kaggle.com/c/birdclef-2021/rules",
+      "fingerprint": "136f326981c205ce",
+      "dataset_ids": [
+        "birdclef-2021"
+      ],
+      "field_paths": [
+        "license.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
+      "cycle_last_checked": 1
+    },
     "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data": {
       "url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
       "fingerprint": "044d20a93eac6149",
@@ -3844,6 +4765,27 @@
       ],
       "first_checked_at": "2026-11-15T15:56:14Z",
       "last_checked_at": "2026-11-15T15:56:14Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
+      "cycle_last_checked": 1
+    },
+    "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set": {
+      "url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+      "fingerprint": "141e06416445de90",
+      "dataset_ids": [
+        "elliptic-bitcoin"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "license.url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
       "last_http_status": 404,
       "last_classification": "not_found",
       "final_redirect_target": null,
@@ -3954,6 +4896,25 @@
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
+    "https://www.pdbbind-plus.org.cn": {
+      "url": "https://www.pdbbind-plus.org.cn",
+      "fingerprint": "10e1b5676ea7e11e",
+      "dataset_ids": [
+        "pdbbind"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
     "https://www.rit.edu": {
       "url": "https://www.rit.edu",
       "fingerprint": "069f6d973b16150f",
@@ -3992,6 +4953,45 @@
       "final_redirect_target": null,
       "consecutive_failures": 0,
       "last_successful_check": "2026-11-29T11:15:06Z",
+      "alert_status": "healthy",
+      "cycle_last_checked": 1
+    },
+    "https://www.tau-nlp.sites.tau.ac.il/commonsenseqa": {
+      "url": "https://www.tau-nlp.sites.tau.ac.il/commonsenseqa",
+      "fingerprint": "133b579d49d9eb8c",
+      "dataset_ids": [
+        "commonsenseqa"
+      ],
+      "field_paths": [
+        "homepage_url",
+        "source_references[0].url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 404,
+      "last_classification": "not_found",
+      "final_redirect_target": null,
+      "consecutive_failures": 1,
+      "last_successful_check": null,
+      "alert_status": "suspected_broken",
+      "cycle_last_checked": 1
+    },
+    "https://www.tu.berlin": {
+      "url": "https://www.tu.berlin",
+      "fingerprint": "1145ca2cc7021eb4",
+      "dataset_ids": [
+        "audiomnist"
+      ],
+      "field_paths": [
+        "publisher.url"
+      ],
+      "first_checked_at": "2026-12-13T16:51:38Z",
+      "last_checked_at": "2026-12-13T16:51:38Z",
+      "last_http_status": 200,
+      "last_classification": "reachable",
+      "final_redirect_target": null,
+      "consecutive_failures": 0,
+      "last_successful_check": "2026-12-13T16:51:38Z",
       "alert_status": "healthy",
       "cycle_last_checked": 1
     },
