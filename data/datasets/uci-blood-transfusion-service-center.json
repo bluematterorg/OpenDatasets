@@ -54,12 +54,8 @@
     "total": 748,
     "unit": "donor records",
     "status": "verified",
-    "partition_completeness": "complete",
-    "partition_overlap": "disjoint",
-    "splits": {
-      "train": 500,
-      "test": 248
-    }
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
   },
   "dates": {
     "published": "2008"
