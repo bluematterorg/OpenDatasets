@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-student-dropout-academic-success",
+  "slug": "uci-student-dropout-academic-success",
+  "name": "UCI Predict Students' Dropout and Academic Success",
+  "description": "Higher education enrollment, socioeconomic and semester-level academic variables for classifying student dropout, continued enrollment or graduation.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "education"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Predict Students' Dropout and Academic Success dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+      "type": "official_website"
+    },
+    {
+      "title": "Predict Students' Dropout and Academic Success dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5MC89",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 4424,
+    "unit": "student records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2021"
+  },
+  "citation": {
+    "paper_title": "Predict Students' Dropout and Academic Success",
+    "paper_url": "https://doi.org/10.24432/C5MC89",
+    "doi": "10.24432/C5MC89",
+    "authors": [
+      "Valentim Realinho",
+      "Mónica Vieira Martins",
+      "Jorge Machado",
+      "Luís Baptista"
+    ]
+  }
+}

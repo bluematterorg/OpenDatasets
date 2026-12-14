@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-parkinsons",
+  "slug": "uci-parkinsons",
+  "name": "UCI Parkinsons",
+  "description": "Biomedical voice measurements for distinguishing people with Parkinson's disease from healthy controls; multiple recordings may belong to the same participant.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Parkinsons dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+      "type": "official_website"
+    },
+    {
+      "title": "Parkinsons dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C59C74",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected. UCI reports 197 instances in its header but describes 195 recordings from 31 people in the detailed text; total withheld pending file-level reconciliation."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "recordings"
+  },
+  "dates": {
+    "published": "2007"
+  },
+  "citation": {
+    "paper_title": "Parkinsons",
+    "paper_url": "https://doi.org/10.24432/C59C74",
+    "doi": "10.24432/C59C74",
+    "authors": [
+      "Max Little"
+    ]
+  }
+}

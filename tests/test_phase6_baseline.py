@@ -233,6 +233,7 @@ def test_future_catalog_growth_does_not_change_historical_baseline(tmp_path: Pat
     """Auditing a catalog grown past the milestone does not rewrite the historical snapshot."""
     fixture_dir = tmp_path / "datasets"
     shutil.copytree(DEFAULT_DATASETS_DIR, fixture_dir)
+    live_record_count = len(list(fixture_dir.glob("*.json")))
 
     growth_record = json.loads((DEFAULT_DATASETS_DIR / "mnist.json").read_text(encoding="utf-8"))
     growth_record["id"] = "synthetic-growth-check-1001"
@@ -249,8 +250,8 @@ def test_future_catalog_growth_does_not_change_historical_baseline(tmp_path: Pat
         output_queue_csv=tmp_path / "queue.csv",
     )
 
-    assert report["reproducibility"]["record_count"] == HISTORICAL_RECORD_COUNT + 1
-    assert report["metrics"]["total_dataset_records"] == HISTORICAL_RECORD_COUNT + 1
+    assert report["reproducibility"]["record_count"] == live_record_count + 1
+    assert report["metrics"]["total_dataset_records"] == live_record_count + 1
     assert report["reproducibility"]["dataset_catalog_digest"] != HISTORICAL_BASELINE_DIGEST
     assert len(queue) > 0
 

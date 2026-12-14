@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-qsar-biodegradation",
+  "slug": "uci-qsar-biodegradation",
+  "name": "UCI QSAR biodegradation",
+  "description": "Molecular descriptor data for chemicals labeled as readily biodegradable or not readily biodegradable, supporting binary QSAR classification.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/254/qsar+biodegradation",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "chemistry"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI QSAR biodegradation dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/254/qsar+biodegradation",
+      "type": "official_website"
+    },
+    {
+      "title": "QSAR biodegradation dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5H60M",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 1055,
+    "unit": "chemicals",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2013"
+  },
+  "citation": {
+    "paper_title": "QSAR biodegradation",
+    "paper_url": "https://doi.org/10.24432/C5H60M",
+    "doi": "10.24432/C5H60M",
+    "authors": [
+      "Kamel Mansouri",
+      "Tine Ringsted",
+      "Davide Ballabio",
+      "Roberto Todeschini",
+      "Viviana Consonni"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-hepatitis",
+  "slug": "uci-hepatitis",
+  "name": "UCI Hepatitis",
+  "description": "Clinical and laboratory attributes for classifying survival outcomes among hepatitis patients; the historical dataset contains missing values.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/46/hepatitis",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Hepatitis dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/46/hepatitis",
+      "type": "official_website"
+    },
+    {
+      "title": "Hepatitis dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5Q59J",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 155,
+    "unit": "patient records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1983"
+  },
+  "citation": {
+    "paper_title": "Hepatitis",
+    "paper_url": "https://doi.org/10.24432/C5Q59J",
+    "doi": "10.24432/C5Q59J"
+  }
+}

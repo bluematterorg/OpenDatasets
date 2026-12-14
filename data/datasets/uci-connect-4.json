@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-connect-4",
+  "slug": "uci-connect-4",
+  "name": "UCI Connect-4",
+  "description": "Legal eight-ply Connect-4 positions, excluding already-won and forced-move positions, labeled by the theoretical outcome for the first player.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/26/connect-4",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "games"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Connect-4 dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/26/connect-4",
+      "type": "official_website"
+    },
+    {
+      "title": "Connect-4 dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C59P43",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 67557,
+    "unit": "board positions",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1995"
+  },
+  "citation": {
+    "paper_title": "Connect-4",
+    "paper_url": "https://doi.org/10.24432/C59P43",
+    "doi": "10.24432/C59P43",
+    "authors": [
+      "John Tromp"
+    ]
+  }
+}
