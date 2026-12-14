@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-computer-hardware",
+  "slug": "uci-computer-hardware",
+  "name": "UCI Computer Hardware",
+  "description": "Historical relative CPU performance data, including machine cycle time, memory, cache and channel attributes for regression.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/29/computer+hardware",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "computer-science"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Computer Hardware dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/29/computer+hardware",
+      "type": "official_website"
+    },
+    {
+      "title": "Computer Hardware dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5830D",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 209,
+    "unit": "machine records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1987"
+  },
+  "citation": {
+    "paper_title": "Computer Hardware",
+    "paper_url": "https://doi.org/10.24432/C5830D",
+    "doi": "10.24432/C5830D",
+    "authors": [
+      "Jacob Feldmesser"
+    ]
+  }
+}

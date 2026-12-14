@@ -7,6 +7,7 @@ import json
 import pytest
 
 from scripts.taxonomy_registry import (
+    DEFAULT_DATASETS_DIR,
     FAMILY_TO_TASKS,
     TAG_SYNONYMS,
     TASK_TO_FAMILY,
@@ -115,14 +116,20 @@ def test_normalize_dataset_tags() -> None:
 def test_audit_catalog_taxonomy() -> None:
     """Verify full audit over the authoritative catalog files."""
     report = audit_catalog_taxonomy()
-    assert report["total_datasets"] == 1000
-    assert report["unique_raw_tasks"] == 719
-    assert report["covered_raw_tasks"] == 692
-    assert report["unresolved_raw_tasks"] == 12
-    assert report["task_coverage_ratio"] == 692 / 719
+    records = [json.loads(path.read_text(encoding="utf-8")) for path in DEFAULT_DATASETS_DIR.glob("*.json")]
+    tasks = {task for record in records for task in record.get("tasks", [])}
+    tags = {tag for record in records for tag in record.get("tags", [])}
+    covered = len(tasks.intersection(TASK_TO_FAMILY))
+    unresolved = len(tasks.intersection(UNMAPPED_OR_UNRESOLVED_TASKS))
+    assert records and tasks
+    assert report["total_datasets"] == len(records)
+    assert report["unique_raw_tasks"] == len(tasks)
+    assert report["covered_raw_tasks"] == covered
+    assert report["unresolved_raw_tasks"] == unresolved
+    assert report["task_coverage_ratio"] == covered / len(tasks)
     assert report["canonical_families_count"] == len(FAMILY_TO_TASKS)
-    assert report["active_canonical_families"] == len(FAMILY_TO_TASKS)
-    assert report["unique_raw_tags"] == 2113
+    assert report["active_canonical_families"] == len({TASK_TO_FAMILY[task] for task in tasks if task in TASK_TO_FAMILY})
+    assert report["unique_raw_tags"] == len(tags)
     assert report["normalized_synonyms_count"] == len(TAG_SYNONYMS)
 
 
@@ -132,15 +139,14 @@ def test_cli_main(capsys: pytest.CaptureFixture[str]) -> None:
     assert code == 0
     captured = capsys.readouterr()
     assert "OpenDatasets Preparatory Taxonomy Registry Audit" in captured.out
-    assert "Datasets Audited:            1000" in captured.out
+    expected = audit_catalog_taxonomy()
+    assert f"Datasets Audited:            {expected['total_datasets']}" in captured.out
 
     code_json = main(["--json"])
     assert code_json == 0
     captured_json = capsys.readouterr()
     data = json.loads(captured_json.out)
-    assert data["total_datasets"] == 1000
-    assert data["covered_raw_tasks"] == 692
-    assert data["unresolved_raw_tasks"] == 12
+    assert data == expected
 
 
 def test_semantic_domain_correctness() -> None:

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-tic-tac-toe-endgame",
+  "slug": "uci-tic-tac-toe-endgame",
+  "name": "UCI Tic-Tac-Toe Endgame",
+  "description": "Terminal tic-tac-toe board configurations with nine categorical square values and a label indicating whether the first player won.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "games"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Tic-Tac-Toe Endgame dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame",
+      "type": "official_website"
+    },
+    {
+      "title": "Tic-Tac-Toe Endgame dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5688J",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 958,
+    "unit": "board positions",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1991"
+  },
+  "citation": {
+    "paper_title": "Tic-Tac-Toe Endgame",
+    "paper_url": "https://doi.org/10.24432/C5688J",
+    "doi": "10.24432/C5688J",
+    "authors": [
+      "David Aha"
+    ]
+  }
+}

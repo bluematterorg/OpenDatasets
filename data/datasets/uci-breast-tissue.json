@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-breast-tissue",
+  "slug": "uci-breast-tissue",
+  "name": "UCI Breast Tissue",
+  "description": "Electrical impedance features computed from excised breast tissue specimens for tissue-type classification, with six-class and grouped four-class formulations.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/192/breast+tissue",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Breast Tissue dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/192/breast+tissue",
+      "type": "official_website"
+    },
+    {
+      "title": "Breast Tissue dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5P31H",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 106,
+    "unit": "tissue samples",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1996"
+  },
+  "citation": {
+    "paper_title": "Breast Tissue",
+    "paper_url": "https://doi.org/10.24432/C5P31H",
+    "doi": "10.24432/C5P31H",
+    "authors": [
+      "JP S",
+      "J Jossinet"
+    ]
+  }
+}

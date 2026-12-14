@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-qsar-aquatic-toxicity",
+  "slug": "uci-qsar-aquatic-toxicity",
+  "name": "UCI QSAR aquatic toxicity",
+  "description": "Molecular descriptor data for regression of acute aquatic toxicity toward Daphnia magna, using measured LC50 as the response.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/505/qsar+aquatic+toxicity",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "chemistry"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI QSAR aquatic toxicity dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/505/qsar+aquatic+toxicity",
+      "type": "official_website"
+    },
+    {
+      "title": "QSAR aquatic toxicity dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5SG7H",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 546,
+    "unit": "chemicals",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2014"
+  },
+  "citation": {
+    "paper_title": "QSAR aquatic toxicity",
+    "paper_url": "https://doi.org/10.24432/C5SG7H",
+    "doi": "10.24432/C5SG7H",
+    "authors": [
+      "Davide Ballabio",
+      "Matteo Cassotti",
+      "Viviana Consonni",
+      "Roberto Todeschini"
+    ]
+  }
+}

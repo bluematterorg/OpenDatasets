@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-blood-transfusion-service-center",
+  "slug": "uci-blood-transfusion-service-center",
+  "name": "UCI Blood Transfusion Service Center",
+  "description": "Donation history features from a Taiwan blood donation center for predicting whether a donor returned to donate in March 2007.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Blood Transfusion Service Center dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/176/blood+transfusion+service+center",
+      "type": "official_website"
+    },
+    {
+      "title": "Blood Transfusion Service Center dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5GS39",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 748,
+    "unit": "donor records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2008"
+  },
+  "citation": {
+    "paper_title": "Blood Transfusion Service Center",
+    "paper_url": "https://doi.org/10.24432/C5GS39",
+    "doi": "10.24432/C5GS39",
+    "authors": [
+      "I-Cheng Yeh"
+    ]
+  },
+  "geographic_coverage": [
+    "Taiwan"
+  ]
+}

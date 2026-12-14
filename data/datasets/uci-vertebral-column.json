@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-vertebral-column",
+  "slug": "uci-vertebral-column",
+  "name": "UCI Vertebral Column",
+  "description": "Pelvis and lumbar spine biomechanical measurements used to classify normal cases, disk hernia and spondylolisthesis. The binary and three-class variants represent the same patients.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Vertebral Column dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/212/vertebral+column",
+      "type": "official_website"
+    },
+    {
+      "title": "Vertebral Column dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5K89B",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 310,
+    "unit": "patient records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2005"
+  },
+  "citation": {
+    "paper_title": "Vertebral Column",
+    "paper_url": "https://doi.org/10.24432/C5K89B",
+    "doi": "10.24432/C5K89B",
+    "authors": [
+      "Guilherme Barreto",
+      "Ajalmar Neto"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-lymphography",
+  "slug": "uci-lymphography",
+  "name": "UCI Lymphography",
+  "description": "Categorical lymphography findings from the oncology institute in Ljubljana for classification into four diagnostic categories.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/63/lymphography",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "health"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Conflicting access and license statements",
+    "spdx_id": null,
+    "url": "https://archive.ics.uci.edu/dataset/63/lymphography",
+    "commercial_use": "unknown",
+    "notes": "UCI states CC BY 4.0 in its license section but also describes the dataset as restricted access; commercial-use and access conditions require clarification."
+  },
+  "source_references": [
+    {
+      "title": "UCI Lymphography dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/63/lymphography",
+      "type": "official_website"
+    },
+    {
+      "title": "Lymphography dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C54598",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected. UCI states CC BY 4.0 in its license section but also describes the dataset as restricted access; commercial-use and access conditions require clarification."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 148,
+    "unit": "records",
+    "status": "estimated",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1988"
+  },
+  "citation": {
+    "paper_title": "Lymphography",
+    "paper_url": "https://doi.org/10.24432/C54598",
+    "doi": "10.24432/C54598",
+    "authors": [
+      "M. Zwitter",
+      "M. Soklic"
+    ]
+  }
+}

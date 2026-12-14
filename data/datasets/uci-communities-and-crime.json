@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-communities-and-crime",
+  "slug": "uci-communities-and-crime",
+  "name": "UCI Communities and Crime",
+  "description": "Historical US community-level socioeconomic, law-enforcement and crime statistics for regression of per-capita violent crime. The source reports normalization, missing values and geographic omissions.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/183/communities+and+crime",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "social-science"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Communities and Crime dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/183/communities+and+crime",
+      "type": "official_website"
+    },
+    {
+      "title": "Communities and Crime dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C53W3X",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 1994,
+    "unit": "community records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2002"
+  },
+  "citation": {
+    "paper_title": "Communities and Crime",
+    "paper_url": "https://doi.org/10.24432/C53W3X",
+    "doi": "10.24432/C53W3X",
+    "authors": [
+      "Michael Redmond"
+    ]
+  },
+  "geographic_coverage": [
+    "United States"
+  ]
+}

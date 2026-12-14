@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-student-performance",
+  "slug": "uci-student-performance",
+  "name": "UCI Student Performance",
+  "description": "School reports and questionnaires from two Portuguese secondary schools, covering mathematics and Portuguese language grades. Prior grades can strongly correlate with the final-grade target.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification",
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "education"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Student Performance dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+      "type": "official_website"
+    },
+    {
+      "title": "Student Performance dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5TG7T",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected. The UCI header lists 649 instances but the release includes two subject-specific tables with possible student overlap; no combined total asserted."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "student records"
+  },
+  "dates": {
+    "published": "2008"
+  },
+  "citation": {
+    "paper_title": "Student Performance",
+    "paper_url": "https://doi.org/10.24432/C5TG7T",
+    "doi": "10.24432/C5TG7T",
+    "authors": [
+      "Paulo Cortez"
+    ]
+  },
+  "geographic_coverage": [
+    "Portugal"
+  ]
+}

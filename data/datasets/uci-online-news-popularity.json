@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-online-news-popularity",
+  "slug": "uci-online-news-popularity",
+  "name": "UCI Online News Popularity",
+  "description": "Derived statistics for Mashable news articles, including content and publication features, for predicting social-sharing popularity. The release does not redistribute original article text.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/332/online+news+popularity",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification",
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "media"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Online News Popularity dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/332/online+news+popularity",
+      "type": "official_website"
+    },
+    {
+      "title": "Online News Popularity dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5NS3V",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected. Count is the current UCI landing-page instance count, not an independent recount of the downloadable files."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 39797,
+    "unit": "article records",
+    "status": "estimated",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "2015"
+  },
+  "citation": {
+    "paper_title": "Online News Popularity",
+    "paper_url": "https://doi.org/10.24432/C5NS3V",
+    "doi": "10.24432/C5NS3V",
+    "authors": [
+      "Kelwin Fernandes",
+      "Pedro Vinagre",
+      "Paulo Cortez",
+      "Pedro Sernadela"
+    ]
+  }
+}

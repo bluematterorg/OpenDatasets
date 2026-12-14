@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-nursery",
+  "slug": "uci-nursery",
+  "name": "UCI Nursery",
+  "description": "Synthetic categorical examples derived from a hierarchical expert decision model for ranking applications to nursery schools.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/76/nursery",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "tabular",
+    "education"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset record explicitly declares CC BY 4.0; attribution is required."
+  },
+  "source_references": [
+    {
+      "title": "UCI Nursery dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/76/nursery",
+      "type": "official_website"
+    },
+    {
+      "title": "Nursery dataset citation (DataCite DOI)",
+      "url": "https://doi.org/10.24432/C5P88W",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against the official UCI landing page and its displayed dataset DOI and license; raw files not independently inspected."
+  },
+  "size": {
+    "status": "unknown"
+  },
+  "sample_count": {
+    "total": 12960,
+    "unit": "records",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified"
+  },
+  "dates": {
+    "published": "1989"
+  },
+  "citation": {
+    "paper_title": "Nursery",
+    "paper_url": "https://doi.org/10.24432/C5P88W",
+    "doi": "10.24432/C5P88W",
+    "authors": [
+      "Vladislav Rajkovic"
+    ]
+  }
+}
