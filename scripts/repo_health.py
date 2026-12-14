@@ -1285,6 +1285,13 @@ def collect_test_metrics(
             elapsed = time.time() - start_time
             test_result["duration_seconds"] = round(elapsed, 2)
             test_result["status"] = "passed" if res.returncode == 0 else "failed"
+            if res.returncode != 0:
+                # Keep machine-readable stdout intact and surface bounded failure diagnostics.
+                print("Pytest failure diagnostics (output tail):", file=sys.stderr)
+                if res.stdout:
+                    print(res.stdout[-16000:], file=sys.stderr)
+                if res.stderr:
+                    print(res.stderr[-4000:], file=sys.stderr)
 
             # Parse pytest summary line
             # e.g., "240 passed in 265.12s"

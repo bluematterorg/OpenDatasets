@@ -4,6 +4,12 @@ name: Repository Health Monitoring
   schedule:
     # Daily at 03:00 UTC (runs lightweight health checks Mon-Sat; triggers full benchmark on Sun)
     - cron: '0 3 * * *'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/repo-health.yml'
+      - 'scripts/repo_health.py'
+      - 'tests/test_repo_health.py'
   workflow_dispatch:
     inputs:
       benchmark:
@@ -26,7 +32,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: repo-health
+  group: repo-health-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -39,7 +45,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
-          fetch-depth: 1
+          # History-sensitive pytest and provenance checks must match the main CI checkout.
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Set up Python 3.11
@@ -47,12 +54,15 @@ jobs:
         with:
           python-version: '3.11'
           cache: pip
-          cache-dependency-path: requirements-lock.txt
+          cache-dependency-path: |
+            requirements-lock.txt
+            requirements-ci.txt
 
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements-lock.txt
+          pip install -r requirements-ci.txt
 
       - name: Determine execution mode
         id: mode
@@ -67,7 +77,7 @@ jobs:
           TESTS_FLAG=""
           VAL_FLAG="--run-validation"
 
-          if [ "$IS_DISPATCH_BENCHMARK" = "true" ] || [ "$DOW" = "7" ]; then
+          if [ "${{ github.event_name }}" = "pull_request" ] || [ "$IS_DISPATCH_BENCHMARK" = "true" ] || [ "$DOW" = "7" ]; then
             echo "mode=weekly-benchmark" >> "$GITHUB_OUTPUT"
             BENCHMARK_FLAG="--benchmark"
           elif [ "$IS_DISPATCH_TESTS" = "true" ]; then

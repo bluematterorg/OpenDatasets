@@ -522,6 +522,24 @@ def test_test_metrics_skipped_by_default(tmp_path: Path):
     assert report["tests"]["duration_seconds"] is None
 
 
+def test_failed_pytest_diagnostics_are_visible(tmp_path: Path, capsys):
+    """A failed benchmark retains its status and exposes the failing test in stderr."""
+    with patch("scripts.repo_health.get_python_interpreter", return_value=sys.executable), patch("subprocess.run") as mock_run:
+        mock_run.return_value = MagicMock(
+            returncode=1,
+            stdout="FAILED tests/test_example.py::test_example - AssertionError\n1 failed, 2 passed\n",
+            stderr="example diagnostic\n",
+        )
+        result, _ = collect_test_metrics(tmp_path, run_tests=True, benchmark=True)
+    captured = capsys.readouterr()
+    assert result["status"] == "failed"
+    assert result["failed"] == 1
+    assert result["passed"] == 2
+    assert "tests/test_example.py::test_example" in captured.err
+    assert "example diagnostic" in captured.err
+    assert captured.out == ""
+
+
 def test_subprocess_failure_handling(tmp_path: Path):
     """Ensure metric collectors gracefully survive failed external commands (e.g. git)."""
     with patch("subprocess.run", side_effect=OSError("Command 'git' not found")):
