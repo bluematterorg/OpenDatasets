@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "amazon-google-review-counts",
+  "slug": "amazon-google-review-counts",
+  "name": "Amazon Product and Google Locations Reviews",
+  "description": "Hourly counts of reviews aggregated by product or location category from Amazon and Google review collections for forecasting and calibration research.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1276/amazon%2Bproduct%2Band%2Bgoogle%2Blocations%2Breviews",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "time-series",
+    "tabular"
+  ],
+  "tasks": [
+    "time-series-forecasting"
+  ],
+  "tags": [
+    "retail",
+    "review-counts",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "CC BY 4.0 deposit; upstream rights not fully verified",
+    "commercial_use": "unknown",
+    "notes": "UCI states CC BY 4.0 for this derived dataset; underlying review-source terms have not been independently audited."
+  },
+  "source_references": [
+    {
+      "title": "Amazon Product and Google Locations Reviews — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1276/amazon%2Bproduct%2Band%2Bgoogle%2Blocations%2Breviews",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5SP7K",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI states CC BY 4.0 for this derived dataset; underlying review-source terms have not been independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 3055000,
+    "unit": "records"
+  },
+  "citation": {
+    "paper_title": "Amazon Product and Google Locations Reviews",
+    "paper_url": "https://doi.org/10.24432/C5SP7K",
+    "doi": "10.24432/C5SP7K",
+    "authors": [
+      "Coen Adler",
+      "Yuxin Chang",
+      "Felix Draxler",
+      "Samar Abdi",
+      "Padhraic Smyth"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2026. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1276/amazon%2Bproduct%2Band%2Bgoogle%2Blocations%2Breviews"
+    ]
+  }
+}

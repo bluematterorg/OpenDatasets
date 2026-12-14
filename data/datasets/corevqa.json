@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "corevqa",
+  "slug": "corevqa",
+  "name": "COREVQA",
+  "description": "Benchmark pairing crowded-scene imagery derived from CrowdHuman with generated true-or-false statements to evaluate visual entailment in vision-language models.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1198/corevqa",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "visual-question-answering",
+    "multimodal-reasoning"
+  ],
+  "tags": [
+    "visual-entailment",
+    "crowded-scenes",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "CC BY 4.0 deposit; upstream rights not fully verified",
+    "commercial_use": "unknown",
+    "notes": "UCI distributes annotations under CC BY 4.0. Referenced CrowdHuman images have separate terms; commercial rights for the complete image-text benchmark have not been established."
+  },
+  "source_references": [
+    {
+      "title": "COREVQA — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1198/corevqa",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5XC83",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI distributes annotations under CC BY 4.0. Referenced CrowdHuman images have separate terms; commercial rights for the complete image-text benchmark have not been established."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 5608,
+    "unit": "image-statement pairs"
+  },
+  "citation": {
+    "paper_title": "COREVQA",
+    "paper_url": "https://doi.org/10.24432/C5XC83",
+    "doi": "10.24432/C5XC83",
+    "authors": [
+      "Ishant Chintapatla"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1198/corevqa"
+    ]
+  }
+}

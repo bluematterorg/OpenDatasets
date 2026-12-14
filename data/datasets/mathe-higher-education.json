@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mathe-higher-education",
+  "slug": "mathe-higher-education",
+  "name": "Assessing Mathematics Learning in Higher Education",
+  "description": "Responses from the MathE higher-education mathematics platform, including question topic, difficulty and response correctness, for educational analytics.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1031/dataset%2Bfor%2Bassessing%2Bmathematics%2Blearning%2Bin%2Bhigher%2Beducation",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification"
+  ],
+  "tags": [
+    "education",
+    "mathematics",
+    "learning-analytics",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Assessing Mathematics Learning in Higher Education — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1031/dataset%2Bfor%2Bassessing%2Bmathematics%2Blearning%2Bin%2Bhigher%2Beducation",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.34620/dadosipb/PW3OWY",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 9546,
+    "unit": "answers"
+  },
+  "citation": {
+    "paper_title": "Assessing Mathematics Learning in Higher Education",
+    "paper_url": "https://doi.org/10.34620/dadosipb/PW3OWY",
+    "doi": "10.34620/dadosipb/PW3OWY",
+    "authors": [
+      "Beatriz Flamia Azevedo",
+      "M. Fátima Pacheco",
+      "Florbela P. Fernandes",
+      "Ana I. Pereira"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2024. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1031/dataset%2Bfor%2Bassessing%2Bmathematics%2Blearning%2Bin%2Bhigher%2Beducation"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "printed-circuit-board-processed-image",
+  "slug": "printed-circuit-board-processed-image",
+  "name": "Printed Circuit Board Processed Image",
+  "description": "Tabular pixel positions, normalized color components and approximate gray-pixel indicators extracted from PCB imagery for test-pad discovery and classification.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/990/printed%2Bcircuit%2Bboard%2Bprocessed%2Bimage",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "clustering"
+  ],
+  "tags": [
+    "electronics",
+    "pcb",
+    "pixel-features",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Printed Circuit Board Processed Image — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/990/printed%2Bcircuit%2Bboard%2Bprocessed%2Bimage",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5DK8H",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. The dataset is a pixel table rather than a collection of raw PCB photographs."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Printed Circuit Board Processed Image",
+    "paper_url": "https://doi.org/10.24432/C5DK8H",
+    "doi": "10.24432/C5DK8H",
+    "authors": [
+      "Swee Chuan Tan"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2016. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/990/printed%2Bcircuit%2Bboard%2Bprocessed%2Bimage"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "apistox",
+  "slug": "apistox",
+  "name": "ApisTox",
+  "description": "Curated chemical records assembled from existing ecotoxicology resources to benchmark molecular property models for honeybee pesticide toxicity and environmental safety.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/995/apistox",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "molecular-property-prediction"
+  ],
+  "tags": [
+    "ecotoxicology",
+    "honeybees",
+    "cheminformatics",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "ApisTox — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/995/apistox",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.5281/zenodo.11062076",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "ApisTox",
+    "paper_url": "https://doi.org/10.5281/zenodo.11062076",
+    "doi": "10.5281/zenodo.11062076",
+    "authors": [
+      "Jakub Adamczyk",
+      "Jakub Poziemski",
+      "Paweł Siedlecki"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2024. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/995/apistox"
+    ]
+  }
+}
