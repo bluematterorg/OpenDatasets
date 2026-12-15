@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "3w-oil-well-events",
+  "slug": "3w-oil-well-events",
+  "name": "3W dataset",
+  "description": "A benchmark of rare adverse oil-well operating events for research on classification and anomaly detection in industrial time series. The UCI record describes the original collection of 1,984 CSV files.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/540/3w%2Bdataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "time-series",
+    "sensor"
+  ],
+  "tasks": [
+    "anomaly-detection",
+    "tabular-classification",
+    "clustering"
+  ],
+  "tags": [
+    "oil-wells",
+    "industrial-monitoring",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "3W dataset — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/540/3w%2Bdataset",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C54W4M",
+      "type": "documentation"
+    },
+    {
+      "title": "Original 3W dataset publication",
+      "url": "https://doi.org/10.1016/j.petrol.2019.106223",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 1984,
+    "unit": "files"
+  },
+  "citation": {
+    "paper_title": "3W dataset",
+    "paper_url": "https://doi.org/10.24432/C54W4M",
+    "doi": "10.24432/C54W4M"
+  }
+}

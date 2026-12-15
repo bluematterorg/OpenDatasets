@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ujiindoorloc",
+  "slug": "ujiindoorloc",
+  "name": "UJIIndoorLoc",
+  "description": "Wi-Fi fingerprint measurements from a multi-building, multi-floor environment to benchmark indoor position estimation and building or floor identification.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/310/ujiindoorloc",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular",
+    "sensor"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "tabular-regression"
+  ],
+  "tags": [
+    "wifi",
+    "indoor-positioning",
+    "localization",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "UJIIndoorLoc — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/310/ujiindoorloc",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5MS59",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "UJIIndoorLoc",
+    "paper_url": "https://doi.org/10.24432/C5MS59",
+    "doi": "10.24432/C5MS59"
+  }
+}

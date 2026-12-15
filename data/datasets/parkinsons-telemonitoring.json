@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "parkinsons-telemonitoring",
+  "slug": "parkinsons-telemonitoring",
+  "name": "Parkinsons Telemonitoring",
+  "description": "Repeated biomedical voice measurements from a six-month telemonitoring study of 42 people with early-stage Parkinson's disease, useful for modeling symptom progression. Patient-level separation is important when evaluating models.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/189/parkinson",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular",
+    "time-series"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "parkinsons-disease",
+    "voice-features",
+    "telemonitoring",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Parkinsons Telemonitoring — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/189/parkinson",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5ZS3N",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Parkinsons Telemonitoring",
+    "paper_url": "https://doi.org/10.24432/C5ZS3N",
+    "doi": "10.24432/C5ZS3N"
+  }
+}

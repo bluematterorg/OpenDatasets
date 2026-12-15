@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "hhar-heterogeneity-activity-recognition",
+  "slug": "hhar-heterogeneity-activity-recognition",
+  "name": "Heterogeneity Activity Recognition",
+  "description": "Smartphone and smartwatch sensor recordings designed to measure how differences among sensing devices and collection conditions affect human activity recognition.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/344/heterogeneity%2Bactivity%2Brecognition",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "time-series",
+    "sensor"
+  ],
+  "tasks": [
+    "activity-recognition"
+  ],
+  "tags": [
+    "wearables",
+    "sensor-fusion",
+    "domain-generalization",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Heterogeneity Activity Recognition — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/344/heterogeneity%2Bactivity%2Brecognition",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5689X",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Heterogeneity Activity Recognition",
+    "paper_url": "https://doi.org/10.24432/C5689X",
+    "doi": "10.24432/C5689X",
+    "authors": [
+      "Henrik Blunck",
+      "Sourav Bhattacharya",
+      "Thor Prentow",
+      "Mikkel Kjærgaard",
+      "Anind Dey"
+    ]
+  }
+}

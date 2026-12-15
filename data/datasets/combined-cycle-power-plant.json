@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "combined-cycle-power-plant",
+  "slug": "combined-cycle-power-plant",
+  "name": "Combined Cycle Power Plant",
+  "description": "Measurements from a combined-cycle power plant during full-load operation between 2006 and 2011, supporting prediction of net electrical output.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/294/com-",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "energy",
+    "power-generation",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Combined Cycle Power Plant — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/294/com-",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5002N",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 9568,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Combined Cycle Power Plant",
+    "paper_url": "https://doi.org/10.24432/C5002N",
+    "doi": "10.24432/C5002N"
+  }
+}

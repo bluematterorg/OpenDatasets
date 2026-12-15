@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "polish-companies-bankruptcy",
+  "slug": "polish-companies-bankruptcy",
+  "name": "Polish Companies Bankruptcy",
+  "description": "Financial statement ratios for Polish companies organized into five prediction horizons for bankruptcy classification. A single total is omitted because the separate horizon files contain differing numbers of records.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/365/polish%2Bcompanies%2Bbankruptcy%2Bdata",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification"
+  ],
+  "tags": [
+    "finance",
+    "bankruptcy",
+    "financial-ratios",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "CC BY 4.0 deposit; upstream rights not fully reviewed",
+    "commercial_use": "unknown",
+    "notes": "UCI states CC BY 4.0; rights in the upstream source material have not been independently reviewed."
+  },
+  "source_references": [
+    {
+      "title": "Polish Companies Bankruptcy — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/365/polish%2Bcompanies%2Bbankruptcy%2Bdata",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5F600",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited. Licensing review remains incomplete."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Polish Companies Bankruptcy",
+    "paper_url": "https://doi.org/10.24432/C5F600",
+    "doi": "10.24432/C5F600",
+    "authors": [
+      "Sebastian Tomczak"
+    ]
+  }
+}

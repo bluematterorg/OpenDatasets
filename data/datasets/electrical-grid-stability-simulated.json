@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "id": "electrical-grid-stability-simulated",
+  "slug": "electrical-grid-stability-simulated",
+  "name": "Electrical Grid Stability Simulated Data",
+  "description": "Simulated stability outcomes for a four-node decentralized electricity grid, varying model parameters to study stable and unstable operating conditions.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/471/electrical%2Bgrid%2Bstabi",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "tabular-regression"
+  ],
+  "tags": [
+    "smart-grid",
+    "simulation",
+    "energy",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Electrical Grid Stability Simulated Data — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/471/electrical%2Bgrid%2Bstabi",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5PG66",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 10000,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Electrical Grid Stability Simulated Data",
+    "paper_url": "https://doi.org/10.24432/C5PG66",
+    "doi": "10.24432/C5PG66",
+    "authors": [
+      "Vadim Arzamasov"
+    ]
+  }
+}

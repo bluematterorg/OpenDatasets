@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "room-occupancy-estimation",
+  "slug": "room-occupancy-estimation",
+  "name": "Room Occupancy Estimation",
+  "description": "Environmental measurements from a network of room sensors for estimating the number of occupants. The study uses temperature, light, sound, carbon dioxide and passive infrared measurements.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/864/room%2Boccupancy%2Bestimation",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "sensor",
+    "time-series",
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification"
+  ],
+  "tags": [
+    "smart-buildings",
+    "occupancy",
+    "iot",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Room Occupancy Estimation — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/864/room%2Boccupancy%2Bestimation",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5P605",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 10129,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Room Occupancy Estimation",
+    "paper_url": "https://doi.org/10.24432/C5P605",
+    "doi": "10.24432/C5P605",
+    "authors": [
+      "Adarsh Pal Singh",
+      "Sachin Chaudhari"
+    ]
+  }
+}

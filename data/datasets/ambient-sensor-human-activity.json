@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ambient-sensor-human-activity",
+  "slug": "ambient-sensor-human-activity",
+  "name": "Human Activity Recognition from Continuous Ambient Sensor Data",
+  "description": "Timestamped ambient sensor events recorded in volunteer-occupied smart homes, with activity labels for portions of the recording periods. Supports recognition of daily activities in naturalistic settings.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/506/human%2Bactivity%2Brecognition%2Bfrom%2Bcontinuous%2Bambient%2Bsensor%2Bdata",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "sensor",
+    "time-series"
+  ],
+  "tasks": [
+    "activity-recognition"
+  ],
+  "tags": [
+    "smart-homes",
+    "ambient-sensors",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Human Activity Recognition from Continuous Ambient Sensor Data — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/506/human%2Bactivity%2Brecognition%2Bfrom%2Bcontinuous%2Bambient%2Bsensor%2Bdata",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5D60P",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Human Activity Recognition from Continuous Ambient Sensor Data",
+    "paper_url": "https://doi.org/10.24432/C5D60P",
+    "doi": "10.24432/C5D60P",
+    "authors": [
+      "Diane Cook",
+      "Aaron Crandall",
+      "Brian Thomas"
+    ]
+  }
+}

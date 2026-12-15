@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "skillcraft1-master-table",
+  "slug": "skillcraft1-master-table",
+  "name": "SkillCraft1 Master Table Dataset",
+  "description": "Aggregated StarCraft II replay measurements, including screen fixation and action timing features, for modeling player expertise and cognitive performance.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/272/skillcraft1%2Bmaster%2Btable%2Bdataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "esports",
+    "cognitive-science",
+    "starcraft",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "SkillCraft1 Master Table Dataset — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/272/skillcraft1%2Bmaster%2Btable%2Bdataset",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5161N",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 3395,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "SkillCraft1 Master Table Dataset",
+    "paper_url": "https://doi.org/10.24432/C5161N",
+    "doi": "10.24432/C5161N",
+    "authors": [
+      "Mark Blair",
+      "Joe Thompson",
+      "Andrew Henrey",
+      "Bill Chen"
+    ]
+  }
+}

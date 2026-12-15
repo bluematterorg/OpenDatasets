@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "id": "infrared-thermography-temperature",
+  "slug": "infrared-thermography-temperature",
+  "name": "Infrared Thermography Temperature",
+  "description": "Facial temperature measurements derived from infrared thermography alongside oral reference temperatures for research on non-contact temperature estimation. The UCI entry links to the original PhysioNet dataset.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/925/infrared%2Bthermography%2Btemperature%2Bdataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "thermography",
+    "temperature",
+    "biomedical",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Original dataset terms require review",
+    "commercial_use": "unknown",
+    "notes": "UCI directs readers to the linked original dataset for licensing; no open or commercial-use claim is made."
+  },
+  "source_references": [
+    {
+      "title": "Infrared Thermography Temperature — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/925/infrared%2Bthermography%2Btemperature%2Bdataset",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.13026/9ay4-2c37",
+      "type": "documentation"
+    },
+    {
+      "title": "Original PhysioNet facial and oral temperature data",
+      "url": "https://physionet.org/content/face-oral-temp-data/1.0.0/",
+      "type": "repository"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited. Licensing review remains incomplete."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Infrared Thermography Temperature",
+    "paper_url": "https://doi.org/10.13026/9ay4-2c37",
+    "doi": "10.13026/9ay4-2c37",
+    "authors": [
+      "Quanzeng Wang",
+      "Yangling Zhou",
+      "Pejman Ghassemi",
+      "David McBride",
+      "J. Casamento",
+      "T. Pfefer"
+    ]
+  }
+}

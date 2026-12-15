@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "rusad-roman-urdu-sentiment",
+  "slug": "rusad-roman-urdu-sentiment",
+  "name": "Roman Urdu Sentiment Analysis Dataset (RUSAD)",
+  "description": "A text dataset assembled to study sentiment classification in Urdu written using the Latin alphabet. It supports research on language varieties with limited annotated resources.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/854/roman%2Burdu%2Bsentiment%2Banalysis%2Bdataset%2B%28rusad%29",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "tasks": [
+    "sentiment-analysis",
+    "text-classification"
+  ],
+  "tags": [
+    "roman-urdu",
+    "low-resource-nlp",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Roman Urdu Sentiment Analysis Dataset (RUSAD) — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/854/roman%2Burdu%2Bsentiment%2Banalysis%2Bdataset%2B%28rusad%29",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C59046",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown"
+  },
+  "citation": {
+    "paper_title": "Roman Urdu Sentiment Analysis Dataset (RUSAD)",
+    "paper_url": "https://doi.org/10.24432/C59046",
+    "doi": "10.24432/C59046",
+    "authors": [
+      "Khawar Mehmood",
+      "Daryl Essam",
+      "Muhammad Kamran Malik"
+    ]
+  },
+  "languages": [
+    "ur-Latn"
+  ]
+}
