@@ -48,7 +48,8 @@
     "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited. Licensing review remains incomplete."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "participants"
   },
   "citation": {
     "paper_title": "AIDS Clinical Trials Group Study 175",

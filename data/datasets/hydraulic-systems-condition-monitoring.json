@@ -50,7 +50,8 @@
     "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "cycles"
   },
   "citation": {
     "paper_title": "Condition monitoring of hydraulic systems",
