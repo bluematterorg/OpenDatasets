@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "id": "real-estate-valuation-taiwan",
+  "slug": "real-estate-valuation-taiwan",
+  "name": "Real Estate Valuation",
+  "description": "Historical real-estate observations from New Taipei City, Taiwan, including house age, proximity to transit and shops, and geographic coordinates for predicting unit-area property prices.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/477/real%2Bestate%2Bvaluation",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "housing",
+    "taiwan",
+    "urban-economics",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Real Estate Valuation — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/477/real%2Bestate%2Bvaluation",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5J30W",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "property observations"
+  },
+  "citation": {
+    "paper_title": "Real Estate Valuation",
+    "paper_url": "https://doi.org/10.24432/C5J30W",
+    "doi": "10.24432/C5J30W",
+    "authors": [
+      "I-Cheng Yeh"
+    ]
+  }
+}

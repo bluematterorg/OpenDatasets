@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "id": "aids-clinical-trials-group-175",
+  "slug": "aids-clinical-trials-group-175",
+  "name": "AIDS Clinical Trials Group Study 175",
+  "description": "Clinical and categorical variables associated with participants in AIDS Clinical Trials Group Study 175, supporting retrospective modeling of clinical outcomes.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/890/aids%2Bclinical%2Btrials",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "clinical-risk-prediction",
+    "tabular-classification"
+  ],
+  "tags": [
+    "clinical-trial",
+    "hiv",
+    "clinical-outcomes",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Original dataset terms require review",
+    "commercial_use": "unknown",
+    "notes": "UCI directs readers to the linked original dataset for licensing; no open or commercial-use claim is made."
+  },
+  "source_references": [
+    {
+      "title": "AIDS Clinical Trials Group Study 175 — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/890/aids%2Bclinical%2Btrials",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5ZG8F",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited. Licensing review remains incomplete."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "participants"
+  },
+  "citation": {
+    "paper_title": "AIDS Clinical Trials Group Study 175",
+    "paper_url": "https://doi.org/10.24432/C5ZG8F",
+    "doi": "10.24432/C5ZG8F"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "id": "steel-plates-faults",
+  "slug": "steel-plates-faults",
+  "name": "Steel Plates Faults",
+  "description": "Engineered features describing geometry and appearance of steel plate faults assigned to seven categories. This is a feature table, not a raw image dataset.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/198/steel%2Bplates%2Bfaults",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "defect-detection"
+  ],
+  "tags": [
+    "manufacturing",
+    "steel",
+    "quality-control",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Steel Plates Faults — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/198/steel%2Bplates%2Bfaults",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5J88N",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "records"
+  },
+  "citation": {
+    "paper_title": "Steel Plates Faults",
+    "paper_url": "https://doi.org/10.24432/C5J88N",
+    "doi": "10.24432/C5J88N",
+    "authors": [
+      "M. Buscema",
+      "S. Terzi",
+      "W. Tastle"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "id": "wireless-indoor-localization",
+  "slug": "wireless-indoor-localization",
+  "name": "Wireless Indoor Localization",
+  "description": "Smartphone measurements of seven Wi-Fi signal strengths, with four rooms as location classes. Supports signal fingerprinting and indoor positioning research.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/422/wireless%2Bindoor%2Blocalization",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular",
+    "sensor"
+  ],
+  "tasks": [
+    "tabular-classification"
+  ],
+  "tags": [
+    "wifi",
+    "indoor-localization",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Wireless Indoor Localization — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/422/wireless%2Bindoor%2Blocalization",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C51880",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 2000,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Wireless Indoor Localization",
+    "paper_url": "https://doi.org/10.24432/C51880",
+    "doi": "10.24432/C51880",
+    "authors": [
+      "Rajen Bhatt"
+    ]
+  }
+}

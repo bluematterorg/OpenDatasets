@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "hcc-survival",
+  "slug": "hcc-survival",
+  "name": "HCC Survival",
+  "description": "Clinical features selected using hepatocellular carcinoma management guidelines and collected at a Portuguese university hospital, for exploratory survival prediction.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/423/hcc%2Bsur",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "clinical-risk-prediction",
+    "tabular-classification"
+  ],
+  "tags": [
+    "hepatocellular-carcinoma",
+    "survival",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "HCC Survival — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/423/hcc%2Bsur",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5TS4S",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "patients"
+  },
+  "citation": {
+    "paper_title": "HCC Survival",
+    "paper_url": "https://doi.org/10.24432/C5TS4S",
+    "doi": "10.24432/C5TS4S"
+  }
+}

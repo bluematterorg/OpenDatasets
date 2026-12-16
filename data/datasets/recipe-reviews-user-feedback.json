@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "recipe-reviews-user-feedback",
+  "slug": "recipe-reviews-user-feedback",
+  "name": "Recipe Reviews and User Feedback",
+  "description": "Recipe review comments and associated interaction metadata, including timestamps and voting information, for studying sentiment and user feedback on culinary websites.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/911/recipe%2Breviews%2Band%2Buser%2Bfeedback%2Bdataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "nlp",
+    "tabular"
+  ],
+  "tasks": [
+    "sentiment-analysis",
+    "text-classification"
+  ],
+  "tags": [
+    "food-reviews",
+    "user-feedback",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "CC BY 4.0 deposit; upstream rights not fully reviewed",
+    "commercial_use": "unknown",
+    "notes": "UCI states CC BY 4.0; rights in the upstream source material have not been independently reviewed."
+  },
+  "source_references": [
+    {
+      "title": "Recipe Reviews and User Feedback — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/911/recipe%2Breviews%2Band%2Buser%2Bfeedback%2Bdataset",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5FG95",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited. Licensing review remains incomplete."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "reviews"
+  },
+  "citation": {
+    "paper_title": "Recipe Reviews and User Feedback",
+    "paper_url": "https://doi.org/10.24432/C5FG95",
+    "doi": "10.24432/C5FG95",
+    "authors": [
+      "Amir Ali",
+      "Stanislaw Matuszewski",
+      "Jacek Czupyt"
+    ]
+  },
+  "languages": [
+    "en"
+  ]
+}

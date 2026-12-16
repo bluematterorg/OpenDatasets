@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "id": "gas-turbine-emissions-co-nox",
+  "slug": "gas-turbine-emissions-co-nox",
+  "name": "Gas Turbine CO and NOx Emission Data Set",
+  "description": "Hourly aggregated measurements from a gas turbine in Turkey for modeling carbon monoxide and nitrogen oxide emissions.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/551/gas%2Bturbine%2Bco%2Band%2Bnox%2Bemission%2Bdata%2Bset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular",
+    "time-series",
+    "sensor"
+  ],
+  "tasks": [
+    "tabular-regression"
+  ],
+  "tags": [
+    "air-pollution",
+    "gas-turbine",
+    "emissions",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Gas Turbine CO and NOx Emission Data Set — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/551/gas%2Bturbine%2Bco%2Band%2Bnox%2Bemission%2Bdata%2Bset",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5WC95",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 36733,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Gas Turbine CO and NOx Emission Data Set",
+    "paper_url": "https://doi.org/10.24432/C5WC95",
+    "doi": "10.24432/C5WC95"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mice-protein-expression",
+  "slug": "mice-protein-expression",
+  "name": "Mice Protein Expression",
+  "description": "Repeated cortical protein-expression measurements from control and trisomic mice, grouped by genotype, learning condition and treatment. The 1,080 measurement rows correspond to 72 mice rather than 1,080 distinct animals.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/342/mice%2Bprotein%2Bexpression",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "clustering"
+  ],
+  "tags": [
+    "proteomics",
+    "neuroscience",
+    "down-syndrome",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "Mice Protein Expression — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/342/mice%2Bprotein%2Bexpression",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C50S3Z",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 1080,
+    "unit": "measurement rows"
+  },
+  "citation": {
+    "paper_title": "Mice Protein Expression",
+    "paper_url": "https://doi.org/10.24432/C50S3Z",
+    "doi": "10.24432/C50S3Z",
+    "authors": [
+      "Clara Higuera",
+      "Katheleen Gardiner",
+      "Krzysztof Cios"
+    ]
+  }
+}

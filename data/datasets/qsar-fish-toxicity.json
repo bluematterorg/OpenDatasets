@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "id": "qsar-fish-toxicity",
+  "slug": "qsar-fish-toxicity",
+  "name": "QSAR fish toxicity",
+  "description": "Chemical descriptors and acute toxicity measurements for fathead minnows, designed for quantitative structure-activity relationship research on aquatic toxicity.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/504/qsar%2Bfish%2Btoxicity",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "molecular-property-prediction",
+    "tabular-regression"
+  ],
+  "tags": [
+    "ecotoxicology",
+    "qsar",
+    "aquatic-toxicity",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "CC BY 4.0 is explicitly stated on the UCI landing page."
+  },
+  "source_references": [
+    {
+      "title": "QSAR fish toxicity — UCI dataset record",
+      "url": "https://archive.ics.uci.edu/dataset/504/qsar%2Bfish%2Btoxicity",
+      "type": "repository"
+    },
+    {
+      "title": "Dataset citation DOI",
+      "url": "https://doi.org/10.24432/C5JG7B",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-15",
+    "notes": "Checked the official repository description and citation. Raw data, independent DOI resolution and benchmark split integrity were not audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 908,
+    "unit": "chemicals"
+  },
+  "citation": {
+    "paper_title": "QSAR fish toxicity",
+    "paper_url": "https://doi.org/10.24432/C5JG7B",
+    "doi": "10.24432/C5JG7B"
+  }
+}
