@@ -53,7 +53,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI lists five instances but the observation count across the time-series tables is not specified."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "meter readings"
   },
   "citation": {
     "paper_title": "High-Resolution Load Dataset from Smart Meters Across Various Cities in Morocco",

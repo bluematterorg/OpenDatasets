@@ -53,7 +53,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI reports conflicting segment and instance counts (16,000 versus 8,000); no verified total is asserted."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "EEG segments"
   },
   "citation": {
     "paper_title": "BEED: Bangalore EEG Epilepsy Dataset",

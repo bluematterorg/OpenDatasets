@@ -47,10 +47,11 @@
     "status": "verified",
     "verified_by": "OpenDatasets metadata curation (AI-assisted)",
     "verified_date": "2026-12-14",
-    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. Text language not established; marked undetermined."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "abstracts"
   },
   "citation": {
     "paper_title": "Inflation Research Abstracts Classification",
@@ -65,5 +66,8 @@
     "data_sources": [
       "https://archive.ics.uci.edu/dataset/1125/inflation%2Bresearch%2Babstracts%2Bclassification"
     ]
-  }
+  },
+  "languages": [
+    "und"
+  ]
 }

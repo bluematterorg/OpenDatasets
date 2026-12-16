@@ -54,7 +54,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "campaigns"
   },
   "citation": {
     "paper_title": "Turkish Crowdfunding Startups",
@@ -70,5 +71,8 @@
     "data_sources": [
       "https://archive.ics.uci.edu/dataset/1025/turkish%2Bcrowdfunding%2Bstartups"
     ]
-  }
+  },
+  "languages": [
+    "tr"
+  ]
 }

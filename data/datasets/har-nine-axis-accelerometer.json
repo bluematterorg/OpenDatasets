@@ -51,7 +51,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. The landing page lists an annotation CSV and 10 instances; the full raw sensor count and availability are not established."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "sensor observations"
   },
   "citation": {
     "paper_title": "Human Activity Recognition Using 9-axis Accelerometer",

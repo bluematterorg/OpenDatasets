@@ -51,7 +51,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "compounds"
   },
   "citation": {
     "paper_title": "ApisTox",

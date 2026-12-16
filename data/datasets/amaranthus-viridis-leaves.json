@@ -50,7 +50,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. The landing page lists 12 instances without clearly defining the image-count unit."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "images"
   },
   "citation": {
     "paper_title": "Amaranthus Viridis leaves",

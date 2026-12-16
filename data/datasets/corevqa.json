@@ -68,5 +68,8 @@
     "data_sources": [
       "https://archive.ics.uci.edu/dataset/1198/corevqa"
     ]
-  }
+  },
+  "languages": [
+    "en"
+  ]
 }

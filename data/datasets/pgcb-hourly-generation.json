@@ -51,7 +51,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI states CC BY 4.0 for its deposit; original PGCB reuse terms have not been independently audited."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "hourly observations"
   },
   "citation": {
     "paper_title": "PGCB Hourly Generation Dataset (Bangladesh)",

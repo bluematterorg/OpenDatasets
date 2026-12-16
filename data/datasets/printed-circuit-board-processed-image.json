@@ -52,7 +52,8 @@
     "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. The dataset is a pixel table rather than a collection of raw PCB photographs."
   },
   "sample_count": {
-    "status": "unknown"
+    "status": "unknown",
+    "unit": "pixels"
   },
   "citation": {
     "paper_title": "Printed Circuit Board Processed Image",
