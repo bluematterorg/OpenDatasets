@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "beed-bangalore-eeg-epilepsy",
+  "slug": "beed-bangalore-eeg-epilepsy",
+  "name": "BEED: Bangalore EEG Epilepsy Dataset",
+  "description": "Multichannel EEG features for studying healthy recordings and several seizure-related categories. Useful for exploratory seizure classification and subject-aware evaluation.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1134/beed%3A%2Bbangalore%2Beeg%2Bepilepsy%2Bdataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "time-series",
+    "sensor",
+    "tabular"
+  ],
+  "tasks": [
+    "seizure-detection",
+    "biomedical-signal-processing"
+  ],
+  "tags": [
+    "eeg",
+    "epilepsy",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "BEED: Bangalore EEG Epilepsy Dataset — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1134/beed%3A%2Bbangalore%2Beeg%2Bepilepsy%2Bdataset",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5K33B",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI reports conflicting segment and instance counts (16,000 versus 8,000); no verified total is asserted."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "EEG segments"
+  },
+  "citation": {
+    "paper_title": "BEED: Bangalore EEG Epilepsy Dataset",
+    "paper_url": "https://doi.org/10.24432/C5K33B",
+    "doi": "10.24432/C5K33B",
+    "authors": [
+      "Najmusseher",
+      "Nizar Banu P K"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2024. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1134/beed%3A%2Bbangalore%2Beeg%2Bepilepsy%2Bdataset"
+    ]
+  }
+}

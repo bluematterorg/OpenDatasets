@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "neurofibromatosis-type1-clinical",
+  "slug": "neurofibromatosis-type1-clinical",
+  "name": "Neurofibromatosis Type 1; Clinical Symptoms of Familial and Sporadic Cases",
+  "description": "Clinical attributes from a national neurofibromatosis type 1 study, including symptom indicators and familial or sporadic case information. Supports exploratory classification research.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1162/neurofibromatosis%2Btype%2B1%2Bclinical%2Bsymptoms%2Bof%2Bfamilial%2Band%2Bsporadic%2Bcases",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "clinical-risk-prediction"
+  ],
+  "tags": [
+    "neurofibromatosis",
+    "clinical-data",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Neurofibromatosis Type 1; Clinical Symptoms of Familial and Sporadic Cases — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1162/neurofibromatosis%2Btype%2B1%2Bclinical%2Bsymptoms%2Bof%2Bfamilial%2Band%2Bsporadic%2Bcases",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.5505/TurkHijyen.2025.06337",
+      "type": "original_paper",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. The source reports 331 probands but its familial and sporadic subgroup figures do not sum to this total; subgroup counts are omitted."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 331,
+    "unit": "probands"
+  },
+  "citation": {
+    "paper_title": "A machine learning approach for predicting familial and sporadic disease cases based on clinical symptoms: introduction of a new dataset",
+    "paper_url": "https://doi.org/10.5505/TurkHijyen.2025.06337",
+    "doi": "10.5505/TurkHijyen.2025.06337",
+    "authors": [
+      "P. Sharafi",
+      "Hilal Arslan",
+      "S. Ersoy Evans",
+      "Ali Varan",
+      "Ş. Ayter"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1162/neurofibromatosis%2Btype%2B1%2Bclinical%2Bsymptoms%2Bof%2Bfamilial%2Band%2Bsporadic%2Bcases"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "id": "inflation-research-abstracts",
+  "slug": "inflation-research-abstracts",
+  "name": "Inflation Research Abstracts Classification",
+  "description": "Scientific abstracts concerning inflation in economics, organized for classification according to whether machine learning methods are used.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1125/inflation%2Bresearch%2Babstracts%2Bclassification",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "tasks": [
+    "text-classification"
+  ],
+  "tags": [
+    "economics",
+    "scientific-literature",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Inflation Research Abstracts Classification — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1125/inflation%2Bresearch%2Babstracts%2Bclassification",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5ZC9S",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. Text language not established; marked undetermined."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "abstracts"
+  },
+  "citation": {
+    "paper_title": "Inflation Research Abstracts Classification",
+    "paper_url": "https://doi.org/10.24432/C5ZC9S",
+    "doi": "10.24432/C5ZC9S",
+    "authors": [
+      "D. Gonzalez"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1125/inflation%2Bresearch%2Babstracts%2Bclassification"
+    ]
+  },
+  "languages": [
+    "und"
+  ]
+}

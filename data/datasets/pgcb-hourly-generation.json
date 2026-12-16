@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "pgcb-hourly-generation",
+  "slug": "pgcb-hourly-generation",
+  "name": "PGCB Hourly Generation Dataset (Bangladesh)",
+  "description": "Hourly electricity demand, generation and load-shedding figures from Bangladesh's national transmission system, including generation-source breakdowns.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1175/pgcb%2Bhourly%2Bgeneration%2Bdataset%2B%28bangladesh%29",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "time-series",
+    "tabular"
+  ],
+  "tasks": [
+    "demand-forecasting",
+    "time-series-forecasting"
+  ],
+  "tags": [
+    "bangladesh",
+    "electricity",
+    "power-grid",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "CC BY 4.0 deposit; upstream rights not fully verified",
+    "commercial_use": "unknown",
+    "notes": "UCI states CC BY 4.0 for its deposit; original PGCB reuse terms have not been independently audited."
+  },
+  "source_references": [
+    {
+      "title": "PGCB Hourly Generation Dataset (Bangladesh) — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1175/pgcb%2Bhourly%2Bgeneration%2Bdataset%2B%28bangladesh%29",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C59P6V",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "provisional",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited. UCI states CC BY 4.0 for its deposit; original PGCB reuse terms have not been independently audited."
+  },
+  "sample_count": {
+    "status": "unknown",
+    "unit": "hourly observations"
+  },
+  "citation": {
+    "paper_title": "PGCB Hourly Generation Dataset (Bangladesh)",
+    "paper_url": "https://doi.org/10.24432/C59P6V",
+    "doi": "10.24432/C59P6V"
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1175/pgcb%2Bhourly%2Bgeneration%2Bdataset%2B%28bangladesh%29"
+    ]
+  }
+}

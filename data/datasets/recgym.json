@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "recgym",
+  "slug": "recgym",
+  "name": "RecGym: Gym Workouts Recognition Dataset with IMU and Capacitive Sensor",
+  "description": "Wearable inertial and body-capacitance readings collected during gym exercise and non-exercise periods, covering five sessions per participant across ten participants.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1128/recgym%3A%2Bgym%2Bworkouts%2Brecognition%2Bdataset%2Bwith%2Bimu%2Band%2Bcapacitive%2Bsensor-7",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "sensor",
+    "time-series"
+  ],
+  "tasks": [
+    "activity-recognition"
+  ],
+  "tags": [
+    "fitness",
+    "imu",
+    "wearables",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "RecGym: Gym Workouts Recognition Dataset with IMU and Capacitive Sensor — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1128/recgym%3A%2Bgym%2Bworkouts%2Brecognition%2Bdataset%2Bwith%2Bimu%2Band%2Bcapacitive%2Bsensor-7",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5PW4K",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 50,
+    "unit": "sessions"
+  },
+  "citation": {
+    "paper_title": "RecGym: Gym Workouts Recognition Dataset with IMU and Capacitive Sensor",
+    "paper_url": "https://doi.org/10.24432/C5PW4K",
+    "doi": "10.24432/C5PW4K",
+    "authors": [
+      "Sizhen Bian",
+      "Paul Lukowicz"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1128/recgym%3A%2Bgym%2Bworkouts%2Brecognition%2Bdataset%2Bwith%2Bimu%2Band%2Bcapacitive%2Bsensor-7"
+    ]
+  }
+}

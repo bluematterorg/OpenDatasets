@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "id": "hls-cmds",
+  "slug": "hls-cmds",
+  "name": "HLS-CMDS: Heart and Lung Sounds Dataset Recorded from a Clinical Manikin using Digital Stethoscope",
+  "description": "Manikin recordings of individual and mixed cardiac and pulmonary sounds, accompanied by metadata for recording location and sound categories. The recordings are simulated clinical sounds rather than patient recordings.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1202/hls-cmds%3A%2Bheart%2Band%2Blung%2Bsounds%2Bdataset%2Brecorded%2Bfrom%2Ba%2Bclinical%2Bmanikin%2Busing%2Bdigital%2Bstethoscope",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "audio",
+    "tabular"
+  ],
+  "tasks": [
+    "audio-classification",
+    "audio-source-separation"
+  ],
+  "tags": [
+    "auscultation",
+    "cardiopulmonary",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "HLS-CMDS: Heart and Lung Sounds Dataset Recorded from a Clinical Manikin using Digital Stethoscope — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1202/hls-cmds%3A%2Bheart%2Band%2Blung%2Bsounds%2Bdataset%2Brecorded%2Bfrom%2Ba%2Bclinical%2Bmanikin%2Busing%2Bdigital%2Bstethoscope",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.1109/IEEEDATA.2025.3566012",
+      "type": "original_paper",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 535,
+    "unit": "recordings"
+  },
+  "citation": {
+    "paper_title": "Descriptor: Heart and Lung Sounds Dataset Recorded From a Clinical Manikin Using Digital Stethoscope (HLS-CMDS)",
+    "paper_url": "https://doi.org/10.1109/IEEEDATA.2025.3566012",
+    "doi": "10.1109/IEEEDATA.2025.3566012",
+    "authors": [
+      "Yasaman Torabi",
+      "Shahram Shirani",
+      "James P. Reilly"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2025. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1202/hls-cmds%3A%2Bheart%2Band%2Blung%2Bsounds%2Bdataset%2Brecorded%2Bfrom%2Ba%2Bclinical%2Bmanikin%2Busing%2Bdigital%2Bstethoscope"
+    ]
+  }
+}

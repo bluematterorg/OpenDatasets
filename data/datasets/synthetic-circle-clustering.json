@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "synthetic-circle-clustering",
+  "slug": "synthetic-circle-clustering",
+  "name": "Synthetic Circle Data Set",
+  "description": "Artificial two-dimensional point patterns arranged into 100 circles of 100 points each for evaluating clustering methods.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1013/synthetic%2Bcircle%2Bdata%2Bset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "clustering"
+  ],
+  "tags": [
+    "synthetic-data",
+    "clustering-benchmark",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Synthetic Circle Data Set — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1013/synthetic%2Bcircle%2Bdata%2Bset",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C51909",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 10000,
+    "unit": "points"
+  },
+  "citation": {
+    "paper_title": "Synthetic Circle Data Set",
+    "paper_url": "https://doi.org/10.24432/C51909",
+    "doi": "10.24432/C51909"
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2024. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1013/synthetic%2Bcircle%2Bdata%2Bset"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "id": "gas-sensor-array-low-concentration",
+  "slug": "gas-sensor-array-low-concentration",
+  "name": "Gas sensor array low-concentration",
+  "description": "Response measurements from a metal oxide sensor array used in research on recognizing gases at low concentrations.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/1081/gas%2Bsensor%2Barray%2Blow-concentration",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu/"
+  },
+  "modalities": [
+    "sensor",
+    "time-series"
+  ],
+  "tasks": [
+    "tabular-classification",
+    "tabular-regression"
+  ],
+  "tags": [
+    "gas-sensing",
+    "metal-oxide-sensors",
+    "uci-ml-repository"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "The UCI dataset landing page explicitly declares CC BY 4.0."
+  },
+  "source_references": [
+    {
+      "title": "Gas sensor array low-concentration — UCI repository record",
+      "url": "https://archive.ics.uci.edu/dataset/1081/gas%2Bsensor%2Barray%2Blow-concentration",
+      "type": "repository",
+      "notes": "Primary landing page for dataset description, citation and stated license."
+    },
+    {
+      "title": "DOI cited by the UCI dataset record",
+      "url": "https://doi.org/10.24432/C5CK6F",
+      "type": "documentation",
+      "notes": "Persistent identifier supplied in the repository citation; may identify the associated publication rather than a separately registered dataset."
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets metadata curation (AI-assisted)",
+    "verified_date": "2026-12-14",
+    "notes": "Metadata checked against UCI repository landing page; underlying files and DOI resolver not independently audited."
+  },
+  "sample_count": {
+    "status": "verified",
+    "total": 90,
+    "unit": "instances"
+  },
+  "citation": {
+    "paper_title": "Gas sensor array low-concentration",
+    "paper_url": "https://doi.org/10.24432/C5CK6F",
+    "doi": "10.24432/C5CK6F",
+    "authors": [
+      "Fengchun Tian",
+      "Leilei Zhao",
+      "Siyuan Deng"
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Citation year reported by UCI: 2023. Donation date can differ from original publication date.",
+    "data_sources": [
+      "https://archive.ics.uci.edu/dataset/1081/gas%2Bsensor%2Barray%2Blow-concentration"
+    ]
+  }
+}
