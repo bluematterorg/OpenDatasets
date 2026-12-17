@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "id": "v3det",
+  "slug": "v3det",
+  "name": "V3Det",
+  "description": "Vast-vocabulary object detection benchmark with bounding boxes for 13,204 categories, organized into a semantic category hierarchy. Includes a dedicated open-vocabulary setup with base and novel categories.",
+  "homepage_url": "https://v3det.openxlab.org.cn/download",
+  "publisher": {
+    "name": "V3Det Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision"
+  ],
+  "tasks": [
+    "object-detection",
+    "open-vocabulary-object-detection"
+  ],
+  "tags": [
+    "bounding-boxes",
+    "long-tail",
+    "open-vocabulary",
+    "iccv"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Dataset-specific reuse terms were not established from the reviewed primary sources; consult the provider before reuse."
+  },
+  "source_references": [
+    {
+      "title": "V3Det access and documentation",
+      "url": "https://v3det.openxlab.org.cn/download",
+      "type": "official_website"
+    },
+    {
+      "title": "Official V3Det repository",
+      "url": "https://github.com/V3Det/V3Det",
+      "type": "repository"
+    },
+    {
+      "title": "V3Det: Vast Vocabulary Visual Detection Dataset",
+      "url": "https://arxiv.org/abs/2304.03752",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 243038,
+    "unit": "images",
+    "status": "verified",
+    "splits": {
+      "train": 183354,
+      "validation": 29821,
+      "test": 29863
+    },
+    "partition_completeness": "complete",
+    "partition_overlap": "disjoint"
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "citation": {
+    "paper_title": "V3Det: Vast Vocabulary Visual Detection Dataset",
+    "paper_url": "https://arxiv.org/abs/2304.03752"
+  }
+}

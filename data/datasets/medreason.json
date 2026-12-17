@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "medreason",
+  "slug": "medreason",
+  "name": "MedReason",
+  "description": "Medical reasoning training corpus that enriches questions from existing clinical QA datasets with knowledge-graph-informed step-by-step explanations. This is an annotated reasoning derivative, not a new independent source of clinical cases.",
+  "homepage_url": "https://huggingface.co/datasets/UCSC-VLAA/MedReason",
+  "publisher": {
+    "name": "UCSC Visual Learning and Analytics Lab",
+    "type": "academic"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "question-answering",
+    "clinical-reasoning",
+    "instruction-following"
+  ],
+  "tags": [
+    "medical-qa",
+    "knowledge-graphs",
+    "reasoning",
+    "explainable-ai"
+  ],
+  "license": {
+    "name": "Apache-2.0 (dataset card)",
+    "status": "verified_open",
+    "commercial_use": "allowed",
+    "url": "https://huggingface.co/datasets/UCSC-VLAA/MedReason",
+    "notes": "Dataset card declares Apache 2.0; underlying QA source datasets may impose separate obligations. Check each source before reuse.",
+    "spdx_id": "Apache-2.0"
+  },
+  "source_references": [
+    {
+      "title": "MedReason access and documentation",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedReason",
+      "type": "dataset_card"
+    },
+    {
+      "title": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs",
+      "url": "https://arxiv.org/abs/2504.00993",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 32682,
+    "unit": "question-answer pairs",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-04"
+  },
+  "citation": {
+    "paper_title": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs",
+    "paper_url": "https://arxiv.org/abs/2504.00993"
+  }
+}

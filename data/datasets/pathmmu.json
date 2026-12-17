@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "id": "pathmmu",
+  "slug": "pathmmu",
+  "name": "PathMMU",
+  "description": "Pathology-focused multimodal reasoning benchmark with image-based multiple-choice questions and answer explanations. The authors report 33,428 questions and 24,067 images, with expert review of validation and test questions.",
+  "homepage_url": "https://huggingface.co/datasets/jamessyx/PathMMU",
+  "publisher": {
+    "name": "PathMMU Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "visual-question-answering",
+    "medical-visual-question-answering",
+    "multimodal-reasoning"
+  ],
+  "tags": [
+    "pathology",
+    "medical-imaging",
+    "expert-review",
+    "eccv"
+  ],
+  "license": {
+    "name": "CC BY-ND 4.0 with access terms",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "url": "https://huggingface.co/datasets/jamessyx/PathMMU",
+    "notes": "The data card lists CC BY-ND 4.0 and requires approval and acceptable-use agreement. Review access terms and underlying image rights before commercial use or redistribution."
+  },
+  "source_references": [
+    {
+      "title": "PathMMU access and documentation",
+      "url": "https://huggingface.co/datasets/jamessyx/PathMMU",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official evaluation repository",
+      "url": "https://github.com/PathMMU-Benchmark/PathMMU",
+      "type": "repository"
+    },
+    {
+      "title": "PathMMU: A Massive Multimodal Expert-Level Benchmark for Understanding and Reasoning in Pathology",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7899_ECCV_2024_paper.php",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 33428,
+    "unit": "questions",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "citation": {
+    "paper_title": "PathMMU: A Massive Multimodal Expert-Level Benchmark for Understanding and Reasoning in Pathology",
+    "paper_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7899_ECCV_2024_paper.php"
+  }
+}

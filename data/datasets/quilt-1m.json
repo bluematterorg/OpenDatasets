@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "id": "quilt-1m",
+  "slug": "quilt-1m",
+  "name": "Quilt-1M",
+  "description": "Histopathology image-text corpus for vision-language representation learning. Combines frames and captions extracted from educational pathology videos with other pathology image-text sources; the paper distinguishes the video-derived pairs from the full million-pair collection.",
+  "homepage_url": "https://quilt1m.github.io/",
+  "publisher": {
+    "name": "University of Washington",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "image-text-retrieval",
+    "image-captioning",
+    "representation-learning",
+    "medical-image-analysis"
+  ],
+  "tags": [
+    "histopathology",
+    "pathology",
+    "medical-imaging",
+    "neurips"
+  ],
+  "license": {
+    "name": "Research-only distribution terms",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://papers.nips.cc/paper_files/paper/2023/file/775ec578876fa6812c062644964b9870-Supplemental-Datasets_and_Benchmarks.pdf",
+    "notes": "Authors describe MIT distribution of derived data but expressly limit it to research use; do not infer unrestricted reuse of educational videos or images."
+  },
+  "source_references": [
+    {
+      "title": "Quilt-1M access and documentation",
+      "url": "https://quilt1m.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Author datasheet and distribution terms",
+      "url": "https://papers.nips.cc/paper_files/paper/2023/file/775ec578876fa6812c062644964b9870-Supplemental-Datasets_and_Benchmarks.pdf",
+      "type": "documentation"
+    },
+    {
+      "title": "Quilt-1M: One Million Image-Text Pairs for Histopathology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38742142/",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "citation": {
+    "paper_title": "Quilt-1M: One Million Image-Text Pairs for Histopathology",
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/38742142/"
+  }
+}

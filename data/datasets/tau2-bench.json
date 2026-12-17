@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "id": "tau2-bench",
+  "slug": "tau2-bench",
+  "name": "Tau2-Bench",
+  "description": "Conversational tool-use and coordination benchmark for customer-service agents, introduced with a dual-control telecommunications environment where both user and assistant can act. Later releases include multilingual and voice variants; use the corresponding version's evaluation protocol.",
+  "homepage_url": "https://github.com/sierra-research/tau2-bench",
+  "publisher": {
+    "name": "Sierra Research and Collaborators",
+    "type": "industry"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "dialogue-systems",
+    "tool-use",
+    "agent-evaluation"
+  ],
+  "tags": [
+    "conversational-agents",
+    "customer-service",
+    "dual-control",
+    "tool-use"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Use the license and dataset manifest for the specific version; the original text benchmark is the scope of this record."
+  },
+  "source_references": [
+    {
+      "title": "Tau2-Bench access and documentation",
+      "url": "https://github.com/sierra-research/tau2-bench",
+      "type": "repository"
+    },
+    {
+      "title": "Versioned benchmark releases",
+      "url": "https://github.com/sierra-research/tau2-bench/releases",
+      "type": "documentation"
+    },
+    {
+      "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "url": "https://arxiv.org/abs/2506.07982",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2025-06-09"
+  },
+  "citation": {
+    "paper_title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+    "paper_url": "https://arxiv.org/abs/2506.07982"
+  }
+}

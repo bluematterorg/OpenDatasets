@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sa-3dao",
+  "slug": "sa-3dao",
+  "name": "SAM 3D Artist Objects (SA-3DAO)",
+  "description": "Evaluation set of real-world images paired with artist-created 3D object geometry and layout. The release describes 100 benchmark pairs and 900 additional held-out pairs; it supports evaluation of single-image 3D reconstruction rather than training SAM 3D.",
+  "homepage_url": "https://ai.meta.com/datasets/sa-3dao-sam-3d-artist-objects-downloads/",
+  "publisher": {
+    "name": "Meta AI",
+    "type": "industry"
+  },
+  "modalities": [
+    "vision",
+    "3d"
+  ],
+  "tasks": [
+    "3d-object-reconstruction",
+    "3d-reconstruction"
+  ],
+  "tags": [
+    "sam-3d",
+    "object-geometry",
+    "3d-reconstruction",
+    "benchmark"
+  ],
+  "license": {
+    "name": "Creative Commons BY NC 4.0",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://ai.meta.com/datasets/sa-3dao-sam-3d-artist-objects-downloads/",
+    "notes": "Applies to the stated dataset release; verify any third-party content restrictions.",
+    "spdx_id": "CC-BY-NC-4.0"
+  },
+  "source_references": [
+    {
+      "title": "SAM 3D Artist Objects (SA-3DAO) access and documentation",
+      "url": "https://ai.meta.com/datasets/sa-3dao-sam-3d-artist-objects-downloads/",
+      "type": "official_website"
+    },
+    {
+      "title": "SAM 3D: 3Dfy Anything in Images",
+      "url": "https://ai.meta.com/research/publications/sam-3d-3dfy-anything-in-images/",
+      "type": "original_paper"
+    },
+    {
+      "title": "SAM 3D: 3Dfy Anything in Images",
+      "url": "https://arxiv.org/abs/2511.16624",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Official dataset download page distinguishes 100 benchmark pairs and 900 held-out competition pairs; total includes held-out items."
+  },
+  "sample_count": {
+    "total": 1000,
+    "unit": "image-3d pairs",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-11-19"
+  },
+  "citation": {
+    "paper_title": "SAM 3D: 3Dfy Anything in Images",
+    "paper_url": "https://arxiv.org/abs/2511.16624"
+  }
+}

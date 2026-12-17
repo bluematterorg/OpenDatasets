@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "id": "longvideobench",
+  "slug": "longvideobench",
+  "name": "LongVideoBench",
+  "description": "Evaluation benchmark for long-context video-language understanding using video and subtitle inputs. Its referring-reasoning tasks require finding the relevant segment and reasoning about details within the long sequence.",
+  "homepage_url": "https://huggingface.co/datasets/longvideobench/LongVideoBench",
+  "publisher": {
+    "name": "LongVideoBench Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "video-question-answering",
+    "video-understanding",
+    "multimodal-reasoning"
+  ],
+  "tags": [
+    "long-context",
+    "video-language",
+    "referring-reasoning",
+    "neurips"
+  ],
+  "license": {
+    "name": "Creative Commons BY NC SA 4.0",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://huggingface.co/datasets/longvideobench/LongVideoBench",
+    "notes": "Applies to the stated dataset release; verify any third-party content restrictions.",
+    "spdx_id": "CC-BY-NC-SA-4.0"
+  },
+  "source_references": [
+    {
+      "title": "LongVideoBench access and documentation",
+      "url": "https://huggingface.co/datasets/longvideobench/LongVideoBench",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official project and leaderboard",
+      "url": "https://longvideobench.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Paper dataset license statement",
+      "url": "https://papers.nips.cc/paper_files/paper/2024/file/329ad516cf7a6ac306f29882e9c77558-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "type": "original_paper"
+    },
+    {
+      "title": "LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/329ad516cf7a6ac306f29882e9c77558-Abstract-Datasets_and_Benchmarks_Track.html",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 6678,
+    "unit": "questions",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "citation": {
+    "paper_title": "LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding",
+    "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/329ad516cf7a6ac306f29882e9c77558-Abstract-Datasets_and_Benchmarks_Track.html",
+    "doi": "10.52202/079017-0907"
+  }
+}

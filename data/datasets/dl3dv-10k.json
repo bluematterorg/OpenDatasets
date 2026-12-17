@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dl3dv-10k",
+  "slug": "dl3dv-10k",
+  "name": "DL3DV-10K",
+  "description": "Real-world scene collection for novel-view synthesis and generalizable 3D vision. The dataset has high-resolution videos captured under a consistent protocol, calibrated camera poses and scene metadata; the official benchmark includes 140 scenes.",
+  "homepage_url": "https://dl3dv-10k.github.io/DL3DV-10K/",
+  "publisher": {
+    "name": "DL3DV-10K Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "3d"
+  ],
+  "tasks": [
+    "3d-reconstruction",
+    "novel-view-synthesis",
+    "3d-scene-understanding"
+  ],
+  "tags": [
+    "nerf",
+    "gaussian-splatting",
+    "camera-pose",
+    "3d-vision"
+  ],
+  "license": {
+    "name": "Creative Commons BY NC 4.0",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://github.com/DL3DV-10K/Dataset/blob/main/License.md",
+    "notes": "Published license includes additional DL3DV terms of use; access requires accepting the provider's terms.",
+    "spdx_id": "CC-BY-NC-4.0"
+  },
+  "source_references": [
+    {
+      "title": "DL3DV-10K access and documentation",
+      "url": "https://dl3dv-10k.github.io/DL3DV-10K/",
+      "type": "official_website"
+    },
+    {
+      "title": "Official dataset download instructions",
+      "url": "https://github.com/DL3DV-10K/Dataset",
+      "type": "repository"
+    },
+    {
+      "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+      "url": "https://ieeexplore.ieee.org/document/10654998/",
+      "type": "original_paper"
+    },
+    {
+      "title": "Dataset license or terms",
+      "url": "https://github.com/DL3DV-10K/Dataset/blob/main/License.md",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 10510,
+    "unit": "videos",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "citation": {
+    "paper_title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+    "paper_url": "https://ieeexplore.ieee.org/document/10654998/",
+    "doi": "10.1109/CVPR52733.2024.02092"
+  }
+}

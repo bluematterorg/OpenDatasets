@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "video-mme",
+  "slug": "video-mme",
+  "name": "Video-MME",
+  "description": "Multimodal evaluation collection with short, medium and long videos, questions, audio and subtitles where available. The release comprises 900 videos and 2,700 manually annotated questions across six broad subject domains.",
+  "homepage_url": "https://video-mme.github.io/home_page.html",
+  "publisher": {
+    "name": "Video-MME Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "audio",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "video-question-answering",
+    "video-understanding",
+    "multimodal-reasoning"
+  ],
+  "tags": [
+    "long-video",
+    "video-language",
+    "vlm-evaluation",
+    "cvpr"
+  ],
+  "license": {
+    "name": "Academic research only (custom terms)",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://github.com/MME-Benchmarks/Video-MME",
+    "notes": "Authors prohibit commercial use and redistribution without approval; original video copyright remains with the respective owners."
+  },
+  "source_references": [
+    {
+      "title": "Video-MME access and documentation",
+      "url": "https://video-mme.github.io/home_page.html",
+      "type": "official_website"
+    },
+    {
+      "title": "Official release, evaluation and license",
+      "url": "https://github.com/MME-Benchmarks/Video-MME",
+      "type": "repository"
+    },
+    {
+      "title": "Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis",
+      "url": "https://arxiv.org/abs/2405.21075",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 2700,
+    "unit": "questions",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024-05-31"
+  },
+  "citation": {
+    "paper_title": "Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis",
+    "paper_url": "https://arxiv.org/abs/2405.21075"
+  }
+}

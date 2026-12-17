@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "id": "scicode",
+  "slug": "scicode",
+  "name": "SciCode",
+  "description": "Scientist-curated coding benchmark requiring models to implement numerical and computational solutions to real scientific research problems. Problems span 16 disciplines and are decomposed into testable scientific subproblems.",
+  "homepage_url": "https://github.com/scicode-bench/SciCode",
+  "publisher": {
+    "name": "SciCode Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "code-generation",
+    "scientific-reasoning",
+    "benchmark-evaluation"
+  ],
+  "tags": [
+    "scientific-computing",
+    "research-code",
+    "coding-benchmark",
+    "llm-evaluation"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Dataset-specific reuse terms were not established from the reviewed primary sources; consult the provider before reuse."
+  },
+  "source_references": [
+    {
+      "title": "SciCode access and documentation",
+      "url": "https://github.com/scicode-bench/SciCode",
+      "type": "repository"
+    },
+    {
+      "title": "SciCode: A Research Coding Benchmark Curated by Scientists",
+      "url": "https://arxiv.org/abs/2407.13168",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 80,
+    "unit": "research problems",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024-07-18"
+  },
+  "citation": {
+    "paper_title": "SciCode: A Research Coding Benchmark Curated by Scientists",
+    "paper_url": "https://arxiv.org/abs/2407.13168"
+  }
+}
