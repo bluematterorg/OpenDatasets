@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "id": "voicebench",
+  "slug": "voicebench",
+  "name": "VoiceBench",
+  "description": "Benchmark for voice assistants built on language models, evaluating spoken-instruction comprehension, reasoning, response quality and robustness across curated voice inputs. The project has added human-recorded speech and diverse-accent subsets.",
+  "homepage_url": "https://huggingface.co/datasets/hlt-lab/voicebench",
+  "publisher": {
+    "name": "HLT Lab",
+    "type": "academic"
+  },
+  "modalities": [
+    "audio",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "speech-understanding",
+    "question-answering",
+    "instruction-following"
+  ],
+  "tags": [
+    "voice-assistants",
+    "speech-language",
+    "audio-evaluation",
+    "llm"
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "status": "verified_open",
+    "commercial_use": "allowed",
+    "url": "https://huggingface.co/datasets/hlt-lab/voicebench",
+    "notes": "Applies to the dataset release as declared by the official data card; check third-party source terms.",
+    "spdx_id": "Apache-2.0"
+  },
+  "source_references": [
+    {
+      "title": "VoiceBench access and documentation",
+      "url": "https://huggingface.co/datasets/hlt-lab/voicebench",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official benchmark updates",
+      "url": "https://github.com/MatthewCYM/VoiceBench",
+      "type": "repository"
+    },
+    {
+      "title": "VoiceBench: Benchmarking LLM-Based Voice Assistants",
+      "url": "https://arxiv.org/abs/2410.17196",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2024-10-22"
+  },
+  "citation": {
+    "paper_title": "VoiceBench: Benchmarking LLM-Based Voice Assistants",
+    "paper_url": "https://arxiv.org/abs/2410.17196"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mmau",
+  "slug": "mmau",
+  "name": "MMAU (Massive Multi-Task Audio Understanding)",
+  "description": "Evaluation dataset of about 10,000 audio clips accompanied by human-annotated questions and answers. Covers expert-level perception and reasoning for speech, environmental sound and music across 27 skills, with a revised 2025 version and a maintained evaluation service.",
+  "homepage_url": "https://mmaubench.github.io/",
+  "publisher": {
+    "name": "MMAU Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "audio",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "audio-understanding",
+    "audio-question-answering",
+    "multimodal-reasoning"
+  ],
+  "tags": [
+    "audio-language",
+    "audio-reasoning",
+    "sound",
+    "music"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Consult the official linked dataset cards for the selected release and the terms of source audio."
+  },
+  "source_references": [
+    {
+      "title": "MMAU (Massive Multi-Task Audio Understanding) access and documentation",
+      "url": "https://mmaubench.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Official evaluation repository and version updates",
+      "url": "https://github.com/Sakshi113/mmau/blob/main/README.md",
+      "type": "repository"
+    },
+    {
+      "title": "MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark",
+      "url": "https://arxiv.org/abs/2410.19168",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2024-10-24"
+  },
+  "citation": {
+    "paper_title": "MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark",
+    "paper_url": "https://arxiv.org/abs/2410.19168"
+  }
+}

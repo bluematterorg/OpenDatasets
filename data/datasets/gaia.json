@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "id": "gaia",
+  "slug": "gaia",
+  "name": "GAIA: General AI Assistants Benchmark",
+  "description": "A multi-level evaluation of general AI assistants using real-world questions that require reasoning, tool use, information retrieval and sometimes accompanying files. Validation examples and test questions are gated to reduce benchmark leakage; test answers remain private.",
+  "homepage_url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+  "publisher": {
+    "name": "GAIA Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "question-answering",
+    "information-retrieval",
+    "agent-evaluation"
+  ],
+  "tags": [
+    "ai-agents",
+    "tool-use",
+    "reasoning",
+    "benchmark"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Access is gated; the dataset card requests that evaluation questions not be redistributed in crawlable form."
+  },
+  "source_references": [
+    {
+      "title": "GAIA: General AI Assistants Benchmark access and documentation",
+      "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+      "type": "dataset_card"
+    },
+    {
+      "title": "GAIA: a benchmark for General AI Assistants",
+      "url": "https://arxiv.org/abs/2311.12983",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023-11-21"
+  },
+  "citation": {
+    "paper_title": "GAIA: a benchmark for General AI Assistants",
+    "paper_url": "https://arxiv.org/abs/2311.12983"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "id": "proteingym",
+  "slug": "proteingym",
+  "name": "ProteinGym",
+  "description": "Curated benchmark suite of deep mutational scanning measurements and clinical mutation pathogenicity annotations for assessing protein fitness predictors and protein design models. Multiple releases and supervised and zero-shot evaluation protocols are maintained by the project.",
+  "homepage_url": "https://proteingym.org/benchmarks",
+  "publisher": {
+    "name": "OATML and Marks Lab",
+    "type": "academic"
+  },
+  "modalities": [
+    "tabular",
+    "other"
+  ],
+  "tasks": [
+    "protein-function-prediction",
+    "protein-design",
+    "mutation-effect-prediction"
+  ],
+  "tags": [
+    "protein",
+    "bioinformatics",
+    "protein-fitness",
+    "computational-biology"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "The project code uses MIT; the compiled experimental and clinical data may be governed by original sources. Review dataset-specific terms."
+  },
+  "source_references": [
+    {
+      "title": "ProteinGym access and documentation",
+      "url": "https://proteingym.org/benchmarks",
+      "type": "official_website"
+    },
+    {
+      "title": "Official benchmark data and release documentation",
+      "url": "https://github.com/OATML-Markslab/ProteinGym",
+      "type": "repository"
+    },
+    {
+      "title": "AWS Open Data registry",
+      "url": "https://registry.opendata.aws/proteingym/",
+      "type": "archive"
+    },
+    {
+      "title": "ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38106144/",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023-12"
+  },
+  "citation": {
+    "paper_title": "ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction",
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/38106144/",
+    "doi": "10.1101/2023.12.07.570727"
+  }
+}

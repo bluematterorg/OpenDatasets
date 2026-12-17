@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "id": "osworld",
+  "slug": "osworld",
+  "name": "OSWorld",
+  "description": "Benchmark of executable computer-use tasks in realistic virtual desktop environments. Tests multimodal agents' ability to complete open-ended operations in applications and across workflows. The original 2024 release has 369 tasks; later verified and 2.0 releases are documented by the project.",
+  "homepage_url": "https://os-world.github.io/",
+  "publisher": {
+    "name": "OSWorld Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "gui-grounding",
+    "agent-evaluation",
+    "instruction-following"
+  ],
+  "tags": [
+    "computer-use",
+    "desktop-agents",
+    "operating-systems",
+    "neurips"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Tasks, environments and third-party software may have different terms; software license does not establish a dataset-wide license."
+  },
+  "source_references": [
+    {
+      "title": "OSWorld access and documentation",
+      "url": "https://os-world.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Official executable benchmark",
+      "url": "https://github.com/xlang-ai/OSWorld",
+      "type": "repository"
+    },
+    {
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2404.07972",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 369,
+    "unit": "original benchmark tasks",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024-04-11"
+  },
+  "citation": {
+    "paper_title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+    "paper_url": "https://arxiv.org/abs/2404.07972"
+  }
+}

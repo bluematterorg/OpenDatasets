@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mmstar",
+  "slug": "mmstar",
+  "name": "MMStar",
+  "description": "Vision-language evaluation set of 1,500 carefully filtered image-question samples, selected from candidate questions to increase the need for visual evidence and reduce potential leakage from text-only model training. It is a curated benchmark, not a claim of newly collected images.",
+  "homepage_url": "https://huggingface.co/datasets/xiaohei1/MMStar",
+  "publisher": {
+    "name": "Shanghai AI Laboratory and Collaborators",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "visual-question-answering",
+    "multimodal-reasoning",
+    "benchmark-evaluation"
+  ],
+  "tags": [
+    "vlm",
+    "vision-dependency",
+    "data-contamination",
+    "neurips"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Curated from multiple existing sources; check source-specific image and annotation terms."
+  },
+  "source_references": [
+    {
+      "title": "MMStar access and documentation",
+      "url": "https://huggingface.co/datasets/xiaohei1/MMStar",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official evaluation code",
+      "url": "https://github.com/MMStar-Benchmark/MMStar",
+      "type": "repository"
+    },
+    {
+      "title": "Are We on the Right Way for Evaluating Large Vision-Language Models?",
+      "url": "https://mmstar-benchmark.github.io/",
+      "type": "original_paper"
+    },
+    {
+      "title": "Are We on the Right Way for Evaluating Large Vision-Language Models?",
+      "url": "https://arxiv.org/abs/2403.20330",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 1500,
+    "unit": "evaluation samples",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024-04"
+  },
+  "citation": {
+    "paper_title": "Are We on the Right Way for Evaluating Large Vision-Language Models?",
+    "paper_url": "https://arxiv.org/abs/2403.20330"
+  }
+}

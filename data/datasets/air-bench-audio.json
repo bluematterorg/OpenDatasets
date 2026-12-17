@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "air-bench-audio",
+  "slug": "air-bench-audio",
+  "name": "AIR-Bench (Audio Instruction Benchmark)",
+  "description": "Audio-language evaluation benchmark with foundation and chat tasks for speech, natural sounds and music. Measures audio perception and open-ended instruction comprehension; distinct from the unrelated information-retrieval benchmark also named AIR-Bench.",
+  "homepage_url": "https://github.com/OFA-Sys/AIR-Bench",
+  "publisher": {
+    "name": "OFA-Sys Research Team",
+    "type": "industry"
+  },
+  "modalities": [
+    "audio",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "audio-understanding",
+    "audio-question-answering",
+    "instruction-following"
+  ],
+  "tags": [
+    "audio-instruction",
+    "audio-language",
+    "speech",
+    "acl"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Download instructions and original audio source terms are documented by the official project; no blanket audio reuse grant established."
+  },
+  "source_references": [
+    {
+      "title": "AIR-Bench (Audio Instruction Benchmark) access and documentation",
+      "url": "https://github.com/OFA-Sys/AIR-Bench",
+      "type": "repository"
+    },
+    {
+      "title": "Original preprint",
+      "url": "https://arxiv.org/abs/2402.07729",
+      "type": "original_paper"
+    },
+    {
+      "title": "AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension",
+      "url": "https://aclanthology.org/2024.acl-long.109/",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2024-02-12"
+  },
+  "citation": {
+    "paper_title": "AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension",
+    "paper_url": "https://aclanthology.org/2024.acl-long.109/"
+  }
+}

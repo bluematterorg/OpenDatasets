@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "id": "medxpertqa",
+  "slug": "medxpertqa",
+  "name": "MedXpertQA",
+  "description": "Expert-level medical reasoning and understanding benchmark with text-only and multimodal subsets. Questions span 17 specialties and 11 body systems, including challenging clinical scenarios and image interpretation.",
+  "homepage_url": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+  "publisher": {
+    "name": "Tsinghua University C3I",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "question-answering",
+    "medical-visual-question-answering",
+    "clinical-reasoning"
+  ],
+  "tags": [
+    "medical-qa",
+    "clinical-reasoning",
+    "expert-level",
+    "llm-evaluation"
+  ],
+  "license": {
+    "name": "MIT (dataset card); research-purpose statement",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "url": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+    "notes": "Dataset card declares MIT, while the project disclaimer describes research-only use. No blanket commercial permission asserted; examine source and image terms."
+  },
+  "source_references": [
+    {
+      "title": "MedXpertQA access and documentation",
+      "url": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official project and research disclaimer",
+      "url": "https://medxpertqa.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding",
+      "url": "https://arxiv.org/abs/2501.18362",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 4460,
+    "unit": "questions",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-01"
+  },
+  "citation": {
+    "paper_title": "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding",
+    "paper_url": "https://arxiv.org/abs/2501.18362"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ct-rate",
+  "slug": "ct-rate",
+  "name": "CT-RATE",
+  "description": "A multimodal chest computed tomography dataset pairing non-contrast CT volumes with radiology reports, abnormality labels and metadata. The release describes 25,692 unique CT scans (50,188 reconstructed volumes) from 21,304 patients.",
+  "homepage_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+  "publisher": {
+    "name": "CT-RATE Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "3d",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "medical-image-analysis",
+    "medical-image-classification",
+    "report-generation",
+    "image-text-retrieval"
+  ],
+  "tags": [
+    "chest-ct",
+    "radiology",
+    "medical-imaging",
+    "vision-language"
+  ],
+  "license": {
+    "name": "Creative Commons BY NC SA 4.0",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+    "notes": "Dataset card limits use to academic, research and educational purposes; commercial exploitation requires separate permission.",
+    "spdx_id": "CC-BY-NC-SA-4.0"
+  },
+  "source_references": [
+    {
+      "title": "CT-RATE access and documentation",
+      "url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Developing Generalist Foundation Models from a Multimodal Dataset for 3D Computed Tomography",
+      "url": "https://arxiv.org/abs/2403.17834",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 50188,
+    "unit": "reconstructed ct volumes",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2024-03"
+  },
+  "citation": {
+    "paper_title": "Developing Generalist Foundation Models from a Multimodal Dataset for 3D Computed Tomography",
+    "paper_url": "https://arxiv.org/abs/2403.17834"
+  }
+}

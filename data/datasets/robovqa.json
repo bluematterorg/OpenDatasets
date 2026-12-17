@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "id": "robovqa",
+  "slug": "robovqa",
+  "name": "RoboVQA",
+  "description": "Robotics-oriented video-language data for long-horizon planning and reasoning. Records roughly 238 hours of activities performed by a robot, a human and a human using a grasping tool in shared office environments, paired with language annotations.",
+  "homepage_url": "https://robovqa.github.io/",
+  "publisher": {
+    "name": "RoboVQA Research Team",
+    "type": "industry"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "video-question-answering",
+    "robot-manipulation",
+    "embodied-reasoning"
+  ],
+  "tags": [
+    "robotics",
+    "video-language",
+    "long-horizon",
+    "embodied-ai"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "The official project links the public dataset; reuse conditions must be checked at the actual distribution source."
+  },
+  "source_references": [
+    {
+      "title": "RoboVQA access and documentation",
+      "url": "https://robovqa.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "RoboVQA: Multimodal Long-Horizon Reasoning for Robotics",
+      "url": "https://arxiv.org/abs/2311.00899",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "citation": {
+    "paper_title": "RoboVQA: Multimodal Long-Horizon Reasoning for Robotics",
+    "paper_url": "https://arxiv.org/abs/2311.00899"
+  }
+}

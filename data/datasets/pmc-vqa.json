@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "id": "pmc-vqa",
+  "slug": "pmc-vqa",
+  "name": "PMC-VQA",
+  "description": "Medical visual question answering from biomedical figures in PubMed Central Open Access articles. Version 1 has approximately 227,000 question-answer pairs associated with approximately 149,000 images, including a manually verified evaluation subset; the noncompound-image revision is documented on the same card.",
+  "homepage_url": "https://huggingface.co/datasets/RadGenome/PMC-VQA",
+  "publisher": {
+    "name": "PMC-VQA Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "visual-question-answering",
+    "medical-visual-question-answering"
+  ],
+  "tags": [
+    "medical-imaging",
+    "pubmed-central",
+    "vqa",
+    "instruction-tuning"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution-ShareAlike (version not specified)",
+    "status": "custom_permissive",
+    "commercial_use": "allowed",
+    "url": "https://huggingface.co/datasets/RadGenome/PMC-VQA",
+    "notes": "Authors state the final dataset is under CC BY-SA licenses; individual source papers have their own specific license versions."
+  },
+  "source_references": [
+    {
+      "title": "PMC-VQA access and documentation",
+      "url": "https://huggingface.co/datasets/RadGenome/PMC-VQA",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Original preprint",
+      "url": "https://arxiv.org/abs/2305.10415",
+      "type": "original_paper"
+    },
+    {
+      "title": "Development of a large-scale medical visual question-answering dataset",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39709495/",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023-05-17"
+  },
+  "citation": {
+    "paper_title": "Development of a large-scale medical visual question-answering dataset",
+    "paper_url": "https://pubmed.ncbi.nlm.nih.gov/39709495/",
+    "doi": "10.1038/s43856-024-00709-2"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "id": "paperbench",
+  "slug": "paperbench",
+  "name": "PaperBench",
+  "description": "Research replication benchmark in which AI agents implement and reproduce work from 20 ICML 2024 papers. Researcher-approved hierarchical rubrics decompose replication into 8,316 gradable criteria, enabling assessment of implementation and experiment execution.",
+  "homepage_url": "https://github.com/openai/frontier-evals/blob/main/project/paperbench/README.md",
+  "publisher": {
+    "name": "OpenAI",
+    "type": "industry"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "code-generation",
+    "agent-evaluation",
+    "benchmark-evaluation"
+  ],
+  "tags": [
+    "scientific-research",
+    "research-reproducibility",
+    "coding-agents",
+    "icml"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Refer to released rubric and code terms and the copyright of the underlying research papers separately."
+  },
+  "source_references": [
+    {
+      "title": "PaperBench access and documentation",
+      "url": "https://github.com/openai/frontier-evals/blob/main/project/paperbench/README.md",
+      "type": "repository"
+    },
+    {
+      "title": "Official release",
+      "url": "https://openai.com/index/paperbench/",
+      "type": "official_website"
+    },
+    {
+      "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+      "url": "https://proceedings.mlr.press/v267/starace25a.html",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 20,
+    "unit": "research-paper replication tasks",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-04-02"
+  },
+  "citation": {
+    "paper_title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+    "paper_url": "https://proceedings.mlr.press/v267/starace25a.html"
+  }
+}

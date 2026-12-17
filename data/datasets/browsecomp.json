@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "id": "browsecomp",
+  "slug": "browsecomp",
+  "name": "BrowseComp",
+  "description": "Human-authored fact-seeking questions with short reference answers designed to measure persistent web research and evidence discovery by browsing agents. The evaluation uses difficult questions rather than simulating the entire distribution of user requests.",
+  "homepage_url": "https://openai.com/index/browsecomp/",
+  "publisher": {
+    "name": "OpenAI",
+    "type": "industry"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "question-answering",
+    "information-retrieval",
+    "agent-evaluation"
+  ],
+  "tags": [
+    "web-browsing",
+    "deep-research",
+    "tool-use",
+    "llm-evaluation"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Dataset-specific reuse terms were not established from the reviewed primary sources; consult the provider before reuse."
+  },
+  "source_references": [
+    {
+      "title": "BrowseComp access and documentation",
+      "url": "https://openai.com/index/browsecomp/",
+      "type": "official_website"
+    },
+    {
+      "title": "Evaluation repository",
+      "url": "https://github.com/openai/simple-evals",
+      "type": "repository"
+    },
+    {
+      "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+      "url": "https://arxiv.org/abs/2504.12516",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 1266,
+    "unit": "questions",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-04-10"
+  },
+  "citation": {
+    "paper_title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+    "paper_url": "https://arxiv.org/abs/2504.12516"
+  }
+}

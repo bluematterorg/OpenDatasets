@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openvid-1m",
+  "slug": "openvid-1m",
+  "name": "OpenVid-1M",
+  "description": "Curated high-quality video and caption pairs for text-conditioned video generation. The published collection exceeds one million pairs; the OpenVidHD-0.4M high-resolution subset is included in this catalog record, not counted separately.",
+  "homepage_url": "https://huggingface.co/datasets/nkp37/OpenVid-1M",
+  "publisher": {
+    "name": "Nanjing University PCA Lab",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "text-to-video-generation",
+    "video-generation",
+    "video-captioning"
+  ],
+  "tags": [
+    "video-generation",
+    "diffusion-models",
+    "video-text",
+    "iclr"
+  ],
+  "license": {
+    "status": "verified_open",
+    "name": "Creative Commons Attribution 4.0",
+    "spdx_id": "CC-BY-4.0",
+    "commercial_use": "allowed",
+    "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M/tree/main",
+    "notes": "Original data card declares CC BY 4.0. Check the underlying video source rights separately."
+  },
+  "source_references": [
+    {
+      "title": "OpenVid-1M access and documentation",
+      "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official dataset release repository",
+      "url": "https://github.com/NJU-PCALab/OpenVid-1M",
+      "type": "repository"
+    },
+    {
+      "title": "OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation",
+      "url": "https://arxiv.org/abs/2407.02371",
+      "type": "original_paper"
+    },
+    {
+      "title": "Original dataset license metadata",
+      "url": "https://huggingface.co/datasets/nkp37/OpenVid-1M/tree/main",
+      "type": "documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2024-07"
+  },
+  "citation": {
+    "paper_title": "OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation",
+    "paper_url": "https://arxiv.org/abs/2407.02371"
+  }
+}

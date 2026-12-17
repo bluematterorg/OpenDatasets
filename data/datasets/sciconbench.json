@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sciconbench",
+  "slug": "sciconbench",
+  "name": "SciConBench",
+  "description": "Live benchmark evaluating scientific conclusion synthesis by web-enabled AI agents, grounded in systematic reviews and expert conclusions. Initial release contains approximately 9,110 question-conclusion pairs; monthly updates replace superseded reviews. Access is gated to reduce leakage.",
+  "homepage_url": "https://huggingface.co/datasets/hayoungjung/SciConBench",
+  "publisher": {
+    "name": "Princeton University and Collaborators",
+    "type": "academic"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "information-retrieval",
+    "text-summarization",
+    "scientific-reasoning",
+    "agent-evaluation"
+  ],
+  "tags": [
+    "scientific-synthesis",
+    "systematic-reviews",
+    "evidence-retrieval",
+    "live-benchmark"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Data card requests no redistribution in crawlable form and describes noncommercial academic research; source systematic-review rights must be respected."
+  },
+  "source_references": [
+    {
+      "title": "SciConBench access and documentation",
+      "url": "https://huggingface.co/datasets/hayoungjung/SciConBench",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official benchmark project",
+      "url": "https://sciconbench.cs.princeton.edu/",
+      "type": "official_website"
+    },
+    {
+      "title": "Can AI Agents Synthesize Scientific Conclusions?",
+      "url": "https://arxiv.org/abs/2606.11337",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2026-06-09"
+  },
+  "citation": {
+    "paper_title": "Can AI Agents Synthesize Scientific Conclusions?",
+    "paper_url": "https://arxiv.org/abs/2606.11337"
+  }
+}

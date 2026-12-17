@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "temporal-graph-benchmark",
+  "slug": "temporal-graph-benchmark",
+  "name": "Temporal Graph Benchmark (TGB)",
+  "description": "Benchmark suite for temporal graph learning with chronological evaluation partitions and dynamic edge and node prediction tasks. Covers social, transaction, transportation and trade networks; individual graph datasets differ in size and source.",
+  "homepage_url": "https://tgb.complexdatalab.com/docs/dataset_overview/",
+  "publisher": {
+    "name": "Temporal Graph Benchmark Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "graph",
+    "time-series"
+  ],
+  "tasks": [
+    "link-prediction",
+    "node-classification",
+    "temporal-graph-learning"
+  ],
+  "tags": [
+    "temporal-graphs",
+    "gnn",
+    "dynamic-networks",
+    "neurips"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "A benchmark suite with data from heterogeneous sources; refer to each graph's terms rather than a blanket license."
+  },
+  "source_references": [
+    {
+      "title": "Temporal Graph Benchmark (TGB) access and documentation",
+      "url": "https://tgb.complexdatalab.com/docs/dataset_overview/",
+      "type": "official_website"
+    },
+    {
+      "title": "Temporal Graph Benchmark for Machine Learning on Temporal Graphs",
+      "url": "https://arxiv.org/abs/2307.01026",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2023-07-03"
+  },
+  "citation": {
+    "paper_title": "Temporal Graph Benchmark for Machine Learning on Temporal Graphs",
+    "paper_url": "https://arxiv.org/abs/2307.01026"
+  }
+}

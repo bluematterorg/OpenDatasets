@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "id": "researchbench",
+  "slug": "researchbench",
+  "name": "ResearchBench (Scientific Discovery)",
+  "description": "Scientific discovery benchmark with standardized paper records and three inspiration-based tasks: evidence/inspiration retrieval, hypothesis composition and hypothesis ranking. The ACL 2026 dataset release includes multiple independently scored task subsets.",
+  "homepage_url": "https://huggingface.co/datasets/ankilok/ResearchBench",
+  "publisher": {
+    "name": "ResearchBench Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "information-retrieval",
+    "scientific-reasoning",
+    "text-generation",
+    "ranking"
+  ],
+  "tags": [
+    "scientific-discovery",
+    "hypothesis-generation",
+    "llm-evaluation",
+    "acl"
+  ],
+  "license": {
+    "name": "Creative Commons BY NC 4.0",
+    "status": "verified_non_commercial",
+    "commercial_use": "forbidden",
+    "url": "https://github.com/ankitala/ResearchBench",
+    "notes": "Authors explicitly distinguish MIT code from CC BY-NC 4.0 dataset.",
+    "spdx_id": "CC-BY-NC-4.0"
+  },
+  "source_references": [
+    {
+      "title": "ResearchBench (Scientific Discovery) access and documentation",
+      "url": "https://huggingface.co/datasets/ankilok/ResearchBench",
+      "type": "dataset_card"
+    },
+    {
+      "title": "Official repository and data license",
+      "url": "https://github.com/ankitala/ResearchBench",
+      "type": "repository"
+    },
+    {
+      "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+      "url": "https://arxiv.org/abs/2503.21248",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Count refers to the paper-record subset of the ACL 2026 release, not the sum of overlapping task subsets."
+  },
+  "sample_count": {
+    "total": 1369,
+    "unit": "paper records",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2026"
+  },
+  "citation": {
+    "paper_title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+    "paper_url": "https://arxiv.org/abs/2503.21248"
+  }
+}

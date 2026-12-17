@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "id": "robotwin-2",
+  "slug": "robotwin-2",
+  "name": "RoboTwin 2.0",
+  "description": "Bimanual robot manipulation simulation benchmark and scalable demonstration-generation system. Includes 50 task configurations, varied objects and strong domain randomization; downloadable demonstration trajectories and reproducible generation instructions are provided by the project.",
+  "homepage_url": "https://robotwin-platform.github.io/doc/",
+  "publisher": {
+    "name": "RoboTwin Research Team",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "sensor",
+    "reinforcement-learning",
+    "3d"
+  ],
+  "tasks": [
+    "robot-manipulation",
+    "bimanual-manipulation",
+    "imitation-learning"
+  ],
+  "tags": [
+    "robotics",
+    "simulation",
+    "domain-randomization",
+    "embodied-ai"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Generated demonstrations, object assets and code may have different terms; check the relevant asset and trajectory licenses."
+  },
+  "source_references": [
+    {
+      "title": "RoboTwin 2.0 access and documentation",
+      "url": "https://robotwin-platform.github.io/doc/",
+      "type": "official_website"
+    },
+    {
+      "title": "Official 2.0 data download and code",
+      "url": "https://github.com/robotwin-Platform/robotwin",
+      "type": "repository"
+    },
+    {
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2506.18088",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 50,
+    "unit": "manipulation task configurations",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-06-22"
+  },
+  "citation": {
+    "paper_title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+    "paper_url": "https://arxiv.org/abs/2506.18088"
+  }
+}

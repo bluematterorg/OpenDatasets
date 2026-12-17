@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sa-co",
+  "slug": "sa-co",
+  "name": "Segment Anything with Concepts (SA-Co)",
+  "description": "Concept-prompted segmentation benchmark family introduced with SAM 3. Gold and Silver provide image-level noun-phrase prompts with exhaustive instance masks; VEval provides video concept segmentation evaluation. Some source imagery is reused from other datasets, but the concept-level annotations and evaluation protocol define a distinct benchmark.",
+  "homepage_url": "https://github.com/facebookresearch/sam3",
+  "publisher": {
+    "name": "Meta AI",
+    "type": "industry"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "instance-segmentation",
+    "video-object-segmentation",
+    "visual-grounding"
+  ],
+  "tags": [
+    "sam-3",
+    "promptable-segmentation",
+    "concept-segmentation",
+    "benchmark"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "Different benchmark components and source domains have distinct terms. VEval has CC BY-NC 4.0 and CC BY 4.0 domains; Gold/Silver use separate SAM-related terms. No blanket license asserted."
+  },
+  "source_references": [
+    {
+      "title": "Segment Anything with Concepts (SA-Co) access and documentation",
+      "url": "https://github.com/facebookresearch/sam3",
+      "type": "repository"
+    },
+    {
+      "title": "SA-Co/Gold dataset card",
+      "url": "https://huggingface.co/datasets/facebook/SACo-Gold",
+      "type": "dataset_card"
+    },
+    {
+      "title": "SA-Co/Silver dataset card",
+      "url": "https://huggingface.co/datasets/facebook/SACo-Silver",
+      "type": "dataset_card"
+    },
+    {
+      "title": "SA-Co/VEval dataset card and domain-specific licenses",
+      "url": "https://huggingface.co/datasets/facebook/SACo-VEval",
+      "type": "dataset_card"
+    },
+    {
+      "title": "SAM 3: Segment Anything with Concepts",
+      "url": "https://ai.meta.com/research/publications/sam-3-segment-anything-with-concepts/",
+      "type": "original_paper"
+    },
+    {
+      "title": "SAM 3: Segment Anything with Concepts",
+      "url": "https://arxiv.org/abs/2511.16719",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "dates": {
+    "published": "2025-11-19"
+  },
+  "citation": {
+    "paper_title": "SAM 3: Segment Anything with Concepts",
+    "paper_url": "https://arxiv.org/abs/2511.16719"
+  }
+}

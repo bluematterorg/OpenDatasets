@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "id": "healthbench",
+  "slug": "healthbench",
+  "name": "HealthBench",
+  "description": "Evaluation benchmark for language models in realistic health conversations. Each of 5,000 multi-turn scenarios has a physician-authored grading rubric; the benchmark was developed with 262 physicians across many countries. Intended for research evaluation, not clinical validation.",
+  "homepage_url": "https://openai.com/index/healthbench/",
+  "publisher": {
+    "name": "OpenAI",
+    "type": "industry"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "languages": [
+    "en"
+  ],
+  "tasks": [
+    "clinical-reasoning",
+    "dialogue-systems",
+    "benchmark-evaluation"
+  ],
+  "tags": [
+    "healthcare",
+    "medical-qa",
+    "llm-evaluation",
+    "rubric-evaluation"
+  ],
+  "license": {
+    "name": "Dataset license not confirmed",
+    "status": "unknown",
+    "commercial_use": "unknown",
+    "notes": "The accompanying evaluation software has a separate license; the reviewed materials do not establish a dataset-specific blanket reuse grant."
+  },
+  "source_references": [
+    {
+      "title": "HealthBench access and documentation",
+      "url": "https://openai.com/index/healthbench/",
+      "type": "official_website"
+    },
+    {
+      "title": "Evaluation implementation",
+      "url": "https://github.com/openai/simple-evals",
+      "type": "repository"
+    },
+    {
+      "title": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
+      "url": "https://arxiv.org/abs/2505.08775",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Dataset identity, research scope and the cited metadata checked against the original paper and/or official release. License recorded conservatively; consult source for access and reuse terms."
+  },
+  "sample_count": {
+    "total": 5000,
+    "unit": "conversations",
+    "status": "verified"
+  },
+  "dates": {
+    "published": "2025-05-12"
+  },
+  "citation": {
+    "paper_title": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
+    "paper_url": "https://arxiv.org/abs/2505.08775"
+  }
+}
