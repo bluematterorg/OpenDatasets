@@ -153,3 +153,23 @@ def test_evaluated_merge_catalog_detects_duplicate_added_on_main_after_branch(tm
     )
     assert bad_report["overall_status"] == "blocked"
     assert any(f["category"] == "missing_git_history" for f in bad_report["blocking_findings"])
+
+
+def test_review_blocks_same_numeric_uci_record_despite_different_citations(tmp_path: Path) -> None:
+    repo, _ = _init_mini_repo(tmp_path)
+    data = repo / "data" / "datasets"
+    original = _make_valid_record("online-shoppers", "https://archive.ics.uci.edu/dataset/468/online-shoppers")
+    original["citation"] = {"doi": "10.1007/s00521-018-3523-0", "paper_title": "Research paper"}
+    (data / "online-shoppers.json").write_text(json.dumps(original, indent=2) + "\n")
+    _git(repo, "add", ".")
+    _git(repo, "commit", "-m", "add original UCI record")
+    base_sha = _git(repo, "rev-parse", "HEAD")
+
+    duplicate = _make_valid_record("uci-shopping-intent", "https://archive.ics.uci.edu/dataset/468/online+shoppers")
+    duplicate["citation"] = {"doi": "10.24432/C5F88Q", "paper_title": "Dataset citation"}
+    (data / "uci-shopping-intent.json").write_text(json.dumps(duplicate, indent=2) + "\n")
+    _git(repo, "add", ".")
+    _git(repo, "commit", "-m", "add duplicate UCI record")
+    report = run_scientific_premerge_review(repo, base_sha=base_sha, head_sha=_git(repo, "rev-parse", "HEAD"), skip_network=True)
+    assert report["overall_status"] == "blocked"
+    assert any(f["category"] == "confirmed_identity_duplicate" for f in report["blocking_findings"])

@@ -7,6 +7,17 @@ export interface FetchCatalogOptions {
 let catalogCache: DatasetMetadata[] | null = null
 let inflightPromise: Promise<DatasetMetadata[]> | null = null
 
+// Historical slugs consolidated into canonical records; keep existing links working.
+const DATASET_SLUG_ALIASES = new Map<string, string>([
+  ['weatherbench2', 'weatherbench-2'],
+  ['uci-online-shoppers-intention', 'online-shoppers-purchasing-intention'],
+])
+
+function resolveDatasetSlug(slug: string): string {
+  const trimmed = slug.trim()
+  return DATASET_SLUG_ALIASES.get(trimmed) ?? trimmed
+}
+
 /**
  * Lightweight runtime validation of essential dataset properties before rendering.
  * The Python JSON Schema (schemas/dataset.v1.schema.json) remains the canonical
@@ -185,7 +196,7 @@ export async function getDatasetBySlug(
   }
 
   const catalog = await fetchCatalog(options)
-  const normalizedSlug = slug.trim()
+  const normalizedSlug = resolveDatasetSlug(slug)
   const found = catalog.find((item) => item.slug === normalizedSlug)
   return found ?? null
 }
@@ -249,6 +260,8 @@ const KNOWN_DATASET_SLUGS = new Set([
   'ultrachat-200k',
   'wider-face',
   'wine-quality',
+  'weatherbench-2',
+  'online-shoppers-purchasing-intention',
 ])
 
 /**
@@ -257,7 +270,7 @@ const KNOWN_DATASET_SLUGS = new Set([
  */
 export function isDatasetSlug(slug: string | null | undefined): boolean {
   if (!slug) return false
-  const trimmed = slug.trim()
+  const trimmed = resolveDatasetSlug(slug)
   if (catalogCache) {
     return catalogCache.some((d) => d.slug === trimmed || d.id === trimmed)
   }

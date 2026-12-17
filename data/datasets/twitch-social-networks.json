@@ -3,7 +3,7 @@
   "id": "twitch-social-networks",
   "slug": "twitch-social-networks",
   "name": "Twitch Social Networks Dataset",
-  "description": "The Twitch Social Networks dataset contains user-user friendship and follower networks of gamers on Twitch across six distinct language subgraphs (DE, EN, ES, FR, PT, RU). Nodes represent Twitch users and links represent mutual follower relationships, with node features capturing gameplay preferences, account age, and stream flags for binary classification of mature content.",
+  "description": "Six language-specific Twitch user friendship graphs (DE, EN, ES, FR, PT, RU), collected in May 2018. Users are nodes and mutual friendships are edges; features describe games, locations and streaming behavior. The benchmark supports node classification and transfer learning, including predicting whether a streamer uses explicit language. It is distinct from the separate Twitch Gamers single-network dataset.",
   "homepage_url": "https://snap.stanford.edu/data/twitch-social-networks.html",
   "publisher": {
     "name": "Stanford Network Analysis Project (SNAP)",
@@ -26,12 +26,10 @@
     "benchmark"
   ],
   "license": {
-    "status": "verified_open",
-    "name": "Creative Commons Attribution 4.0 International",
-    "spdx_id": "CC-BY-4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/",
-    "commercial_use": "allowed",
-    "notes": "Verified CC-BY 4.0 license stated on SNAP dataset resource page."
+    "status": "unspecified_by_source",
+    "name": "Dataset-specific license not stated on SNAP page",
+    "commercial_use": "unknown",
+    "notes": "The official SNAP dataset page does not state a dataset-specific CC BY 4.0 grant; public download does not establish commercial-use rights."
   },
   "source_references": [
     {
@@ -50,13 +48,47 @@
   "verification": {
     "status": "verified",
     "verified_by": "OpenDatasets Maintainers",
-    "verified_date": "2026-11-02",
-    "notes": "Verified against Journal of Complex Networks paper and Stanford SNAP repository."
+    "verified_date": "2026-12-17",
+    "notes": "SNAP reports node counts of 9,498 DE, 7,126 EN, 4,648 ES, 6,549 FR, 1,912 PT, 4,385 RU (34,118 summed node entries, not a verified unique-user union). Removed count of 168,114 borrowed from Twitch Gamers."
   },
   "sample_count": {
     "status": "verified",
-    "total": 168114,
-    "unit": "nodes"
+    "total": 34118,
+    "unit": "nodes",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified",
+    "breakdown": [
+      {
+        "label": "DE language graph",
+        "value": 9498,
+        "unit": "nodes"
+      },
+      {
+        "label": "EN language graph",
+        "value": 7126,
+        "unit": "nodes"
+      },
+      {
+        "label": "ES language graph",
+        "value": 4648,
+        "unit": "nodes"
+      },
+      {
+        "label": "FR language graph",
+        "value": 6549,
+        "unit": "nodes"
+      },
+      {
+        "label": "PT language graph",
+        "value": 1912,
+        "unit": "nodes"
+      },
+      {
+        "label": "RU language graph",
+        "value": 4385,
+        "unit": "nodes"
+      }
+    ]
   },
   "dates": {
     "published": "2021-04",
@@ -72,5 +104,8 @@
     ],
     "doi": "10.1093/comnet/cnab014",
     "bibtex": "@article{rozemberczki2021multiscale,\n  title = {Multi-scale attributed node embedding},\n  author = {Rozemberczki, Benedek and Allen, Carl and Sarkar, Rik},\n  journal = {Journal of Complex Networks},\n  volume = {9},\n  number = {2},\n  pages = {cnab014},\n  year = {2021}\n}"
+  },
+  "provenance": {
+    "curation_notes": "Sum of nodes across the six language graphs; cross-graph uniqueness is not established. Separate dataset twitch-gamers is the single large network."
   }
 }

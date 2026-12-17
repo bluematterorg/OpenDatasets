@@ -38,16 +38,17 @@
       "type": "official_website"
     },
     {
-      "title": "Large Scale Graph Neural Networks: Twitch Gamers (2021)",
-      "url": "https://arxiv.org/abs/2105.05259",
-      "type": "original_paper"
+      "title": "Twitch Gamers: a Dataset for Evaluating Proximity Preserving and Structural Role-based Node Embeddings",
+      "url": "https://arxiv.org/abs/2101.03091",
+      "type": "original_paper",
+      "notes": "Correct paper identifier supplied on the official Stanford SNAP dataset page."
     }
   ],
   "verification": {
     "status": "verified",
-    "verified_by": "VisionX25 Maintainers",
-    "verified_date": "2026-12-01",
-    "notes": "Verified against Stanford SNAP documentation."
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "SNAP confirms one graph with 168,114 nodes and 6,797,557 edges, with associated paper arXiv:2101.03091. Unlike twitch-social-networks, this is not the set of six language-specific graphs."
   },
   "size": {
     "amount": 0.12,
@@ -64,14 +65,18 @@
     "status": "verified"
   },
   "dates": {
-    "published": "2021-05-11"
+    "published": "2021-01-08"
   },
   "citation": {
     "paper_title": "Twitch Gamers: a Dataset for Evaluating Proximity Preserving and Structural Role-based Node Embeddings",
-    "paper_url": "https://arxiv.org/abs/2105.05259",
+    "paper_url": "https://arxiv.org/abs/2101.03091",
     "authors": [
       "Benedek Rozemberczki",
       "Rik Sarkar"
-    ]
+    ],
+    "doi": "10.48550/arXiv.2101.03091"
+  },
+  "provenance": {
+    "curation_notes": "Distinct from twitch-social-networks; do not assume the two collections contain mutually disjoint users."
   }
 }

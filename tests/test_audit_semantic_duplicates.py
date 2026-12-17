@@ -892,3 +892,77 @@ def test_audit_catalog_candidate_blocking_equivalence() -> None:
 
     assert res_blocked["audit_metadata"]["total_candidate_pairs"] == res_ref["audit_metadata"]["total_candidate_pairs"]
     assert res_blocked["candidate_pairs"] == res_ref["candidate_pairs"]
+
+
+# Regression tests from the December 2026 manual catalog identity audit.
+def test_weatherbench_separator_alias_and_preprint_journal_citation() -> None:
+    paper = "WeatherBench 2: A Benchmark for the Next Generation of Data-Driven Global Weather Models"
+    a = {
+        "id": "weatherbench-2", "slug": "weatherbench-2",
+        "name": "WeatherBench 2: Benchmark for Next-Generation Data-Driven Global Weather Models",
+        "homepage_url": "https://sites.research.google/gr/weatherbench/",
+        "citation": {"paper_title": paper, "doi": "10.1029/2023MS004019"},
+        "publisher": {"name": "Google Research"},
+    }
+    b = {
+        "id": "weatherbench2", "slug": "weatherbench2",
+        "name": "WeatherBench 2 Global Weather Forecasting Benchmark",
+        "homepage_url": "https://github.com/google-research/weatherbench2",
+        "citation": {"paper_title": paper, "paper_url": "https://arxiv.org/abs/2308.15560"},
+        "publisher": {"name": "Google Research"},
+    }
+    assert (0, 1) in generate_candidate_pairs([a, b])
+    match = evaluate_candidate_pair(a, b)
+    assert match is not None and match.confidence == "high"
+    assert match.classification == "confirmed_duplicate"
+    assert match.matching_signals["compact_identifier_match"]
+    assert match.matching_signals["citation_title_match"]
+    assert audit_catalog_semantic_duplicates([a, b])["candidate_pairs"] == audit_catalog_semantic_duplicates(
+        [a, b], reference_mode=True
+    )["candidate_pairs"]
+
+
+def test_same_uci_record_id_with_different_citations_and_url_slug() -> None:
+    a = {
+        "id": "online-shoppers-purchasing-intention",
+        "name": "Online Shoppers Purchasing Intention Dataset",
+        "homepage_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+        "citation": {"doi": "10.1007/s00521-018-3523-0"},
+    }
+    b = {
+        "id": "uci-online-shoppers-intention",
+        "name": "UCI Online Shoppers Purchasing Intention Dataset",
+        "homepage_url": "https://archive.ics.uci.edu/dataset/468/online-shoppers",
+        "citation": {"doi": "10.24432/C5F88Q"},
+    }
+    assert (0, 1) in generate_candidate_pairs([a, b])
+    match = evaluate_candidate_pair(a, b)
+    assert match is not None and match.confidence == "high"
+    assert match.matching_signals["uci_dataset_id"] == "468"
+    assert match.classification == "confirmed_duplicate"
+    assert audit_catalog_semantic_duplicates([a, b])["candidate_pairs"] == audit_catalog_semantic_duplicates(
+        [a, b], reference_mode=True
+    )["candidate_pairs"]
+
+
+def test_uci_record_id_is_host_specific_and_does_not_merge_distinct_records() -> None:
+    from scripts.audit_semantic_duplicates import extract_uci_dataset_id
+
+    assert extract_uci_dataset_id("https://archive.ics.uci.edu/dataset/468") == "468"
+    assert extract_uci_dataset_id("https://example.org/dataset/468") is None
+    assert extract_uci_dataset_id("https://archive.ics.uci.edu.evil.example/dataset/468") is None
+    assert extract_uci_dataset_id("https://archive.ics.uci.edu/datasets") is None
+    a = {"id": "data-1", "name": "UCI Dataset A", "homepage_url": "https://archive.ics.uci.edu/dataset/468"}
+    b = {"id": "data-2", "name": "UCI Dataset B", "homepage_url": "https://archive.ics.uci.edu/dataset/469"}
+    match = evaluate_candidate_pair(a, b)
+    assert match is None or match.confidence != "high"
+
+
+def test_compact_identifier_without_source_corroboration_needs_review() -> None:
+    a = {"id": "ab-c", "name": "Unrelated resource A", "homepage_url": "https://a.example/a"}
+    b = {"id": "a-bc", "name": "Another unrelated dataset", "homepage_url": "https://b.example/b"}
+    assert (0, 1) in generate_candidate_pairs([a, b])
+    match = evaluate_candidate_pair(a, b)
+    assert match is not None and match.confidence == "medium"
+    assert match.recommended_action == "verify_possible_duplicate"
+    assert match.classification != "confirmed_duplicate"

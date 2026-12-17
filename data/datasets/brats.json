@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "id": "brats",
   "slug": "brats",
-  "name": "BraTS: Brain Tumor MRI Segmentation Benchmark",
-  "description": "The Brain Tumor Segmentation (BraTS) benchmark provides multi-institutional, multi-parametric magnetic resonance imaging (mpMRI) scans of patients with diffuse gliomas, paired with expert neuroradiologist consensus delineations of enhancing tumor, peritumoral edema, and necrotic tumor core. Scans encompass four aligned structural modalities: pre- and post-contrast T1, T2, and T2-FLAIR. Safeguard notice: Curation and distribution restricted to medical algorithmic benchmarking and academic research; not approved for clinical diagnostic surgery or neuro-oncological treatment planning without certified clinician review.",
+  "name": "BraTS: Brain Tumor MRI Segmentation Challenge Series",
+  "description": "The Brain Tumor Segmentation (BraTS) challenge series, launched in 2012, benchmarks glioma segmentation using multi-institutional, multi-parametric MRI with expert-reviewed tumor annotations. This record is the series-level resource, not a particular annual cohort; editions differ in size, tasks, sources and access requirements. Use the edition-specific BraTS 2021 record for its 2,040-patient cohort. Patient overlap between editions is possible; do not combine cohort counts as independent patients.",
   "homepage_url": "https://www.med.upenn.edu/cbica/brats/",
   "publisher": {
     "name": "Center for Biomedical Image Computing and Analytics (CBICA), University of Pennsylvania",
@@ -29,12 +29,10 @@
     "benchmark"
   ],
   "license": {
-    "status": "verified_non_commercial",
-    "name": "CC BY-NC-SA 4.0",
-    "spdx_id": "CC-BY-NC-SA-4.0",
-    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "commercial_use": "forbidden",
-    "notes": "Released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International; commercial use and non-academic clinical exploitation prohibited."
+    "status": "unknown",
+    "name": "Edition-specific BraTS data-use terms",
+    "commercial_use": "unknown",
+    "notes": "The series has distinct challenge editions and access agreements; consult the terms of the specific release before use."
   },
   "source_references": [
     {
@@ -44,58 +42,56 @@
       "notes": "Center for Biomedical Image Computing and Analytics official project home."
     },
     {
-      "title": "Synapse BraTS Challenge Platform",
-      "url": "https://www.synapse.org/#!Synapse:syn51156910",
-      "type": "repository",
-      "notes": "Official Synapse platform for challenge registration, benchmark access, and submission evaluation."
+      "title": "Original BraTS benchmark paper (2012–2013 challenges)",
+      "url": "https://doi.org/10.1109/TMI.2014.2377694",
+      "type": "original_paper"
     },
     {
       "title": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
       "url": "https://doi.org/10.1038/sdata.2017.117",
       "type": "original_paper",
-      "notes": "Foundational publication in Nature Scientific Data detailing expert annotations and cohort protocols."
+      "notes": "The 2017 TCGA glioma annotation release is one historical source cohort, not the total BraTS series."
+    },
+    {
+      "title": "BraTS 2021 benchmark and historical cohort comparison",
+      "url": "https://arxiv.org/abs/2107.02314",
+      "type": "original_paper",
+      "notes": "Table 1 reports annual release counts; 2,040 refers exclusively to BraTS 2021."
     }
   ],
   "verification": {
     "status": "verified",
-    "verified_by": "OpenDatasets Core Team",
-    "verified_date": "2026-10-30",
-    "notes": "Verified against UPenn CBICA documentation, Synapse Challenge repository, and Nature Scientific Data publication (DOI: 10.1038/sdata.2017.117)."
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Official CBICA index lists multiple annual releases. The earlier 2,040-subject count was copied from the 2021 edition; a series-wide unique patient count, aggregate size and blanket license cannot be verified."
   },
   "size": {
-    "amount": 25.0,
-    "unit": "GB",
     "file_formats": [
-      "nii.gz",
-      "csv"
+      "nii.gz"
     ],
-    "status": "estimated",
-    "notes": "Co-registered and skull-stripped volumetric NIfTI archives across T1, T1ce, T2, and FLAIR modalities."
+    "status": "unknown",
+    "notes": "Varies by edition and tracks."
   },
   "sample_count": {
-    "total": 2040,
     "unit": "subjects",
-    "status": "estimated"
+    "status": "unknown"
   },
   "dates": {
-    "published": "2017-09-05",
-    "last_updated": "2023-09-01"
+    "published": "2012"
   },
   "citation": {
-    "paper_title": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
-    "paper_url": "https://doi.org/10.1038/sdata.2017.117",
+    "paper_title": "The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)",
+    "paper_url": "https://doi.org/10.1109/TMI.2014.2377694",
+    "doi": "10.1109/TMI.2014.2377694",
     "authors": [
-      "Spyridon Bakas",
-      "Hamed Akbari",
-      "Aristeidis Sotiras",
-      "Michel Bilello",
-      "Martin Rozycki",
-      "Justin S. Kirby",
-      "John B. Freymann",
-      "Keyvan Farahani",
-      "Christos Davatzikos"
-    ],
-    "doi": "10.1038/sdata.2017.117",
-    "bibtex": "@article{bakas2017advancing,\n  title={Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features},\n  author={Bakas, Spyridon and Akbari, Hamed and Sotiras, Aristeidis and Bilello, Michel and Rozycki, Martin and Kirby, Justin S and Freymann, John B and Farahani, Keyvan and Davatzikos, Christos},\n  journal={Scientific Data},\n  volume={4},\n  number={1},\n  pages={170117},\n  year={2017},\n  publisher={Nature Publishing Group},\n  doi={10.1038/sdata.2017.117}\n}"
+      "Bjoern H. Menze",
+      "Andras Jakab",
+      "Stefan Bauer",
+      "Jayashree Kalpathy-Cramer",
+      "et al."
+    ]
+  },
+  "provenance": {
+    "curation_notes": "Series-level record retained for discovery and lineage. See separate brats-2021 for the defined 2021 cohort; the two records must not be interpreted as independent patient populations."
   }
 }

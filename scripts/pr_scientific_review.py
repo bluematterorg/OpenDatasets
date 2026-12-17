@@ -63,6 +63,7 @@ SEVERITY_POLICY: dict[str, dict[str, str]] = {
         "invalid_schema": "Fatal schema validation error in dataset record.",
         "unauthorized_baseline_expansion": "New ratchetable quality violations introduced without authorization.",
         "duplicate_dataset_id_or_slug": "Exact dataset ID or slug collision detected in catalog.",
+        "confirmed_identity_duplicate": "Corroborated separator alias or identical numeric UCI dataset record.",
         "unsafe_url": "URL or redirect target blocked by SSRF security policy.",
         "invalid_url": "Malformed URL syntax in dataset metadata.",
         "invalid_doi_syntax": "Citation DOI does not conform to valid 10.xxxx/... syntax.",
@@ -368,6 +369,17 @@ def run_scientific_premerge_review(
                     "category": "duplicate_dataset_id_or_slug",
                     "dataset_id": pair_id,
                     "message": f"Exact ID or slug collision between '{id_a}' and '{id_b}': {reasons}",
+                }
+            )
+        elif classification == "confirmed_duplicate" and confidence == "high" and (
+            match.get("matching_signals", {}).get("uci_dataset_id_match")
+            or match.get("matching_signals", {}).get("compact_identifier_match")
+        ):
+            blocking_findings.append(
+                {
+                    "category": "confirmed_identity_duplicate",
+                    "dataset_id": pair_id,
+                    "message": f"Confirmed duplicate catalog identity '{id_a}' <-> '{id_b}': {reasons}",
                 }
             )
         elif classification == "confirmed_duplicate" or confidence in ("high", "medium"):
