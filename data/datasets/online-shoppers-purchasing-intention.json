@@ -3,7 +3,7 @@
   "id": "online-shoppers-purchasing-intention",
   "slug": "online-shoppers-purchasing-intention",
   "name": "Online Shoppers Purchasing Intention Dataset",
-  "description": "The Online Shoppers Purchasing Intention dataset contains feature vectors of 12,330 online shopping sessions (10,422 negative, 1,908 positive) collected over a 1-year period to avoid campaign bias. It includes 10 numerical and 8 categorical attributes describing administrative, informational, product-related page metrics, bounce rates, exit rates, page values, visitor types, and special days.",
+  "description": "The UCI Online Shoppers Purchasing Intention dataset contains 12,330 shopping-session feature vectors, one session per user over a one-year period. There are 17 input features describing browsing behavior, timing and visitor characteristics, plus a binary Revenue target: 1,908 purchases and 10,422 sessions without a purchase.",
   "homepage_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
   "publisher": {
     "name": "UCI Machine Learning Repository",
@@ -43,33 +43,72 @@
       "url": "https://doi.org/10.1007/s00521-018-3523-0",
       "type": "original_paper",
       "notes": "Published in Neural Computing and Applications 2019."
+    },
+    {
+      "title": "UCI dataset DOI (DataCite)",
+      "url": "https://doi.org/10.24432/C5F88Q",
+      "type": "dataset_card",
+      "notes": "Persistent identifier for UCI dataset 468."
     }
   ],
   "verification": {
     "status": "verified",
     "verified_by": "OpenDatasets Maintainers",
-    "verified_date": "2026-11-02",
-    "notes": "Verified against Neural Computing and Applications publication and UCI ML Repository."
+    "verified_date": "2026-12-17",
+    "notes": "Official UCI record 468 confirms 12,330 sessions, 17 features, binary Revenue target, CC BY 4.0, and dataset DOI 10.24432/C5F88Q. The research article DOI 10.1007/s00521-018-3523-0 remains in source references."
   },
   "sample_count": {
-    "status": "verified",
     "total": 12330,
-    "unit": "sessions"
+    "unit": "sessions",
+    "status": "verified",
+    "partition_completeness": "unspecified",
+    "partition_overlap": "unspecified",
+    "breakdown": [
+      {
+        "label": "sessions",
+        "value": 12330,
+        "unit": "sessions"
+      },
+      {
+        "label": "features",
+        "value": 17,
+        "unit": "features"
+      },
+      {
+        "label": "purchasing_sessions",
+        "value": 1908,
+        "unit": "sessions"
+      },
+      {
+        "label": "non_purchasing_sessions",
+        "value": 10422,
+        "unit": "sessions"
+      }
+    ]
   },
   "dates": {
-    "published": "2018-08",
-    "last_updated": "2018-08"
+    "published": "2018-08-30"
   },
   "citation": {
-    "paper_title": "Real-time prediction of online shoppers’ purchasing intention using multilayer perceptron and LSTM recurrent neural networks",
-    "paper_url": "https://doi.org/10.1007/s00521-018-3523-0",
+    "paper_title": "Online Shoppers Purchasing Intention Dataset",
+    "paper_url": "https://doi.org/10.24432/C5F88Q",
     "authors": [
       "C. Okan Sakar",
-      "S. Olcay Polat",
-      "Mete Katircioglu",
       "Yomi Kastro"
     ],
-    "doi": "10.1007/s00521-018-3523-0",
-    "bibtex": "@article{sakar2019real,\n  title = {Real-time prediction of online shoppers’ purchasing intention using multilayer perceptron and LSTM recurrent neural networks},\n  author = {Sakar, C. Okan and Polat, S. Olcay and Katircioglu, Mete and Kastro, Yomi},\n  journal = {Neural Computing and Applications},\n  volume = {31},\n  number = {10},\n  pages = {6893--6908},\n  year = {2019}\n}"
+    "doi": "10.24432/C5F88Q",
+    "bibtex": "@misc{sakar2018online,\n  title = {Online Shoppers Purchasing Intention Dataset},\n  author = {Sakar, C. Okan and Kastro, Yomi},\n  year = {2018},\n  publisher = {UCI Machine Learning Repository},\n  doi = {10.24432/C5F88Q},\n  url = {https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset}\n}"
+  },
+  "size": {
+    "amount": 1,
+    "unit": "MB",
+    "file_formats": [
+      "csv"
+    ],
+    "status": "verified",
+    "notes": "Approximate file size displayed by the official UCI dataset page (1 MB)."
+  },
+  "provenance": {
+    "curation_notes": "Consolidated former uci-online-shoppers-intention entry into this canonical record; both used UCI dataset 468. The dataset DOI is distinct from the introductory paper DOI."
   }
 }

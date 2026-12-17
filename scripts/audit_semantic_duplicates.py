@@ -62,6 +62,26 @@ from scripts.validation_helpers import (
 )
 
 
+def compact_identifier(value: str) -> str:
+    """Normalize identifier separator aliases without erasing version numbers."""
+    return re.sub(r"[^a-z0-9]", "", value.lower()) if isinstance(value, str) else ""
+
+
+def extract_uci_dataset_id(url: str) -> str | None:
+    """Recognize a specific UCI catalog record by its numeric dataset ID."""
+    if not isinstance(url, str):
+        return None
+    try:
+        parsed = urlparse(url)
+        host = parsed.hostname
+    except ValueError:
+        return None
+    if host not in {"archive.ics.uci.edu", "www.archive.ics.uci.edu"}:
+        return None
+    match = re.match(r"^/dataset/(\d+)(?:/|$)", parsed.path)
+    return match.group(1) if match else None
+
+
 def extract_title_tokens(title: str) -> set[str]:
     """Tokenize a title into non-stopword tokens of length >= 2."""
     norm = normalize_title(title)
@@ -227,6 +247,9 @@ def evaluate_candidate_pair(
     slug_b = record_b.get("slug", "").strip()
     exact_id = bool(id_a and id_b and id_a.lower() == id_b.lower())
     exact_slug = bool(slug_a and slug_b and slug_a.lower() == slug_b.lower())
+    compact_a = {compact_identifier(id_a), compact_identifier(slug_a)} - {""}
+    compact_b = {compact_identifier(id_b), compact_identifier(slug_b)} - {""}
+    compact_id_match = bool(compact_a & compact_b)
 
     # 2. Titles, Normalization, Tokens, and Aliases
     norm_a = normalize_title(name_a)
@@ -261,7 +284,15 @@ def evaluate_candidate_pair(
         and not is_generic_hosting_url(hp_a_raw)
     )
 
-    # 4. Citation DOIs
+    # UCI numeric IDs identify individual dataset records, not merely a shared paper.
+    uci_a = extract_uci_dataset_id(hp_a_raw)
+    uci_b = extract_uci_dataset_id(hp_b_raw)
+    same_uci_dataset = bool(uci_a and uci_a == uci_b)
+
+    # 4. Citation DOIs and titles (a preprint and journal DOI can differ).
+    paper_title_a = normalize_title(record_a.get("citation", {}).get("paper_title", ""))
+    paper_title_b = normalize_title(record_b.get("citation", {}).get("paper_title", ""))
+    same_citation_title = bool(paper_title_a and paper_title_a == paper_title_b)
     doi_a = normalize_doi(record_a.get("citation", {}).get("doi", ""))
     doi_b = normalize_doi(record_b.get("citation", {}).get("doi", ""))
     same_citation_doi = bool(doi_a and doi_b and doi_a == doi_b)
@@ -308,6 +339,8 @@ def evaluate_candidate_pair(
     is_candidate = (
         exact_id
         or exact_slug
+        or compact_id_match
+        or same_uci_dataset
         or exact_name
         or exact_norm_name
         or same_homepage
@@ -332,6 +365,12 @@ def evaluate_candidate_pair(
         evidence_summary.append(f"Exact dataset ID collision: '{id_a}'")
     if exact_slug:
         evidence_summary.append("Exact dataset slug collision")
+    if compact_id_match and not (exact_id or exact_slug):
+        evidence_summary.append("Identifier match after removing punctuation and separators")
+    if same_uci_dataset:
+        evidence_summary.append(f"Same official UCI dataset ID: {uci_a}")
+    if same_citation_title:
+        evidence_summary.append("Identical normalized citation title")
     if exact_name:
         evidence_summary.append("Exact verbatim dataset title match")
     elif exact_norm_name:
@@ -364,6 +403,10 @@ def evaluate_candidate_pair(
     matching_signals = {
         "exact_id_match": exact_id,
         "exact_slug_match": exact_slug,
+        "compact_identifier_match": compact_id_match,
+        "uci_dataset_id_match": same_uci_dataset,
+        "uci_dataset_id": uci_a if same_uci_dataset else None,
+        "citation_title_match": same_citation_title,
         "exact_name_match": exact_name,
         "normalized_name_match": exact_norm_name,
         "title_fuzzy_similarity": round(fuzzy_ratio, 3),
@@ -467,6 +510,29 @@ def classify_candidate_pair(
             "confirmed_duplicate",
         )
 
+    if signals.get("uci_dataset_id_match"):
+        return (
+            "high",
+            [],
+            "deprecate_or_merge_duplicate",
+            "Both landing pages refer to the same numeric UCI dataset record, even if paper/dataset citations differ.",
+            "confirmed_duplicate",
+        )
+
+    if signals.get("compact_identifier_match") and (
+        signals.get("citation_title_match")
+        or signals["citation_doi_match"]
+        or signals["canonical_homepage_match"]
+        or (signals["shared_publisher"] and signals["shared_repositories"])
+    ):
+        return (
+            "high",
+            [],
+            "deprecate_or_merge_duplicate",
+            "Dataset identifiers differ only in separators and independent citation or source evidence corroborates identity.",
+            "confirmed_duplicate",
+        )
+
     if (signals["exact_name_match"] or signals["normalized_name_match"]) and not discriminating:
         if signals["shared_publisher"] or signals["canonical_homepage_match"] or signals["shared_repositories"]:
             return (
@@ -493,6 +559,15 @@ def classify_candidate_pair(
     has_same_landing = signals["canonical_homepage_match"] or len(signals["shared_repositories"]) > 0
     has_same_doi = signals["citation_doi_match"]
     has_shared_refs = len(signals["shared_source_references"]) > 0
+
+    if signals.get("compact_identifier_match"):
+        return (
+            "medium",
+            ["identifier_separator_collision_without_corroboration"],
+            "verify_possible_duplicate",
+            "Identifiers differ only in separators; verify source identity before treating either record as redundant.",
+            classification,
+        )
 
     if has_same_landing and discriminating:
         potential_fps.append("distinct_benchmark_subsets_under_shared_project_umbrella")
@@ -608,11 +683,11 @@ def generate_candidate_pairs(
 
     Multi-tier candidate generation pipeline combines:
       Stream A: Multi-dimensional exact inverted index across:
-        1. Exact dataset ID and slug
+        1. Exact and separator-normalized dataset ID and slug
         2. Exact verbatim and normalized dataset titles
         3. Non-stopword title tokens
         4. Extracted dataset title aliases and acronyms
-        5. Canonical homepage URLs (excluding generic hosting platforms)
+        5. Canonical homepage URLs and specific numeric UCI dataset IDs
         6. Citation DOIs (safely normalized)
         7. Specific repository endpoints (GitHub, GitLab)
         8. Specific archive records (Zenodo, Hugging Face, Figshare)
@@ -639,11 +714,17 @@ def generate_candidate_pairs(
         d_id = d.get("id")
         if d_id and isinstance(d_id, str):
             index[("id", d_id.strip().lower())].add(idx)
+            compact = compact_identifier(d_id)
+            if compact:
+                index[("compact_identifier", compact)].add(idx)
         slug = d.get("slug")
         if slug and isinstance(slug, str):
             clean_slug = slug.strip().lower()
             if clean_slug:
                 index[("slug", clean_slug)].add(idx)
+                compact = compact_identifier(slug)
+                if compact:
+                    index[("compact_identifier", compact)].add(idx)
 
         # 2. Title, normalization, tokens, aliases
         raw_name = d.get("name", "")
@@ -669,6 +750,10 @@ def generate_candidate_pairs(
             hp_norm = normalize_url(hp_raw)
             if hp_norm:
                 index[("homepage", hp_norm)].add(idx)
+
+        uci_id = extract_uci_dataset_id(hp_raw)
+        if uci_id:
+            index[("uci_dataset_id", uci_id)].add(idx)
 
         # 4. Citation DOI
         doi_raw = d.get("citation", {}).get("doi") if isinstance(d.get("citation"), dict) else None

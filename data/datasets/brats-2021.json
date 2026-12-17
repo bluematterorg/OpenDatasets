@@ -3,7 +3,7 @@
   "id": "brats-2021",
   "slug": "brats-2021",
   "name": "RSNA-ASNR-MICCAI BraTS 2021 Brain Tumor Segmentation",
-  "description": "A multi-institutional 3D multimodal brain MRI benchmark (T1, T1Gd, T2, T2-FLAIR) for brain tumor sub-region segmentation and MGMT promoter methylation radiogenomic classification.",
+  "description": "A multi-institutional 3D multimodal brain MRI benchmark (T1, T1Gd, T2, T2-FLAIR) for brain tumor sub-region segmentation and MGMT promoter methylation radiogenomic classification. This record is specifically the 2021 challenge release, distinct from the series-level BraTS catalog record; older BraTS/TCIA cases may be reused. The 2,040 participants are counted across the segmentation challenge cohorts, not all publicly downloadable or labeled.",
   "homepage_url": "https://www.med.upenn.edu/cbica/brats2021/",
   "publisher": {
     "name": "RSNA / ASNR / MICCAI / UPenn CBICA",
@@ -46,23 +46,30 @@
   ],
   "verification": {
     "status": "verified",
-    "verified_by": "VisionX25 Maintainers",
-    "verified_date": "2026-12-01",
-    "notes": "Verified against Baid et al. (2021)."
+    "verified_by": "OpenDatasets Maintainers",
+    "verified_date": "2026-12-17",
+    "notes": "Baid et al. v2, Table 1, verifies 2,040 subjects: 1,251 train, 219 validation, 570 test. Test set is held by challenge organizers. Earlier editions and TCIA sources may overlap; see BraTS series."
   },
   "size": {
-    "amount": 15.0,
-    "unit": "GB",
     "file_formats": [
-      "nii.gz"
+      "nii.gz",
+      "dcm",
+      "csv"
     ],
-    "status": "estimated",
-    "notes": "3D NIfTI MRI volumes across 4 modalities."
+    "status": "unknown",
+    "notes": "Download size varies by task and accessible cohort; test images were withheld during challenge evaluation."
   },
   "sample_count": {
     "total": 2040,
     "unit": "subjects",
-    "status": "verified"
+    "status": "verified",
+    "splits": {
+      "train": 1251,
+      "validation": 219,
+      "test": 570
+    },
+    "partition_completeness": "complete",
+    "partition_overlap": "disjoint"
   },
   "dates": {
     "published": "2021-07-05"
@@ -72,7 +79,7 @@
     "paper_url": "https://arxiv.org/abs/2107.02314",
     "authors": [
       "Ujjwal Baid",
-      "Satrajit Ghodasara",
+      "Satyam Ghodasara",
       "Suyash Mohan",
       "Michel Bilello",
       "Evan Calabrese",
@@ -82,6 +89,10 @@
       "Felipe C. Kitamura",
       "Sarthak Pati",
       "et al."
-    ]
+    ],
+    "doi": "10.48550/arXiv.2107.02314"
+  },
+  "provenance": {
+    "curation_notes": "2021 edition of the BraTS challenge series (catalog ID brats). Counts are subject-level and may overlap with historical BraTS release cohorts."
   }
 }

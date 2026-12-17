@@ -6,6 +6,8 @@ import {
   clearCatalogCache,
   isValidDatasetRecord,
   validateCatalog,
+  isDatasetSlug,
+  isDatasetSlugAsync,
 } from './catalogService'
 
 const validDataset: DatasetMetadata = {
@@ -276,6 +278,24 @@ describe('getDatasetBySlug Lookup Behavior', () => {
     const dataset = await getDatasetBySlug('  iris  ')
     expect(dataset).not.toBeNull()
     expect(dataset?.id).toBe('iris')
+  })
+
+  it('resolves retired duplicate slugs to canonical records without adding records', async () => {
+    const weather = { ...validDataset, id: 'weatherbench-2', slug: 'weatherbench-2' }
+    const shoppers = { ...validDataset2, id: 'online-shoppers-purchasing-intention', slug: 'online-shoppers-purchasing-intention' }
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({
+      ok: true,
+      status: 200,
+      json: async () => [weather, shoppers],
+    }))
+
+    expect(isDatasetSlug('weatherbench2')).toBe(true)
+    expect(await getDatasetBySlug('weatherbench2')).toEqual(weather)
+    expect(await getDatasetBySlug('uci-online-shoppers-intention')).toEqual(shoppers)
+    expect(await isDatasetSlugAsync('uci-online-shoppers-intention')).toBe(true)
+    expect(isDatasetSlug('uci-online-shoppers-intention')).toBe(true)
+    expect(await fetchCatalog()).toHaveLength(2)
+    expect(await getDatasetBySlug('constructor')).toBeNull()
   })
 
   it('returns null when dataset slug is missing or not found in catalog', async () => {
