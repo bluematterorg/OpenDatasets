@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "lvbench",
+  "slug": "lvbench",
+  "name": "LVBench",
+  "description": "Questions and timestamp annotations over long videos that test retrieval, ordering and comprehension over extended context.",
+  "homepage_url": "https://lvbench.github.io/",
+  "publisher": {
+    "name": "LVBench project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "LVBench official access and documentation",
+      "url": "https://lvbench.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2406.08035",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "LVBench: An Extreme Long Video Understanding Benchmark",
+    "paper_url": "https://arxiv.org/abs/2406.08035"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "languages": [
+    "en"
+  ]
+}

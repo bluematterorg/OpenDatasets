@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "tvbench",
+  "slug": "tvbench",
+  "name": "TVBench",
+  "description": "A video question-answering benchmark designed to reduce answer shortcuts from static frames and question text so that temporal evidence matters.",
+  "homepage_url": "https://daniel-cores.github.io/tvbench/",
+  "publisher": {
+    "name": "TVBench project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "TVBench official access and documentation",
+      "url": "https://daniel-cores.github.io/tvbench/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2410.07752",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Lost in Time: A New Temporal Benchmark for VideoLLMs",
+    "paper_url": "https://arxiv.org/abs/2410.07752"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "languages": [
+    "en"
+  ]
+}

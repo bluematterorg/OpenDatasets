@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mvbench",
+  "slug": "mvbench",
+  "name": "MVBench",
+  "description": "A multiple-choice evaluation suite spanning 20 tasks for video understanding, including tasks whose answers require motion or temporal context.",
+  "homepage_url": "https://huggingface.co/datasets/OpenGVLab/MVBench",
+  "publisher": {
+    "name": "OpenGVLab",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "MVBench official access and documentation",
+      "url": "https://huggingface.co/datasets/OpenGVLab/MVBench",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2311.17005",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "MVBench: A Comprehensive Multi-modal Video Understanding Benchmark",
+    "paper_url": "https://arxiv.org/abs/2311.17005"
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "languages": [
+    "en"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "videophy-2",
+  "slug": "videophy-2",
+  "name": "VideoPhy-2",
+  "description": "An action-centered benchmark with video-generation prompts and human ratings of prompt adherence and physical plausibility; the second VideoPhy benchmark is not a copy of the first.",
+  "homepage_url": "https://videophy2.github.io/",
+  "publisher": {
+    "name": "VideoPhy-2 project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "text-to-video"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "VideoPhy-2 official access and documentation",
+      "url": "https://videophy2.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2503.06800",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation",
+    "paper_url": "https://arxiv.org/abs/2503.06800"
+  },
+  "dates": {
+    "published": "2025"
+  },
+  "languages": [
+    "en"
+  ]
+}

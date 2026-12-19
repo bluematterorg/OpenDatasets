@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-amphibians",
+  "slug": "uci-amphibians",
+  "name": "Amphibians",
+  "description": "Environmental and geographic predictors for estimating the presence of amphibian species near reservoirs.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/528/amphibians",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "ecology"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Amphibians official access and documentation",
+      "url": "https://archive.ics.uci.edu/dataset/528/amphibians",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset DOI registration",
+      "url": "https://doi.org/10.24432/C5H90N",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity and license checked on the official UCI record; dataset DOI checked in DataCite. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Amphibians",
+    "paper_url": "https://doi.org/10.24432/C5H90N",
+    "doi": "10.24432/C5H90N"
+  },
+  "dates": {
+    "published": "2020"
+  }
+}

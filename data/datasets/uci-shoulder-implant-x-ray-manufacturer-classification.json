@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-shoulder-implant-x-ray-manufacturer-classification",
+  "slug": "uci-shoulder-implant-x-ray-manufacturer-classification",
+  "name": "Shoulder Implant X-Ray Manufacturer Classification",
+  "description": "De-identified shoulder implant radiographs for classifying the manufacturer of a prosthesis.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/517/shoulder+implant+x+ray+manufacturer+classification",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision"
+  ],
+  "tasks": [
+    "image-classification"
+  ],
+  "tags": [
+    "uci",
+    "medical-imaging"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Shoulder Implant X-Ray Manufacturer Classification official access and documentation",
+      "url": "https://archive.ics.uci.edu/dataset/517/shoulder+implant+x+ray+manufacturer+classification",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset DOI registration",
+      "url": "https://doi.org/10.24432/C5F893",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity and license checked on the official UCI record; dataset DOI checked in DataCite. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Shoulder Implant X-Ray Manufacturer Classification",
+    "paper_url": "https://doi.org/10.24432/C5F893",
+    "doi": "10.24432/C5F893"
+  },
+  "dates": {
+    "published": "2020"
+  }
+}

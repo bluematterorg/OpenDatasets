@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "hourvideo",
+  "slug": "hourvideo",
+  "name": "HourVideo",
+  "description": "Evaluates video-language models on hour-scale egocentric footage through questions spanning perception, recall and reasoning. Uses source footage from Ego4D.",
+  "homepage_url": "https://hourvideo.stanford.edu/",
+  "publisher": {
+    "name": "HourVideo project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "HourVideo official access and documentation",
+      "url": "https://hourvideo.stanford.edu/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2411.04998",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "HourVideo: 1-Hour Video-Language Understanding",
+    "paper_url": "https://arxiv.org/abs/2411.04998"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "languages": [
+    "en"
+  ]
+}
