@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-differentiated-thyroid-cancer-recurrence",
+  "slug": "uci-differentiated-thyroid-cancer-recurrence",
+  "name": "Differentiated Thyroid Cancer Recurrence",
+  "description": "Clinicopathologic variables and follow-up outcomes for studying recurrence of differentiated thyroid cancer.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "health"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Differentiated Thyroid Cancer Recurrence (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C5632J",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "citation": {
+    "paper_title": "Differentiated Thyroid Cancer Recurrence",
+    "paper_url": "https://doi.org/10.24432/C5632J",
+    "doi": "10.24432/C5632J"
+  }
+}

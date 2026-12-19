@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-turkish-music-emotion",
+  "slug": "uci-turkish-music-emotion",
+  "name": "Turkish Music Emotion",
+  "description": "Music features with four emotion labels for comparing music-mood classification methods.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/862/turkish+music+emotion",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "audio",
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "music"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Turkish Music Emotion (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/862/turkish+music+emotion",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C5JG93",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2019"
+  },
+  "citation": {
+    "paper_title": "Turkish Music Emotion",
+    "paper_url": "https://doi.org/10.24432/C5JG93",
+    "doi": "10.24432/C5JG93"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-large-scale-wave-energy-farm",
+  "slug": "uci-large-scale-wave-energy-farm",
+  "name": "Large-scale Wave Energy Farm",
+  "description": "Simulated wave-energy farm layouts and power outputs for comparing candidate placements of wave-energy converters.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/882/large-scale+wave+energy+farm",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "renewable-energy"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Large-scale Wave Energy Farm (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/882/large-scale+wave+energy+farm",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C5GG7Q",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2020"
+  },
+  "citation": {
+    "paper_title": "Large-scale Wave Energy Farm",
+    "paper_url": "https://doi.org/10.24432/C5GG7Q",
+    "doi": "10.24432/C5GG7Q"
+  }
+}
