@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-clickstream-data-for-online-shopping",
+  "slug": "uci-clickstream-data-for-online-shopping",
+  "name": "Clickstream Data for Online Shopping",
+  "description": "Customer browsing sequences from an online clothing retailer for testing session-based e-commerce models.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/553/clickstream+data+for+online+shopping",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular",
+    "time-series"
+  ],
+  "tasks": [
+    "classification",
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "e-commerce"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Clickstream Data for Online Shopping (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/553/clickstream+data+for+online+shopping",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5QK7X",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Clickstream Data for Online Shopping",
+    "paper_url": "https://doi.org/10.24432/C5QK7X",
+    "doi": "10.24432/C5QK7X"
+  },
+  "dates": {
+    "published": "2019"
+  }
+}

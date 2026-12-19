@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-student-performance-on-an-entrance-examination",
+  "slug": "uci-student-performance-on-an-entrance-examination",
+  "name": "Student Performance on an Entrance Examination",
+  "description": "Academic records from Assam entrance-examination candidates for modeling student performance in an admissions cohort.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/582/student+performance+on+an+entrance+examination",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "education"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Student Performance on an Entrance Examination (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/582/student+performance+on+an+entrance+examination",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C58D0H",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Student Performance on an Entrance Examination",
+    "paper_url": "https://doi.org/10.24432/C58D0H",
+    "doi": "10.24432/C58D0H"
+  },
+  "dates": {
+    "published": "2018"
+  }
+}

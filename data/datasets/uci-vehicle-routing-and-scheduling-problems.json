@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-vehicle-routing-and-scheduling-problems",
+  "slug": "uci-vehicle-routing-and-scheduling-problems",
+  "name": "Vehicle routing and scheduling problems",
+  "description": "Courier delivery observations around São Paulo for exploring grouping, routing and scheduling of orders.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/546/vehicle+routing+and+scheduling+problems",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "clustering"
+  ],
+  "tags": [
+    "uci",
+    "logistics"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Vehicle routing and scheduling problems (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/546/vehicle+routing+and+scheduling+problems",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5VC9V",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Vehicle routing and scheduling problems",
+    "paper_url": "https://doi.org/10.24432/C5VC9V",
+    "doi": "10.24432/C5VC9V"
+  },
+  "dates": {
+    "published": "2019"
+  }
+}

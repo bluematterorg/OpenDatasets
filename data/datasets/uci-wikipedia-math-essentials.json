@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-wikipedia-math-essentials",
+  "slug": "uci-wikipedia-math-essentials",
+  "name": "Wikipedia Math Essentials",
+  "description": "Daily page visits for mathematics articles on Wikipedia linked through the hyperlink graph, for forecasting related time series.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/606/wikipedia+math+essentials-1",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "time-series",
+    "graph"
+  ],
+  "tasks": [
+    "time-series-forecasting"
+  ],
+  "tags": [
+    "uci",
+    "web-traffic"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Wikipedia Math Essentials (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/606/wikipedia+math+essentials-1",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C54K7N",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Wikipedia Math Essentials",
+    "paper_url": "https://doi.org/10.24432/C54K7N",
+    "doi": "10.24432/C54K7N"
+  },
+  "dates": {
+    "published": "2021"
+  }
+}

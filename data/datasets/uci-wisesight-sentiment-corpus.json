@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-wisesight-sentiment-corpus",
+  "slug": "uci-wisesight-sentiment-corpus",
+  "name": "Wisesight Sentiment Corpus",
+  "description": "Thai social-media messages labeled as positive, neutral, negative or questions, for multiclass sentiment experiments.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/600/wisesight+sentiment+corpus",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "tasks": [
+    "sentiment-analysis"
+  ],
+  "tags": [
+    "uci",
+    "thai"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Wisesight Sentiment Corpus (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/600/wisesight+sentiment+corpus",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5PG7K",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Wisesight Sentiment Corpus",
+    "paper_url": "https://doi.org/10.24432/C5PG7K",
+    "doi": "10.24432/C5PG7K"
+  },
+  "languages": [
+    "th"
+  ],
+  "dates": {
+    "published": "2020"
+  }
+}
