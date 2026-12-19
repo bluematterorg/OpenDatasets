@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_run_at": "2026-12-18T10:43:32Z",
-  "cursor_index": 15,
+  "last_run_at": "2026-12-19T10:14:36Z",
+  "cursor_index": 30,
   "total_targets": 92,
   "records": {
     "3d-adam::huggingface::pmchard/3D-ADAM": {
@@ -240,7 +240,7 @@
       "dataset_id": "caravan-hydrology",
       "provider": "zenodo",
       "provider_id": "7540792",
-      "last_checked_at": "2026-12-13T19:23:22Z",
+      "last_checked_at": "2026-12-19T10:14:36Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -260,7 +260,7 @@
       "dataset_id": "clotho",
       "provider": "zenodo",
       "provider_id": "4783391",
-      "last_checked_at": "2026-12-14T21:25:01Z",
+      "last_checked_at": "2026-12-19T10:14:36Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -281,9 +281,9 @@
       "dataset_id": "cnn-dailymail",
       "provider": "huggingface",
       "provider_id": "abisee/cnn_dailymail",
-      "last_checked_at": "2026-12-14T21:25:01Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-19T10:14:36Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "96df5e686bee6baa90b8bee7c28b81fa3fa6223d",
@@ -299,9 +299,9 @@
       "dataset_id": "cofly-weeddb",
       "provider": "zenodo",
       "provider_id": "6697343",
-      "last_checked_at": "2026-12-14T21:25:01Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-19T10:14:36Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "1.0",
@@ -317,7 +317,7 @@
       "dataset_id": "cvefixes",
       "provider": "zenodo",
       "provider_id": "4476564",
-      "last_checked_at": "2026-12-14T21:25:02Z",
+      "last_checked_at": "2026-12-19T10:14:36Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -337,29 +337,50 @@
       "dataset_id": "daps",
       "provider": "zenodo",
       "provider_id": "4660670",
-      "last_checked_at": "2026-12-14T21:25:03Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-19T10:14:37Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-4.0', remote='cc-by-nc-4.0'",
+        "DOI differs: local='10.1109/lsp.2014.2379648', remote='10.5281/zenodo.4660670'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2021-04-09T00:27:24.838652+00:00",
+        "title": "DAPS (Device and Produced Speech) Dataset",
+        "license": "cc-by-nc-4.0",
+        "doi": "10.5281/zenodo.4660670",
+        "disabled": false,
+        "private": false
+      }
     },
     "demand-noise::zenodo::1227121": {
       "dataset_id": "demand-noise",
       "provider": "zenodo",
       "provider_id": "1227121",
-      "last_checked_at": "2026-12-14T21:25:07Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-19T10:14:37Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-3.0', remote='cc-by-4.0'"
+      ],
+      "snapshot": {
+        "revision": "1.0",
+        "last_modified": "2024-08-02T17:16:41.704421+00:00",
+        "title": "DEMAND: a collection of multi-channel recordings of acoustic noise in diverse environments",
+        "license": "cc-by-4.0",
+        "doi": "10.5281/zenodo.1227121",
+        "disabled": false,
+        "private": false
+      }
     },
     "docbank::huggingface::liminghao1630/DocBank": {
       "dataset_id": "docbank",
       "provider": "huggingface",
       "provider_id": "liminghao1630/DocBank",
-      "last_checked_at": "2026-12-14T21:25:10Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-19T10:14:37Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "783cc7351436c27c64e4f2910c667d50d8e53070",
@@ -375,7 +396,7 @@
       "dataset_id": "dolma",
       "provider": "huggingface",
       "provider_id": "allenai/dolma",
-      "last_checked_at": "2026-12-14T21:25:10Z",
+      "last_checked_at": "2026-12-19T10:14:37Z",
       "last_probe_outcome": "confirmed_change",
       "last_outcome": "confirmed_change",
       "changes": [
@@ -395,9 +416,9 @@
       "dataset_id": "esc-50",
       "provider": "huggingface",
       "provider_id": "ashraq/esc50",
-      "last_checked_at": "2026-12-14T21:25:10Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-19T10:14:37Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
@@ -413,7 +434,7 @@
       "dataset_id": "fineweb",
       "provider": "huggingface",
       "provider_id": "HuggingFaceFW/fineweb",
-      "last_checked_at": "2026-12-14T21:25:10Z",
+      "last_checked_at": "2026-12-19T10:14:37Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
@@ -423,7 +444,7 @@
       "dataset_id": "fineweb-2",
       "provider": "huggingface",
       "provider_id": "HuggingFaceFW/fineweb-2",
-      "last_checked_at": "2026-12-14T21:25:11Z",
+      "last_checked_at": "2026-12-19T10:14:38Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
@@ -433,9 +454,9 @@
       "dataset_id": "fleurs",
       "provider": "huggingface",
       "provider_id": "google/fleurs",
-      "last_checked_at": "2026-12-14T21:25:11Z",
-      "last_probe_outcome": "initial_observation",
-      "last_outcome": "initial_observation",
+      "last_checked_at": "2026-12-19T10:14:38Z",
+      "last_probe_outcome": "no_change",
+      "last_outcome": "no_change",
       "changes": [],
       "snapshot": {
         "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
@@ -451,11 +472,21 @@
       "dataset_id": "fsdd",
       "provider": "zenodo",
       "provider_id": "1342401",
-      "last_checked_at": "2026-12-14T21:25:11Z",
-      "last_probe_outcome": "temporarily_unavailable",
-      "last_outcome": "temporarily_unavailable",
-      "changes": [],
-      "snapshot": null
+      "last_checked_at": "2026-12-19T10:14:38Z",
+      "last_probe_outcome": "confirmed_change",
+      "last_outcome": "confirmed_change",
+      "changes": [
+        "License differs: local='CC-BY-SA-4.0', remote='other-open'"
+      ],
+      "snapshot": {
+        "revision": "v1.0.8",
+        "last_modified": "2020-01-25T19:22:50.450622+00:00",
+        "title": "Jakobovski/free-spoken-digit-dataset: v1.0.8",
+        "license": "other-open",
+        "doi": "10.5281/zenodo.1342401",
+        "disabled": false,
+        "private": false
+      }
     },
     "fuss::zenodo::3710392": {
       "dataset_id": "fuss",
@@ -1256,6 +1287,16 @@
       "provider": "zenodo",
       "provider_id": "11062076",
       "last_checked_at": "2026-12-18T10:43:33Z",
+      "last_probe_outcome": "inconclusive",
+      "last_outcome": "inconclusive",
+      "changes": [],
+      "snapshot": null
+    },
+    "ct-rate::huggingface::ibrahimhamamci/CT-RATE": {
+      "dataset_id": "ct-rate",
+      "provider": "huggingface",
+      "provider_id": "ibrahimhamamci/CT-RATE",
+      "last_checked_at": "2026-12-19T10:14:36Z",
       "last_probe_outcome": "inconclusive",
       "last_outcome": "inconclusive",
       "changes": [],
