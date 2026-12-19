@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-physical-therapy-exercises",
+  "slug": "uci-physical-therapy-exercises",
+  "name": "Physical Therapy Exercises",
+  "description": "Wearable inertial and magnetic sensor traces from repeated physiotherapy exercises performed at different speeds and amplitudes.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/730/physical+therapy+exercises+dataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "sensor",
+    "time-series"
+  ],
+  "tasks": [
+    "activity-recognition"
+  ],
+  "tags": [
+    "uci",
+    "rehabilitation"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Physical Therapy Exercises (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/730/physical+therapy+exercises+dataset",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5JK60",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Physical Therapy Exercises",
+    "paper_url": "https://doi.org/10.24432/C5JK60",
+    "doi": "10.24432/C5JK60"
+  },
+  "dates": {
+    "published": "2014"
+  }
+}

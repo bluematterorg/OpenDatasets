@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-labeled-text-forum-threads-dataset",
+  "slug": "uci-labeled-text-forum-threads-dataset",
+  "name": "Labeled Text Forum Threads Dataset",
+  "description": "Forum threads with graded labels for how relevant individual replies are to the initial post.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/584/labeled+text+forum+threads+dataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "tasks": [
+    "text-classification"
+  ],
+  "tags": [
+    "uci",
+    "discussion-forums"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Labeled Text Forum Threads Dataset (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/584/labeled+text+forum+threads+dataset",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C52S5B",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Labeled Text Forum Threads Dataset",
+    "paper_url": "https://doi.org/10.24432/C52S5B",
+    "doi": "10.24432/C52S5B"
+  },
+  "languages": [
+    "en"
+  ],
+  "dates": {
+    "published": "2019"
+  }
+}

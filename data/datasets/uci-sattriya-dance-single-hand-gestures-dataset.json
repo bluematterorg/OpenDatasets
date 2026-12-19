@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-sattriya-dance-single-hand-gestures-dataset",
+  "slug": "uci-sattriya-dance-single-hand-gestures-dataset",
+  "name": "Sattriya_Dance_Single_Hand_Gestures Dataset",
+  "description": "Photographs of 29 single-hand gesture categories from Sattriya dance, for visual gesture recognition.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/538/sattriya+dance+single+hand+gestures+dataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "vision"
+  ],
+  "tasks": [
+    "image-classification"
+  ],
+  "tags": [
+    "uci",
+    "gestures"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Sattriya_Dance_Single_Hand_Gestures Dataset (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/538/sattriya+dance+single+hand+gestures+dataset",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5RS45",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Sattriya_Dance_Single_Hand_Gestures Dataset",
+    "paper_url": "https://doi.org/10.24432/C5RS45",
+    "doi": "10.24432/C5RS45"
+  },
+  "dates": {
+    "published": "2019"
+  }
+}

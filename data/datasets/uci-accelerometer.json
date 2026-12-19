@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-accelerometer",
+  "slug": "uci-accelerometer",
+  "name": "Accelerometer",
+  "description": "Fan vibration measurements recorded under different blade-weight configurations for evaluating condition-monitoring models.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/846/accelerometer",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "sensor",
+    "tabular"
+  ],
+  "tasks": [
+    "classification",
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "condition-monitoring"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Accelerometer (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/846/accelerometer",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5Q61V",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Accelerometer",
+    "paper_url": "https://doi.org/10.24432/C5Q61V",
+    "doi": "10.24432/C5Q61V"
+  },
+  "dates": {
+    "published": "2019"
+  }
+}

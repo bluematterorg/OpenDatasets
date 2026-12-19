@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-nasarian-cad-dataset",
+  "slug": "uci-nasarian-cad-dataset",
+  "name": "Nasarian CAD Dataset",
+  "description": "Occupational clinic records from a male cohort in Iran used for coronary artery disease classification research.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/557/nasarian+cad+dataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "clinical-research"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Nasarian CAD Dataset (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/557/nasarian+cad+dataset",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5BC96",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Nasarian CAD Dataset",
+    "paper_url": "https://doi.org/10.24432/C5BC96",
+    "doi": "10.24432/C5BC96"
+  },
+  "dates": {
+    "published": "2020"
+  }
+}

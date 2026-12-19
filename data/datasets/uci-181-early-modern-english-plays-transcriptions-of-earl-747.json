@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-181-early-modern-english-plays-transcriptions-of-earl-747",
+  "slug": "uci-181-early-modern-english-plays-transcriptions-of-earl-747",
+  "name": "181 early modern English plays: Transcriptions of early editions in TEI encoding",
+  "description": "Transcriptions of 181 early English plays and derived word-frequency features for quantitative studies of historical drama.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/747/181+early+modern+english+plays+transcriptions+of+early+editions+in+tei+encoding",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "nlp",
+    "tabular"
+  ],
+  "tasks": [
+    "text-classification"
+  ],
+  "tags": [
+    "uci",
+    "digital-humanities"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "181 early modern English plays: Transcriptions of early editions in TEI encoding (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/747/181+early+modern+english+plays+transcriptions+of+early+editions+in+tei+encoding",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5XW4R",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "181 early modern English plays: Transcriptions of early editions in TEI encoding",
+    "paper_url": "https://doi.org/10.24432/C5XW4R",
+    "doi": "10.24432/C5XW4R"
+  },
+  "languages": [
+    "en"
+  ],
+  "dates": {
+    "published": "2021"
+  }
+}

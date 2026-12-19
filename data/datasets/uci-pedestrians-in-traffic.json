@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-pedestrians-in-traffic",
+  "slug": "uci-pedestrians-in-traffic",
+  "name": "Pedestrians in Traffic",
+  "description": "World-coordinate trajectories for 45 pedestrians recorded from an instrumented vehicle in southern Germany. The public release contains preprocessed tracks for multi-agent motion prediction, not raw driving video.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/536/pedestrian+in+traffic+dataset",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "time-series"
+  ],
+  "tasks": [
+    "time-series-forecasting"
+  ],
+  "tags": [
+    "uci",
+    "road-safety"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Pedestrians in Traffic (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/536/pedestrian+in+traffic+dataset",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5189C",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Pedestrians in Traffic",
+    "paper_url": "https://doi.org/10.24432/C5189C",
+    "doi": "10.24432/C5189C"
+  },
+  "dates": {
+    "published": "2019"
+  }
+}

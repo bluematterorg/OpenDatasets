@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-victorian-era-authorship-attribution",
+  "slug": "uci-victorian-era-authorship-attribution",
+  "name": "Victorian Era Authorship Attribution",
+  "description": "Literary texts by authors from the Victorian era for evaluating authorship attribution.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/454/victorian+era+authorship+attribution",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "nlp"
+  ],
+  "tasks": [
+    "text-classification"
+  ],
+  "tags": [
+    "uci",
+    "digital-humanities"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Victorian Era Authorship Attribution (official UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/454/victorian+era+authorship+attribution",
+      "type": "official_website"
+    },
+    {
+      "title": "DataCite dataset DOI",
+      "url": "https://doi.org/10.24432/C5SW4H",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Dataset identity and license checked against UCI; DOI matched to its DataCite dataset registration. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Victorian Era Authorship Attribution",
+    "paper_url": "https://doi.org/10.24432/C5SW4H",
+    "doi": "10.24432/C5SW4H"
+  },
+  "languages": [
+    "en"
+  ],
+  "dates": {
+    "published": "2018"
+  }
+}
