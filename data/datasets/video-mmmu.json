@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "video-mmmu",
+  "slug": "video-mmmu",
+  "name": "Video-MMMU",
+  "description": "Uses professional educational videos across several subjects to measure whether a model gains and applies knowledge after watching a lesson; distinct from the image-and-text MMMU benchmark.",
+  "homepage_url": "https://videommmu.github.io/",
+  "publisher": {
+    "name": "Video-MMMU project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "Video-MMMU official access and documentation",
+      "url": "https://videommmu.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2501.13826",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline Professional Videos",
+    "paper_url": "https://arxiv.org/abs/2501.13826"
+  },
+  "dates": {
+    "published": "2025"
+  },
+  "languages": [
+    "en"
+  ]
+}

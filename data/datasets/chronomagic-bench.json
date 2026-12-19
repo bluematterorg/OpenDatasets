@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "chronomagic-bench",
+  "slug": "chronomagic-bench",
+  "name": "ChronoMagic-Bench",
+  "description": "Pairs prompts with time-lapse reference videos to evaluate how well text-to-video models depict changes over time while preserving continuity. This record covers the evaluation benchmark, not the companion training set.",
+  "homepage_url": "https://pku-yuangroup.github.io/ChronoMagic-Bench/",
+  "publisher": {
+    "name": "PKU-YuanGroup",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "text-to-video"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "ChronoMagic-Bench official access and documentation",
+      "url": "https://pku-yuangroup.github.io/ChronoMagic-Bench/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/25b9960c8a5bd887eb5476c951260403-Abstract-Datasets_and_Benchmarks_Track.html",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation",
+    "paper_url": "https://papers.neurips.cc/paper_files/paper/2024/hash/25b9960c8a5bd887eb5476c951260403-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "dates": {
+    "published": "2024"
+  },
+  "languages": [
+    "en"
+  ]
+}

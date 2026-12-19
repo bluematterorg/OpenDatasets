@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-temperature-forecast-bias-correction",
+  "slug": "uci-temperature-forecast-bias-correction",
+  "name": "Bias correction of numerical prediction model temperature forecast",
+  "description": "Seoul observations and numerical weather predictions for learning forecast temperature bias corrections.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/514/bias+correction+of+numerical+prediction+model+temperature+forecast",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "weather"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required per the official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Bias correction of numerical prediction model temperature forecast official access and documentation",
+      "url": "https://archive.ics.uci.edu/dataset/514/bias+correction+of+numerical+prediction+model+temperature+forecast",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset DOI registration",
+      "url": "https://doi.org/10.24432/C59K76",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity and license checked on the official UCI record; dataset DOI checked in DataCite. Raw files were not independently inspected."
+  },
+  "citation": {
+    "paper_title": "Bias correction of numerical prediction model temperature forecast",
+    "paper_url": "https://doi.org/10.24432/C59K76",
+    "doi": "10.24432/C59K76"
+  },
+  "dates": {
+    "published": "2020"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "egoschema",
+  "slug": "egoschema",
+  "name": "EgoSchema",
+  "description": "Questions about activities in first-person video clips, designed to test reasoning across a longer temporal span than single-frame recognition. The videos originate from Ego4D.",
+  "homepage_url": "https://egoschema.github.io/",
+  "publisher": {
+    "name": "EgoSchema project authors",
+    "type": "academic"
+  },
+  "modalities": [
+    "vision",
+    "nlp",
+    "multimodal"
+  ],
+  "tasks": [
+    "video-question-answering"
+  ],
+  "tags": [
+    "video",
+    "benchmark"
+  ],
+  "license": {
+    "status": "unknown",
+    "name": "Dataset reuse terms not independently verified",
+    "commercial_use": "unknown",
+    "notes": "Consult the official release and any upstream video terms; do not infer dataset rights from a code license."
+  },
+  "source_references": [
+    {
+      "title": "EgoSchema official access and documentation",
+      "url": "https://egoschema.github.io/",
+      "type": "official_website"
+    },
+    {
+      "title": "Benchmark paper",
+      "url": "https://arxiv.org/abs/2308.09126",
+      "type": "original_paper"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Scope and citation verified against the original benchmark project and paper; data files not independently inspected."
+  },
+  "citation": {
+    "paper_title": "EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding",
+    "paper_url": "https://arxiv.org/abs/2308.09126"
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "languages": [
+    "en"
+  ]
+}
