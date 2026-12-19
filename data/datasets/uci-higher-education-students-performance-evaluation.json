@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-higher-education-students-performance-evaluation",
+  "slug": "uci-higher-education-students-performance-evaluation",
+  "name": "Higher Education Students Performance Evaluation",
+  "description": "Student survey and academic attributes for studies of end-of-term performance prediction.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/856/higher+education+students+performance+evaluation",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular"
+  ],
+  "tasks": [
+    "classification"
+  ],
+  "tags": [
+    "uci",
+    "education"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Higher Education Students Performance Evaluation (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/856/higher+education+students+performance+evaluation",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C51G82",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2019"
+  },
+  "citation": {
+    "paper_title": "Higher Education Students Performance Evaluation",
+    "paper_url": "https://doi.org/10.24432/C51G82",
+    "doi": "10.24432/C51G82"
+  }
+}

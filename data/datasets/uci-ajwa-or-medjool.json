@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-ajwa-or-medjool",
+  "slug": "uci-ajwa-or-medjool",
+  "name": "Ajwa or Medjool",
+  "description": "Images and handcrafted measurements of Ajwa and Medjool dates for cultivar classification.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/879/ajwa+or+medjool",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "vision",
+    "tabular"
+  ],
+  "tasks": [
+    "image-classification"
+  ],
+  "tags": [
+    "uci",
+    "agriculture"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Ajwa or Medjool (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/879/ajwa+or+medjool",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C5K908",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2023"
+  },
+  "citation": {
+    "paper_title": "Ajwa or Medjool",
+    "paper_url": "https://doi.org/10.24432/C5K908",
+    "doi": "10.24432/C5K908"
+  }
+}

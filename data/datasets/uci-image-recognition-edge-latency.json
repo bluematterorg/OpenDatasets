@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "uci-image-recognition-edge-latency",
+  "slug": "uci-image-recognition-edge-latency",
+  "name": "Image Recognition Task Execution Times in Mobile Edge Computing",
+  "description": "Measurements of how long image-recognition requests took to run on four edge servers; the prediction target is execution time, not image class.",
+  "homepage_url": "https://archive.ics.uci.edu/dataset/859/image+recognition+task+execution+times+in+mobile+edge+computing",
+  "publisher": {
+    "name": "UCI Machine Learning Repository",
+    "type": "academic",
+    "url": "https://archive.ics.uci.edu"
+  },
+  "modalities": [
+    "tabular",
+    "time-series"
+  ],
+  "tasks": [
+    "regression"
+  ],
+  "tags": [
+    "uci",
+    "edge-computing"
+  ],
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "status": "verified_open",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "allowed",
+    "notes": "Attribution required; per official UCI dataset page."
+  },
+  "source_references": [
+    {
+      "title": "Image Recognition Task Execution Times in Mobile Edge Computing (UCI dataset record)",
+      "url": "https://archive.ics.uci.edu/dataset/859/image+recognition+task+execution+times+in+mobile+edge+computing",
+      "type": "official_website"
+    },
+    {
+      "title": "Dataset citation and DOI registration",
+      "url": "https://doi.org/10.24432/C5N617",
+      "type": "archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "verified_by": "OpenDatasets AI-assisted source review",
+    "verified_date": "2026-12-19",
+    "notes": "Identity, license, and repository citation verified on the UCI dataset landing page and in DataCite. Raw files were not independently inspected."
+  },
+  "dates": {
+    "published": "2019"
+  },
+  "citation": {
+    "paper_title": "Image Recognition Task Execution Times in Mobile Edge Computing",
+    "paper_url": "https://doi.org/10.24432/C5N617",
+    "doi": "10.24432/C5N617"
+  }
+}
